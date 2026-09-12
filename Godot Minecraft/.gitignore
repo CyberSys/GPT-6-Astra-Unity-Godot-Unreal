@@ -1,0 +1,28 @@
+# Godot/editor generated data
+.godot/
+.runtime/
+.astra-run/
+
+# Local builds, exports, and logs
+build/
+builds/
+dist/
+export/
+exports/
+*.log
+*.tmp
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Exported binaries belong in GitHub Releases
+*.exe
+*.app/
+*.dmg
+*.pck

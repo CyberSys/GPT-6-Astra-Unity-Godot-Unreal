@@ -1,2 +1,44 @@
-*.log
+# Operating systems and editors
 .DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.mobileprovision
+
+# Godot generated data and local runtime
+**/.godot/
+**/.runtime/
+**/.astra-run/
+
+# Build output and logs
+**/build/
+**/builds/
+**/Builds/
+**/dist/
+**/exports/
+**/*.log
+
+# Unreal Engine generated data
+**/Binaries/
+**/DerivedDataCache/
+**/Intermediate/
+**/Saved/
+**/.vs/
+**/*.sln
+**/*.xcodeproj/
+
+# Exported binaries should be attached to Releases, not committed
+**/*.exe
+**/*.app/
+**/*.dmg
+**/*.pck

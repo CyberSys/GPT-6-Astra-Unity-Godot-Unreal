@@ -1,3 +1,5 @@
 # Unity Minecraft
 
-Папка зарезервирована для будущей Unity-версии проекта.
+Эта папка зарезервирована для будущей версии проекта на Unity.
+
+This folder is reserved for the future Unity version of the project.
