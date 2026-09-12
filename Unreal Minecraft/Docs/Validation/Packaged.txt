@@ -1,0 +1,41 @@
+PASS | Generated gameplay materials load
+PASS | Fresh world defaults to Creative
+PASS | Creative inventory opens and keyboard search accepts text
+PASS | Pause menu pauses world simulation
+PASS | Escape closes pause and resumes mouse gameplay
+PASS | Initial chunks generated with collision
+PASS | Player remains above terrain
+PASS | Catalog IDs and names are unique and resolve
+PASS | All recipe ingredients and outputs resolve
+PASS | Edits cross positive and negative chunk boundaries
+PASS | Voxel raycast returns correct target and placement face
+PASS | Creative player is invulnerable
+PASS | Survival removes flight and Creative inventory
+PASS | Survival log-to-planks recipe consumes input and makes output
+PASS | Survival jump clears and lands on a one-block vertical rise
+PASS | Survival damage reduces health
+PASS | Player-built obsidian frame ignites
+PASS | Nether portal interior material blocks activate
+PASS | Invalid empty portal frame rejected
+PASS | Nether travel preserves Survival inventory
+PASS | Nether-specific mobs spawned
+PASS | Nether fortress blaze spawner exists
+PASS | Overworld edits persist after dimension round trip
+PASS | Nether edits persist independently
+PASS | Twelve Eyes activate stronghold End portal
+PASS | End travel preserves inventory
+PASS | End arena has Dragon boss and eight crystals
+PASS | End crystals restore Dragon health
+PASS | End crystals can be destroyed
+PASS | Dragon defeat activates persistent progression event
+PASS | Dragon victory opens exit portal
+PASS | Primed TNT detonates and destroys nearby voxels
+PASS | Lever wire lamp circuit propagates power
+PASS | Lamp switches off when lever power is removed
+PASS | Placed water source spreads into neighboring cells
+PASS | Every registered mob including bosses instantiates in game
+PASS | Soul sand T and three skulls summon the Wither
+PASS | Generated boat accepts a player rider
+PASS | Vehicle dismount restores character control
+PASS | Actual world save reload preserves inventory edits entities seed and boss state
+RESULT: 40 checks, 0 failures
