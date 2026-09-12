@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!28 &2800000
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Pixel mob_bee_bee stripe_423B32FF
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 4
+  m_Width: 16
+  m_Height: 16
+  m_CompleteImageSize: 1024
+  m_MipsStripped: 0
+  m_TextureFormat: 4
+  m_MipCount: 1
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 1
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 0
+    m_Aniso: 0
+    m_MipBias: 0
+    m_WrapU: 1
+    m_WrapV: 1
+    m_WrapW: 1
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 1024
+  _typelessdata: 3e382fff3a342cff433c33ff413a31ff3d362eff3e372fff443d34ff453e34ff403931ff463e35ff3f3830ff484037ff423b32ff463f35ff433b32ff3a342cff463f35ff484037ff484137ff3f382fff433c33ff3c352dff433b32ff484137ff463f35ff3b352dff3d362eff453e34ff3c362eff453d34ff3d362eff3a342cff3f382fff3c362eff443d33ff473f35ff484036ff473f36ff413a32ff3b352dff403930ff3e382fff433b32ff474036ff3a342cff423b32ff484037ff453e34ff443c33ff403930ff474036ff413a31ff3f3830ff3f3930ff3e372fff463f35ff3f3830ff443d34ff3d372eff413a31ff443d34ff3c352dff3e372fff463f35ff443d34ff443d34ff474036ff443d34ff3f382fff453e34ff413a31ff423b32ff3e382fff3b342cff433c33ff3e382fff484036ff433c33ff443d34ff3b352dff433c33ff413a32ff403930ff3d372fff453e34ff473f36ff433c33ff433c33ff453d34ff403930ff3e372fff474036ff453e34ff3e372fff3c352dff453d34ff403931ff413a31ff423b32ff453d34ff3b342cff453e35ff413a31ff3b352dff423b32ff473f36ff403930ff413a31ff3c352dff3d362eff473f36ff3a342cff403930ff3f382fff403930ff3e372fff403931ff413a31ff3c362eff403931ff403931ff443c33ff3d372eff443d34ff433c33ff3e372fff3d372eff463f35ff3c362eff494137ff474036ff3c352dff473f36ff443d33ff3f3830ff3b342cff453e34ff403930ff3a342cff3a342cff423b32ff3f3830ff3b352dff3e372fff3d362eff3e372fff3b352dff484036ff453e34ff413a32ff494137ff3b352dff3e382fff484037ff484137ff3d362eff3d362eff3d362eff3f382fff403930ff423b32ff3d362eff484036ff403930ff474036ff3e372fff3f3830ff423b32ff3f3830ff463f35ff403930ff494137ff403930ff3e382fff403931ff3e372fff453d34ff423b32ff433c32ff433c33ff3e372fff3c362eff463e35ff413a31ff403930ff433c32ff443d33ff443d34ff413a31ff3a342cff433c33ff443c33ff473f36ff3d372eff3d372eff3f3830ff484137ff403a31ff463f35ff443d34ff423b32ff423b32ff463f35ff3d362eff423b32ff463e35ff3c362eff3f3830ff403931ff413a31ff3c362eff3b352dff463f35ff3e372fff443d33ff413a31ff423b32ff3c362dff423b32ff484036ff473f36ff3b352dff3d362eff3a342cff423b32ff453e34ff413a31ff443d33ff403931ff3e382fff3f3830ff3d362eff463e35ff3d362eff3e372fff3e372fff433c33ff3e372fff443d34ff3b342cff433b32ff403930ff463e35ff413a31ff3e382fff453e35ff3b352dff453e34ff3d372eff463e35ff3e382fff463f35ff453e35ff3d372eff413a31ff463f35ff
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 

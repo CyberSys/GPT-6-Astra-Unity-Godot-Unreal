@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!28 &2800000
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Pixel mob_fox_body_CD7037FF
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 4
+  m_Width: 16
+  m_Height: 16
+  m_CompleteImageSize: 1024
+  m_MipsStripped: 0
+  m_TextureFormat: 4
+  m_MipCount: 1
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 1
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 0
+    m_Aniso: 0
+    m_MipBias: 0
+    m_WrapU: 1
+    m_WrapV: 1
+    m_WrapW: 1
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 1024
+  _typelessdata: c06934ffdf7a3cffd7763affd8763affc46b35ffce7137ffb66331ffdc783bffce7037ffdf7a3cffc96e36ffb96532ffc56b35ffcc6f37ffb66331ffbb6632ffd7753affd17238ffe17b3cffde793cffc26a34ffbe6833ffda773affc56c35ffdd793bffbf6833ffc36b34ffc36b34ffd07138ffc06933ffd7763affbc6732ffca6e36ffdd793bffb96532ffc46b35ffde7a3cffb76431ffd67539ffbe6833ffbd6733ffb56331ffc86e36ffd8763affde793cffc56b35ffcc7037ffd27338ffc26a34ffcd7037ffb56330ffb56331ffb56331ffb76431ffd27338ffce7137ffd8763affdb783bffc96e36ffb66331ffba6632ffca6e36ffcf7137ffb86531ffd07238ffcb6f37ffdd793bffc16a34ffda773affda773affcf7138ffbe6833ffd8763affb86531ffd37339ffd9773affbe6833ffd8763affc86d36ffb46330ffb56330ffbe6833ffd47439ffc86d36ffc16934ffdc783bffcc7037ffc46b35ffc96e36ffc36a34ffb76431ffc46b34ffb86431ffda773affcb6f37ffcd7037ffcc6f37ffcb6f37ffd17238ffba6532ffdd793bffb76431ffca6f36ffb96532ffbf6833ffbc6732ffca6e36ffd8763affdb783bffc16934ffc16934ffbd6733ffc06934ffdb783bffe07b3cffc66c35ffdb783bffd27338ffb86531ffbd6733ffcc6f37ffbe6833ffc66c35ffc96e36ffce7037ffbd6733ffcb6f37ffdf7a3cffde793bffb76431ffbd6733ffbe6833ffdd793bffbc6732ffcc7037ffc96e36ffdf7a3cffb76431ffe07b3cffd37339ffdf7a3cffc76d35ffc16934ffc46b35ffc06934ffbc6732ffc56b35ffb56330ffc76d35ffb86431ffc26a34ffe17b3cffb96532ffbe6833ffd7753affdc783bffcd7037ffd9763affdb783bffb76431ffc86d36ffc96e36ffb66331ffb66431ffd07238ffcb6f37ffcd7037ffcd7037ffcd7037ffbb6632ffda773bffc26a34ffbf6833ffb96532ffd17238ffcd7037ffc06934ffcb6f36ffd17238ffd9763affdb773bffdd793bffb56330ffda773affdb783bffd67539ffd6753affdd793bffb96532ffd47439ffdf7a3cffc86d36ffb56330ffd17238ffd9773affd17238ffd37338ffc36b34ffd37339ffdd793bffb96532ffc46b35ffd17238ffba6632ffc36b34ffd9773affda773bffc46b35ffcd7037ffc46b35ffd67539ffbb6632ffba6632ffd57439ffd6753affde793cffdf7a3cffc26a34ffdf7a3cffd6753affc66c35ffe07a3cffbb6632ffe07a3cffdd793bffe17b3cffc16934ffdf7a3cffcf7138ffb76431ffd07238ffbc6732ffdb783bffe07b3cffda773bffca6e36ffc56b35ffc16a34ffd7763affd9773affbe6833ffb76431ffbf6833ffc56c35ffc96e36ffd37339ffbf6933ffda773bffc06934ffca6e36ffb66431ffdf7a3cffcb6f36ffd17238ffc76d35ffd07238ff
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 

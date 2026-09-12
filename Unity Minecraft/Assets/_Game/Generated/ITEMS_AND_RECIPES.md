@@ -1,0 +1,2004 @@
+# Item and recipe reference
+
+Generated from the actual Astra registry. Use `/give <item_key> [count]` in the in-game console, or search the Creative inventory with E. This lists available definitions; decorative blocks and simplified utilities are described honestly in FEATURE_MATRIX.md. Internal open/powered/growth states are also included.
+
+Blocks: 911; items: 1249; recipes: 705.
+
+## Basic progression
+
+Log → planks → crafting table/sticks → wooden pickaxe → cobblestone/stone tools → raw copper or iron → furnace + coal/wood fuel → ingots → copper/iron tools → diamond tools → ancient debris smelted to scraps → 4 scraps + 4 gold ingots → netherite ingot → smithing table upgrade. Gold tools have a low harvest tier and short durability. Copper sits between stone and iron durability.
+
+Obsidian requires a diamond/netherite pickaxe. A rectangular obsidian frame + flint and steel opens the Nether route. Endermen drop pearls; Blazes drop rods; one rod crafts two blaze powder; pearl + blaze powder crafts Eye of Ender. Eyes locate the stronghold and fill its twelve frames.
+
+Redstone resource items place dust directly. Attach a lever, lay dust, then place a redstone lamp to demonstrate a circuit.
+
+Tags: #planks = any wood planks; #logs = logs/stems; #stone = cobblestone/cobbled deepslate/blackstone; #wool = any color wool; #coal = coal/charcoal; #sand = sand/red sand. `_` marks an empty crafting-grid slot.
+
+## Natural
+
+- `grass_block` — Grass Block (placeable)
+- `dirt` — Dirt (placeable)
+- `coarse_dirt` — Coarse Dirt (placeable)
+- `podzol` — Podzol (placeable)
+- `rooted_dirt` — Rooted Dirt (placeable)
+- `mud` — Mud (placeable)
+- `packed_mud` — Packed Mud (placeable)
+- `farmland` — Farmland (placeable)
+- `dirt_path` — Dirt Path (placeable)
+- `mycelium` — Mycelium (placeable)
+- `sand` — Sand (placeable)
+- `red_sand` — Red Sand (placeable)
+- `gravel` — Gravel (placeable)
+- `clay` — Clay (placeable)
+- `snow_block` — Snow Block (placeable)
+- `soul_sand` — Soul Sand (placeable)
+- `soul_soil` — Soul Soil (placeable)
+- `snow` — Snow (placeable)
+- `stone` — Stone (placeable)
+- `cobblestone` — Cobblestone (placeable)
+- `deepslate` — Deepslate (placeable)
+- `cobbled_deepslate` — Cobbled Deepslate (placeable)
+- `granite` — Granite (placeable)
+- `diorite` — Diorite (placeable)
+- `andesite` — Andesite (placeable)
+- `tuff` — Tuff (placeable)
+- `calcite` — Calcite (placeable)
+- `dripstone_block` — Dripstone Block (placeable)
+- `netherrack` — Netherrack (placeable)
+- `blackstone` — Blackstone (placeable)
+- `basalt` — Basalt (placeable)
+- `smooth_basalt` — Smooth Basalt (placeable)
+- `end_stone` — End Stone (placeable)
+- `sulfur` — Sulfur (placeable)
+- `potent_sulfur` — Potent Sulfur (placeable)
+- `cinnabar` — Cinnabar (placeable)
+- `bedrock` — Bedrock (placeable)
+- `obsidian` — Obsidian (placeable)
+- `crying_obsidian` — Crying Obsidian (placeable)
+- `ice` — Ice (placeable)
+- `packed_ice` — Packed Ice (placeable)
+- `blue_ice` — Blue Ice (placeable)
+- `water` — Water (placeable)
+- `lava` — Lava (placeable)
+- `coal_ore` — Coal Ore (placeable)
+- `deepslate_coal_ore` — Deepslate Coal Ore (placeable)
+- `copper_ore` — Copper Ore (placeable)
+- `deepslate_copper_ore` — Deepslate Copper Ore (placeable)
+- `iron_ore` — Iron Ore (placeable)
+- `deepslate_iron_ore` — Deepslate Iron Ore (placeable)
+- `gold_ore` — Gold Ore (placeable)
+- `deepslate_gold_ore` — Deepslate Gold Ore (placeable)
+- `redstone_ore` — Redstone Ore (placeable)
+- `deepslate_redstone_ore` — Deepslate Redstone Ore (placeable)
+- `lapis_ore` — Lapis Ore (placeable)
+- `deepslate_lapis_ore` — Deepslate Lapis Ore (placeable)
+- `diamond_ore` — Diamond Ore (placeable)
+- `deepslate_diamond_ore` — Deepslate Diamond Ore (placeable)
+- `emerald_ore` — Emerald Ore (placeable)
+- `deepslate_emerald_ore` — Deepslate Emerald Ore (placeable)
+- `nether_quartz_ore` — Nether Quartz Ore (placeable)
+- `nether_gold_ore` — Nether Gold Ore (placeable)
+- `ancient_debris` — Ancient Debris (placeable)
+- `oak_log` — Oak Log (placeable)
+- `oak_leaves` — Oak Leaves (placeable)
+- `oak_sapling` — Oak Sapling (placeable)
+- `spruce_log` — Spruce Log (placeable)
+- `spruce_leaves` — Spruce Leaves (placeable)
+- `spruce_sapling` — Spruce Sapling (placeable)
+- `birch_log` — Birch Log (placeable)
+- `birch_leaves` — Birch Leaves (placeable)
+- `birch_sapling` — Birch Sapling (placeable)
+- `jungle_log` — Jungle Log (placeable)
+- `jungle_leaves` — Jungle Leaves (placeable)
+- `jungle_sapling` — Jungle Sapling (placeable)
+- `acacia_log` — Acacia Log (placeable)
+- `acacia_leaves` — Acacia Leaves (placeable)
+- `acacia_sapling` — Acacia Sapling (placeable)
+- `dark_oak_log` — Dark Oak Log (placeable)
+- `dark_oak_leaves` — Dark Oak Leaves (placeable)
+- `dark_oak_sapling` — Dark Oak Sapling (placeable)
+- `mangrove_log` — Mangrove Log (placeable)
+- `mangrove_leaves` — Mangrove Leaves (placeable)
+- `mangrove_sapling` — Mangrove Sapling (placeable)
+- `cherry_log` — Cherry Log (placeable)
+- `cherry_leaves` — Cherry Leaves (placeable)
+- `cherry_sapling` — Cherry Sapling (placeable)
+- `pale_oak_log` — Pale Oak Log (placeable)
+- `pale_oak_leaves` — Pale Oak Leaves (placeable)
+- `pale_oak_sapling` — Pale Oak Sapling (placeable)
+- `bamboo_log` — Bamboo Log (placeable)
+- `bamboo_leaves` — Bamboo Leaves (placeable)
+- `bamboo_sapling` — Bamboo Sapling (placeable)
+- `crimson_stem` — Crimson Stem (placeable)
+- `crimson_leaves` — Crimson Leaves (placeable)
+- `crimson_sapling` — Crimson Sapling (placeable)
+- `warped_stem` — Warped Stem (placeable)
+- `warped_leaves` — Warped Leaves (placeable)
+- `warped_sapling` — Warped Sapling (placeable)
+- `crimson_nylium` — Crimson Nylium (placeable)
+- `warped_nylium` — Warped Nylium (placeable)
+- `nether_wart_block` — Nether Wart Block (placeable)
+- `warped_wart_block` — Warped Wart Block (placeable)
+- `tall_grass` — Tall Grass (placeable)
+- `short_grass` — Short Grass (placeable)
+- `fern` — Fern (placeable)
+- `dead_bush` — Dead Bush (placeable)
+- `dandelion` — Dandelion (placeable)
+- `poppy` — Poppy (placeable)
+- `blue_orchid` — Blue Orchid (placeable)
+- `allium` — Allium (placeable)
+- `azure_bluet` — Azure Bluet (placeable)
+- `red_tulip` — Red Tulip (placeable)
+- `orange_tulip` — Orange Tulip (placeable)
+- `white_tulip` — White Tulip (placeable)
+- `pink_tulip` — Pink Tulip (placeable)
+- `oxeye_daisy` — Oxeye Daisy (placeable)
+- `cornflower` — Cornflower (placeable)
+- `lily_of_the_valley` — Lily Of The Valley (placeable)
+- `sunflower` — Sunflower (placeable)
+- `lilac` — Lilac (placeable)
+- `rose_bush` — Rose Bush (placeable)
+- `peony` — Peony (placeable)
+- `brown_mushroom` — Brown Mushroom (placeable)
+- `red_mushroom` — Red Mushroom (placeable)
+- `crimson_fungus` — Crimson Fungus (placeable)
+- `warped_fungus` — Warped Fungus (placeable)
+- `crimson_roots` — Crimson Roots (placeable)
+- `warped_roots` — Warped Roots (placeable)
+- `nether_sprouts` — Nether Sprouts (placeable)
+- `weeping_vines` — Weeping Vines (placeable)
+- `twisting_vines` — Twisting Vines (placeable)
+- `hanging_roots` — Hanging Roots (placeable)
+- `sugar_cane` — Sugar Cane (placeable)
+- `bamboo` — Bamboo (placeable)
+- `nether_wart` — Nether Wart (placeable)
+- `chorus_plant` — Chorus Plant (placeable)
+- `chorus_flower` — Chorus Flower (placeable)
+- `sweet_berry_bush` — Sweet Berry Bush (placeable)
+- `glow_lichen` — Glow Lichen (placeable)
+- `sulfur_spike` — Sulfur Spike (placeable)
+- `pointed_dripstone` — Pointed Dripstone (placeable)
+- `wheat_0` — Wheat 0 (placeable)
+- `wheat_1` — Wheat 1 (placeable)
+- `wheat_2` — Wheat 2 (placeable)
+- `wheat_3` — Wheat 3 (placeable)
+- `carrots_0` — Carrots 0 (placeable)
+- `carrots_1` — Carrots 1 (placeable)
+- `carrots_2` — Carrots 2 (placeable)
+- `carrots_3` — Carrots 3 (placeable)
+- `potatoes_0` — Potatoes 0 (placeable)
+- `potatoes_1` — Potatoes 1 (placeable)
+- `potatoes_2` — Potatoes 2 (placeable)
+- `potatoes_3` — Potatoes 3 (placeable)
+- `beetroots_0` — Beetroots 0 (placeable)
+- `beetroots_1` — Beetroots 1 (placeable)
+- `beetroots_2` — Beetroots 2 (placeable)
+- `beetroots_3` — Beetroots 3 (placeable)
+- `wheat_crop` — Wheat Crop (placeable)
+- `wheat_ripe` — Wheat Ripe (State) (placeable)
+- `carrot_crop` — Carrot Crop (placeable)
+- `potato_crop` — Potato Crop (placeable)
+- `cactus` — Cactus (placeable)
+- `pumpkin` — Pumpkin (placeable)
+- `carved_pumpkin` — Carved Pumpkin (placeable)
+- `jack_o_lantern` — Jack O Lantern (placeable)
+- `melon` — Melon (placeable)
+- `hay_block` — Hay Block (placeable)
+- `moss_block` — Moss Block (placeable)
+- `moss_carpet` — Moss Carpet (placeable)
+- `pale_moss_block` — Pale Moss Block (placeable)
+- `pale_hanging_moss` — Pale Hanging Moss (placeable)
+- `sculk` — Sculk (placeable)
+- `sculk_catalyst` — Sculk Catalyst (placeable)
+- `mushroom_stem` — Mushroom Stem (placeable)
+- `red_mushroom_block` — Red Mushroom Block (placeable)
+- `brown_mushroom_block` — Brown Mushroom Block (placeable)
+- `sponge` — Sponge (placeable)
+- `wet_sponge` — Wet Sponge (placeable)
+- `glowstone` — Glowstone (placeable)
+- `shroomlight` — Shroomlight (placeable)
+- `magma_block` — Magma Block (placeable)
+- `ochre_froglight` — Ochre Froglight (placeable)
+- `verdant_froglight` — Verdant Froglight (placeable)
+- `pearlescent_froglight` — Pearlescent Froglight (placeable)
+- `carrot_ripe` — Carrot Ripe (State) (placeable)
+- `potato_ripe` — Potato Ripe (State) (placeable)
+- `cobweb` — Cobweb (placeable)
+- `amethyst_block` — Amethyst Block (placeable)
+- `budding_amethyst` — Budding Amethyst (placeable)
+- `amethyst_cluster` — Amethyst Cluster (placeable)
+- `lily_pad` — Lily Pad (placeable)
+- `kelp` — Kelp (placeable)
+- `seagrass` — Seagrass (placeable)
+- `tube_coral_block` — Tube Coral Block (placeable)
+- `tube_coral` — Tube Coral (placeable)
+- `brain_coral_block` — Brain Coral Block (placeable)
+- `brain_coral` — Brain Coral (placeable)
+- `bubble_coral_block` — Bubble Coral Block (placeable)
+- `bubble_coral` — Bubble Coral (placeable)
+- `fire_coral_block` — Fire Coral Block (placeable)
+- `fire_coral` — Fire Coral (placeable)
+- `horn_coral_block` — Horn Coral Block (placeable)
+- `horn_coral` — Horn Coral (placeable)
+
+## Functional
+
+- `nether_portal` — Nether Portal (placeable)
+- `end_portal` — End Portal (placeable)
+- `end_gateway` — End Gateway (placeable)
+- `end_portal_frame` — End Portal Frame (placeable)
+- `end_portal_frame_eye` — End Portal Frame Eye (State) (placeable)
+- `fire` — Fire (placeable)
+- `copper_chest` — Copper Chest (placeable)
+- `exposed_copper_chest` — Exposed Copper Chest (placeable)
+- `weathered_copper_chest` — Weathered Copper Chest (placeable)
+- `oxidized_copper_chest` — Oxidized Copper Chest (placeable)
+- `oak_door_open` — Oak Door Open (State) (placeable)
+- `spruce_door_open` — Spruce Door Open (State) (placeable)
+- `birch_door_open` — Birch Door Open (State) (placeable)
+- `jungle_door_open` — Jungle Door Open (State) (placeable)
+- `acacia_door_open` — Acacia Door Open (State) (placeable)
+- `dark_oak_door_open` — Dark Oak Door Open (State) (placeable)
+- `mangrove_door_open` — Mangrove Door Open (State) (placeable)
+- `cherry_door_open` — Cherry Door Open (State) (placeable)
+- `pale_oak_door_open` — Pale Oak Door Open (State) (placeable)
+- `bamboo_door_open` — Bamboo Door Open (State) (placeable)
+- `crimson_door_open` — Crimson Door Open (State) (placeable)
+- `warped_door_open` — Warped Door Open (State) (placeable)
+- `creaking_heart` — Creaking Heart (placeable)
+- `sculk_shrieker` — Sculk Shrieker (placeable)
+- `white_bed` — White Bed (placeable)
+- `white_shulker_box` — White Shulker Box (placeable)
+- `orange_bed` — Orange Bed (placeable)
+- `orange_shulker_box` — Orange Shulker Box (placeable)
+- `magenta_bed` — Magenta Bed (placeable)
+- `magenta_shulker_box` — Magenta Shulker Box (placeable)
+- `light_blue_bed` — Light Blue Bed (placeable)
+- `light_blue_shulker_box` — Light Blue Shulker Box (placeable)
+- `yellow_bed` — Yellow Bed (placeable)
+- `yellow_shulker_box` — Yellow Shulker Box (placeable)
+- `lime_bed` — Lime Bed (placeable)
+- `lime_shulker_box` — Lime Shulker Box (placeable)
+- `pink_bed` — Pink Bed (placeable)
+- `pink_shulker_box` — Pink Shulker Box (placeable)
+- `gray_bed` — Gray Bed (placeable)
+- `gray_shulker_box` — Gray Shulker Box (placeable)
+- `light_gray_bed` — Light Gray Bed (placeable)
+- `light_gray_shulker_box` — Light Gray Shulker Box (placeable)
+- `cyan_bed` — Cyan Bed (placeable)
+- `cyan_shulker_box` — Cyan Shulker Box (placeable)
+- `purple_bed` — Purple Bed (placeable)
+- `purple_shulker_box` — Purple Shulker Box (placeable)
+- `blue_bed` — Blue Bed (placeable)
+- `blue_shulker_box` — Blue Shulker Box (placeable)
+- `brown_bed` — Brown Bed (placeable)
+- `brown_shulker_box` — Brown Shulker Box (placeable)
+- `green_bed` — Green Bed (placeable)
+- `green_shulker_box` — Green Shulker Box (placeable)
+- `red_bed` — Red Bed (placeable)
+- `red_shulker_box` — Red Shulker Box (placeable)
+- `black_bed` — Black Bed (placeable)
+- `black_shulker_box` — Black Shulker Box (placeable)
+- `crafting_table` — Crafting Table (placeable)
+- `chest` — Chest (placeable)
+- `trapped_chest` — Trapped Chest (placeable)
+- `barrel` — Barrel (placeable)
+- `bookshelf` — Bookshelf (placeable)
+- `chiseled_bookshelf` — Chiseled Bookshelf (placeable)
+- `loom` — Loom (placeable)
+- `cartography_table` — Cartography Table (placeable)
+- `fletching_table` — Fletching Table (placeable)
+- `smithing_table` — Smithing Table (placeable)
+- `composter` — Composter (placeable)
+- `lectern` — Lectern (placeable)
+- `jukebox` — Jukebox (placeable)
+- `note_block` — Note Block (placeable)
+- `beehive` — Beehive (placeable)
+- `bee_nest` — Bee Nest (placeable)
+- `furnace` — Furnace (placeable)
+- `blast_furnace` — Blast Furnace (placeable)
+- `smoker` — Smoker (placeable)
+- `anvil` — Anvil (placeable)
+- `grindstone` — Grindstone (placeable)
+- `stonecutter` — Stonecutter (placeable)
+- `enchanting_table` — Enchanting Table (placeable)
+- `brewing_stand` — Brewing Stand (placeable)
+- `ender_chest` — Ender Chest (placeable)
+- `shulker_box` — Shulker Box (placeable)
+- `spawner` — Spawner (placeable)
+- `beacon` — Beacon (placeable)
+- `respawn_anchor` — Respawn Anchor (placeable)
+- `vault` — Vault (placeable)
+- `trial_spawner` — Trial Spawner (placeable)
+- `ladder` — Ladder (placeable)
+- `scaffolding` — Scaffolding (placeable)
+- `bed` — Bed (placeable)
+- `torch` — Torch (placeable)
+- `soul_torch` — Soul Torch (placeable)
+- `copper_torch` — Copper Torch (placeable)
+- `lantern` — Lantern (placeable)
+- `soul_lantern` — Soul Lantern (placeable)
+- `copper_lantern` — Copper Lantern (placeable)
+- `campfire` — Campfire (placeable)
+- `soul_campfire` — Soul Campfire (placeable)
+- `wither_skeleton_skull` — Wither Skeleton Skull (placeable)
+- `dragon_egg` — Dragon Egg (placeable)
+- `dried_ghast` — Dried Ghast (placeable)
+- `oak_trapdoor_open` — Oak Trapdoor Open (placeable)
+- `oak_fence_gate_open` — Oak Fence Gate Open (placeable)
+- `spruce_trapdoor_open` — Spruce Trapdoor Open (placeable)
+- `spruce_fence_gate_open` — Spruce Fence Gate Open (placeable)
+- `birch_trapdoor_open` — Birch Trapdoor Open (placeable)
+- `birch_fence_gate_open` — Birch Fence Gate Open (placeable)
+- `jungle_trapdoor_open` — Jungle Trapdoor Open (placeable)
+- `jungle_fence_gate_open` — Jungle Fence Gate Open (placeable)
+- `acacia_trapdoor_open` — Acacia Trapdoor Open (placeable)
+- `acacia_fence_gate_open` — Acacia Fence Gate Open (placeable)
+- `dark_oak_trapdoor_open` — Dark Oak Trapdoor Open (placeable)
+- `dark_oak_fence_gate_open` — Dark Oak Fence Gate Open (placeable)
+- `mangrove_trapdoor_open` — Mangrove Trapdoor Open (placeable)
+- `mangrove_fence_gate_open` — Mangrove Fence Gate Open (placeable)
+- `cherry_trapdoor_open` — Cherry Trapdoor Open (placeable)
+- `cherry_fence_gate_open` — Cherry Fence Gate Open (placeable)
+- `pale_oak_trapdoor_open` — Pale Oak Trapdoor Open (placeable)
+- `pale_oak_fence_gate_open` — Pale Oak Fence Gate Open (placeable)
+- `bamboo_trapdoor_open` — Bamboo Trapdoor Open (placeable)
+- `bamboo_fence_gate_open` — Bamboo Fence Gate Open (placeable)
+- `crimson_trapdoor_open` — Crimson Trapdoor Open (placeable)
+- `crimson_fence_gate_open` — Crimson Fence Gate Open (placeable)
+- `warped_trapdoor_open` — Warped Trapdoor Open (placeable)
+- `warped_fence_gate_open` — Warped Fence Gate Open (placeable)
+- `end_rod` — End Rod (placeable)
+- `soul_fire` — Soul Fire (placeable)
+- `bell` — Bell (placeable)
+
+## Building
+
+- `coal_block` — Coal Block (placeable)
+- `copper_block` — Copper Block (placeable)
+- `raw_copper_block` — Raw Copper Block (placeable)
+- `iron_block` — Iron Block (placeable)
+- `raw_iron_block` — Raw Iron Block (placeable)
+- `gold_block` — Gold Block (placeable)
+- `raw_gold_block` — Raw Gold Block (placeable)
+- `redstone_block` — Redstone Block (placeable)
+- `lapis_block` — Lapis Block (placeable)
+- `diamond_block` — Diamond Block (placeable)
+- `emerald_block` — Emerald Block (placeable)
+- `netherite_block` — Netherite Block (placeable)
+- `waxed_copper_block` — Waxed Copper Block (placeable)
+- `cut_copper` — Cut Copper (placeable)
+- `waxed_cut_copper` — Waxed Cut Copper (placeable)
+- `chiseled_copper` — Chiseled Copper (placeable)
+- `waxed_chiseled_copper` — Waxed Chiseled Copper (placeable)
+- `copper_stairs` — Copper Stairs (placeable)
+- `copper_slab` — Copper Slab (placeable)
+- `copper_grate` — Copper Grate (placeable)
+- `copper_door` — Copper Door (placeable)
+- `copper_trapdoor` — Copper Trapdoor (placeable)
+- `copper_bulb` — Copper Bulb (placeable)
+- `copper_bars` — Copper Bars (placeable)
+- `copper_chain` — Copper Chain (placeable)
+- `exposed_copper` — Exposed Copper (placeable)
+- `waxed_exposed_copper` — Waxed Exposed Copper (placeable)
+- `cut_exposed_copper` — Cut Exposed Copper (placeable)
+- `waxed_cut_exposed_copper` — Waxed Cut Exposed Copper (placeable)
+- `chiseled_exposed_copper` — Chiseled Exposed Copper (placeable)
+- `waxed_chiseled_exposed_copper` — Waxed Chiseled Exposed Copper (placeable)
+- `exposed_copper_stairs` — Exposed Copper Stairs (placeable)
+- `exposed_copper_slab` — Exposed Copper Slab (placeable)
+- `exposed_copper_grate` — Exposed Copper Grate (placeable)
+- `exposed_copper_door` — Exposed Copper Door (placeable)
+- `exposed_copper_trapdoor` — Exposed Copper Trapdoor (placeable)
+- `exposed_copper_bulb` — Exposed Copper Bulb (placeable)
+- `exposed_copper_bars` — Exposed Copper Bars (placeable)
+- `exposed_copper_chain` — Exposed Copper Chain (placeable)
+- `weathered_copper` — Weathered Copper (placeable)
+- `waxed_weathered_copper` — Waxed Weathered Copper (placeable)
+- `cut_weathered_copper` — Cut Weathered Copper (placeable)
+- `waxed_cut_weathered_copper` — Waxed Cut Weathered Copper (placeable)
+- `chiseled_weathered_copper` — Chiseled Weathered Copper (placeable)
+- `waxed_chiseled_weathered_copper` — Waxed Chiseled Weathered Copper (placeable)
+- `weathered_copper_stairs` — Weathered Copper Stairs (placeable)
+- `weathered_copper_slab` — Weathered Copper Slab (placeable)
+- `weathered_copper_grate` — Weathered Copper Grate (placeable)
+- `weathered_copper_door` — Weathered Copper Door (placeable)
+- `weathered_copper_trapdoor` — Weathered Copper Trapdoor (placeable)
+- `weathered_copper_bulb` — Weathered Copper Bulb (placeable)
+- `weathered_copper_bars` — Weathered Copper Bars (placeable)
+- `weathered_copper_chain` — Weathered Copper Chain (placeable)
+- `oxidized_copper` — Oxidized Copper (placeable)
+- `waxed_oxidized_copper` — Waxed Oxidized Copper (placeable)
+- `cut_oxidized_copper` — Cut Oxidized Copper (placeable)
+- `waxed_cut_oxidized_copper` — Waxed Cut Oxidized Copper (placeable)
+- `chiseled_oxidized_copper` — Chiseled Oxidized Copper (placeable)
+- `waxed_chiseled_oxidized_copper` — Waxed Chiseled Oxidized Copper (placeable)
+- `oxidized_copper_stairs` — Oxidized Copper Stairs (placeable)
+- `oxidized_copper_slab` — Oxidized Copper Slab (placeable)
+- `oxidized_copper_grate` — Oxidized Copper Grate (placeable)
+- `oxidized_copper_door` — Oxidized Copper Door (placeable)
+- `oxidized_copper_trapdoor` — Oxidized Copper Trapdoor (placeable)
+- `oxidized_copper_bulb` — Oxidized Copper Bulb (placeable)
+- `oxidized_copper_bars` — Oxidized Copper Bars (placeable)
+- `oxidized_copper_chain` — Oxidized Copper Chain (placeable)
+- `stripped_oak_log` — Stripped Oak Log (placeable)
+- `oak_wood` — Oak Wood (placeable)
+- `oak_planks` — Oak Planks (placeable)
+- `oak_stairs` — Oak Stairs (placeable)
+- `oak_slab` — Oak Slab (placeable)
+- `oak_door` — Oak Door (placeable)
+- `oak_trapdoor` — Oak Trapdoor (placeable)
+- `oak_fence` — Oak Fence (placeable)
+- `oak_fence_gate` — Oak Fence Gate (placeable)
+- `oak_sign` — Oak Sign (placeable)
+- `oak_shelf` — Oak Shelf (placeable)
+- `stripped_spruce_log` — Stripped Spruce Log (placeable)
+- `spruce_wood` — Spruce Wood (placeable)
+- `spruce_planks` — Spruce Planks (placeable)
+- `spruce_stairs` — Spruce Stairs (placeable)
+- `spruce_slab` — Spruce Slab (placeable)
+- `spruce_door` — Spruce Door (placeable)
+- `spruce_trapdoor` — Spruce Trapdoor (placeable)
+- `spruce_fence` — Spruce Fence (placeable)
+- `spruce_fence_gate` — Spruce Fence Gate (placeable)
+- `spruce_sign` — Spruce Sign (placeable)
+- `spruce_shelf` — Spruce Shelf (placeable)
+- `stripped_birch_log` — Stripped Birch Log (placeable)
+- `birch_wood` — Birch Wood (placeable)
+- `birch_planks` — Birch Planks (placeable)
+- `birch_stairs` — Birch Stairs (placeable)
+- `birch_slab` — Birch Slab (placeable)
+- `birch_door` — Birch Door (placeable)
+- `birch_trapdoor` — Birch Trapdoor (placeable)
+- `birch_fence` — Birch Fence (placeable)
+- `birch_fence_gate` — Birch Fence Gate (placeable)
+- `birch_sign` — Birch Sign (placeable)
+- `birch_shelf` — Birch Shelf (placeable)
+- `stripped_jungle_log` — Stripped Jungle Log (placeable)
+- `jungle_wood` — Jungle Wood (placeable)
+- `jungle_planks` — Jungle Planks (placeable)
+- `jungle_stairs` — Jungle Stairs (placeable)
+- `jungle_slab` — Jungle Slab (placeable)
+- `jungle_door` — Jungle Door (placeable)
+- `jungle_trapdoor` — Jungle Trapdoor (placeable)
+- `jungle_fence` — Jungle Fence (placeable)
+- `jungle_fence_gate` — Jungle Fence Gate (placeable)
+- `jungle_sign` — Jungle Sign (placeable)
+- `jungle_shelf` — Jungle Shelf (placeable)
+- `stripped_acacia_log` — Stripped Acacia Log (placeable)
+- `acacia_wood` — Acacia Wood (placeable)
+- `acacia_planks` — Acacia Planks (placeable)
+- `acacia_stairs` — Acacia Stairs (placeable)
+- `acacia_slab` — Acacia Slab (placeable)
+- `acacia_door` — Acacia Door (placeable)
+- `acacia_trapdoor` — Acacia Trapdoor (placeable)
+- `acacia_fence` — Acacia Fence (placeable)
+- `acacia_fence_gate` — Acacia Fence Gate (placeable)
+- `acacia_sign` — Acacia Sign (placeable)
+- `acacia_shelf` — Acacia Shelf (placeable)
+- `stripped_dark_oak_log` — Stripped Dark Oak Log (placeable)
+- `dark_oak_wood` — Dark Oak Wood (placeable)
+- `dark_oak_planks` — Dark Oak Planks (placeable)
+- `dark_oak_stairs` — Dark Oak Stairs (placeable)
+- `dark_oak_slab` — Dark Oak Slab (placeable)
+- `dark_oak_door` — Dark Oak Door (placeable)
+- `dark_oak_trapdoor` — Dark Oak Trapdoor (placeable)
+- `dark_oak_fence` — Dark Oak Fence (placeable)
+- `dark_oak_fence_gate` — Dark Oak Fence Gate (placeable)
+- `dark_oak_sign` — Dark Oak Sign (placeable)
+- `dark_oak_shelf` — Dark Oak Shelf (placeable)
+- `stripped_mangrove_log` — Stripped Mangrove Log (placeable)
+- `mangrove_wood` — Mangrove Wood (placeable)
+- `mangrove_planks` — Mangrove Planks (placeable)
+- `mangrove_stairs` — Mangrove Stairs (placeable)
+- `mangrove_slab` — Mangrove Slab (placeable)
+- `mangrove_door` — Mangrove Door (placeable)
+- `mangrove_trapdoor` — Mangrove Trapdoor (placeable)
+- `mangrove_fence` — Mangrove Fence (placeable)
+- `mangrove_fence_gate` — Mangrove Fence Gate (placeable)
+- `mangrove_sign` — Mangrove Sign (placeable)
+- `mangrove_shelf` — Mangrove Shelf (placeable)
+- `stripped_cherry_log` — Stripped Cherry Log (placeable)
+- `cherry_wood` — Cherry Wood (placeable)
+- `cherry_planks` — Cherry Planks (placeable)
+- `cherry_stairs` — Cherry Stairs (placeable)
+- `cherry_slab` — Cherry Slab (placeable)
+- `cherry_door` — Cherry Door (placeable)
+- `cherry_trapdoor` — Cherry Trapdoor (placeable)
+- `cherry_fence` — Cherry Fence (placeable)
+- `cherry_fence_gate` — Cherry Fence Gate (placeable)
+- `cherry_sign` — Cherry Sign (placeable)
+- `cherry_shelf` — Cherry Shelf (placeable)
+- `stripped_pale_oak_log` — Stripped Pale Oak Log (placeable)
+- `pale_oak_wood` — Pale Oak Wood (placeable)
+- `pale_oak_planks` — Pale Oak Planks (placeable)
+- `pale_oak_stairs` — Pale Oak Stairs (placeable)
+- `pale_oak_slab` — Pale Oak Slab (placeable)
+- `pale_oak_door` — Pale Oak Door (placeable)
+- `pale_oak_trapdoor` — Pale Oak Trapdoor (placeable)
+- `pale_oak_fence` — Pale Oak Fence (placeable)
+- `pale_oak_fence_gate` — Pale Oak Fence Gate (placeable)
+- `pale_oak_sign` — Pale Oak Sign (placeable)
+- `pale_oak_shelf` — Pale Oak Shelf (placeable)
+- `stripped_bamboo_log` — Stripped Bamboo Log (placeable)
+- `bamboo_wood` — Bamboo Wood (placeable)
+- `bamboo_planks` — Bamboo Planks (placeable)
+- `bamboo_stairs` — Bamboo Stairs (placeable)
+- `bamboo_slab` — Bamboo Slab (placeable)
+- `bamboo_door` — Bamboo Door (placeable)
+- `bamboo_trapdoor` — Bamboo Trapdoor (placeable)
+- `bamboo_fence` — Bamboo Fence (placeable)
+- `bamboo_fence_gate` — Bamboo Fence Gate (placeable)
+- `bamboo_sign` — Bamboo Sign (placeable)
+- `bamboo_shelf` — Bamboo Shelf (placeable)
+- `stripped_crimson_stem` — Stripped Crimson Stem (placeable)
+- `crimson_wood` — Crimson Wood (placeable)
+- `crimson_planks` — Crimson Planks (placeable)
+- `crimson_stairs` — Crimson Stairs (placeable)
+- `crimson_slab` — Crimson Slab (placeable)
+- `crimson_door` — Crimson Door (placeable)
+- `crimson_trapdoor` — Crimson Trapdoor (placeable)
+- `crimson_fence` — Crimson Fence (placeable)
+- `crimson_fence_gate` — Crimson Fence Gate (placeable)
+- `crimson_sign` — Crimson Sign (placeable)
+- `crimson_shelf` — Crimson Shelf (placeable)
+- `stripped_warped_stem` — Stripped Warped Stem (placeable)
+- `warped_wood` — Warped Wood (placeable)
+- `warped_planks` — Warped Planks (placeable)
+- `warped_stairs` — Warped Stairs (placeable)
+- `warped_slab` — Warped Slab (placeable)
+- `warped_door` — Warped Door (placeable)
+- `warped_trapdoor` — Warped Trapdoor (placeable)
+- `warped_fence` — Warped Fence (placeable)
+- `warped_fence_gate` — Warped Fence Gate (placeable)
+- `warped_sign` — Warped Sign (placeable)
+- `warped_shelf` — Warped Shelf (placeable)
+- `bamboo_block` — Bamboo Block (placeable)
+- `bamboo_mosaic` — Bamboo Mosaic (placeable)
+- `stone_stairs` — Stone Stairs (placeable)
+- `stone_slab` — Stone Slab (placeable)
+- `stone_wall` — Stone Wall (placeable)
+- `cobblestone_stairs` — Cobblestone Stairs (placeable)
+- `cobblestone_slab` — Cobblestone Slab (placeable)
+- `cobblestone_wall` — Cobblestone Wall (placeable)
+- `mossy_cobblestone` — Mossy Cobblestone (placeable)
+- `mossy_cobblestone_stairs` — Mossy Cobblestone Stairs (placeable)
+- `mossy_cobblestone_slab` — Mossy Cobblestone Slab (placeable)
+- `mossy_cobblestone_wall` — Mossy Cobblestone Wall (placeable)
+- `stone_bricks` — Stone Bricks (placeable)
+- `stone_bricks_stairs` — Stone Bricks Stairs (placeable)
+- `stone_bricks_slab` — Stone Bricks Slab (placeable)
+- `stone_bricks_wall` — Stone Bricks Wall (placeable)
+- `mossy_stone_bricks` — Mossy Stone Bricks (placeable)
+- `mossy_stone_bricks_stairs` — Mossy Stone Bricks Stairs (placeable)
+- `mossy_stone_bricks_slab` — Mossy Stone Bricks Slab (placeable)
+- `mossy_stone_bricks_wall` — Mossy Stone Bricks Wall (placeable)
+- `cracked_stone_bricks` — Cracked Stone Bricks (placeable)
+- `cracked_stone_bricks_stairs` — Cracked Stone Bricks Stairs (placeable)
+- `cracked_stone_bricks_slab` — Cracked Stone Bricks Slab (placeable)
+- `cracked_stone_bricks_wall` — Cracked Stone Bricks Wall (placeable)
+- `smooth_stone` — Smooth Stone (placeable)
+- `smooth_stone_stairs` — Smooth Stone Stairs (placeable)
+- `smooth_stone_slab` — Smooth Stone Slab (placeable)
+- `smooth_stone_wall` — Smooth Stone Wall (placeable)
+- `granite_stairs` — Granite Stairs (placeable)
+- `granite_slab` — Granite Slab (placeable)
+- `granite_wall` — Granite Wall (placeable)
+- `polished_granite` — Polished Granite (placeable)
+- `polished_granite_stairs` — Polished Granite Stairs (placeable)
+- `polished_granite_slab` — Polished Granite Slab (placeable)
+- `polished_granite_wall` — Polished Granite Wall (placeable)
+- `diorite_stairs` — Diorite Stairs (placeable)
+- `diorite_slab` — Diorite Slab (placeable)
+- `diorite_wall` — Diorite Wall (placeable)
+- `polished_diorite` — Polished Diorite (placeable)
+- `polished_diorite_stairs` — Polished Diorite Stairs (placeable)
+- `polished_diorite_slab` — Polished Diorite Slab (placeable)
+- `polished_diorite_wall` — Polished Diorite Wall (placeable)
+- `andesite_stairs` — Andesite Stairs (placeable)
+- `andesite_slab` — Andesite Slab (placeable)
+- `andesite_wall` — Andesite Wall (placeable)
+- `polished_andesite` — Polished Andesite (placeable)
+- `polished_andesite_stairs` — Polished Andesite Stairs (placeable)
+- `polished_andesite_slab` — Polished Andesite Slab (placeable)
+- `polished_andesite_wall` — Polished Andesite Wall (placeable)
+- `cobbled_deepslate_stairs` — Cobbled Deepslate Stairs (placeable)
+- `cobbled_deepslate_slab` — Cobbled Deepslate Slab (placeable)
+- `cobbled_deepslate_wall` — Cobbled Deepslate Wall (placeable)
+- `polished_deepslate` — Polished Deepslate (placeable)
+- `polished_deepslate_stairs` — Polished Deepslate Stairs (placeable)
+- `polished_deepslate_slab` — Polished Deepslate Slab (placeable)
+- `polished_deepslate_wall` — Polished Deepslate Wall (placeable)
+- `deepslate_bricks` — Deepslate Bricks (placeable)
+- `deepslate_bricks_stairs` — Deepslate Bricks Stairs (placeable)
+- `deepslate_bricks_slab` — Deepslate Bricks Slab (placeable)
+- `deepslate_bricks_wall` — Deepslate Bricks Wall (placeable)
+- `deepslate_tiles` — Deepslate Tiles (placeable)
+- `deepslate_tiles_stairs` — Deepslate Tiles Stairs (placeable)
+- `deepslate_tiles_slab` — Deepslate Tiles Slab (placeable)
+- `deepslate_tiles_wall` — Deepslate Tiles Wall (placeable)
+- `tuff_stairs` — Tuff Stairs (placeable)
+- `tuff_slab` — Tuff Slab (placeable)
+- `tuff_wall` — Tuff Wall (placeable)
+- `polished_tuff` — Polished Tuff (placeable)
+- `polished_tuff_stairs` — Polished Tuff Stairs (placeable)
+- `polished_tuff_slab` — Polished Tuff Slab (placeable)
+- `polished_tuff_wall` — Polished Tuff Wall (placeable)
+- `tuff_bricks` — Tuff Bricks (placeable)
+- `tuff_bricks_stairs` — Tuff Bricks Stairs (placeable)
+- `tuff_bricks_slab` — Tuff Bricks Slab (placeable)
+- `tuff_bricks_wall` — Tuff Bricks Wall (placeable)
+- `bricks` — Bricks (placeable)
+- `brick_stairs` — Brick Stairs (placeable)
+- `brick_slab` — Brick Slab (placeable)
+- `brick_wall` — Brick Wall (placeable)
+- `mud_bricks` — Mud Bricks (placeable)
+- `mud_bricks_stairs` — Mud Bricks Stairs (placeable)
+- `mud_bricks_slab` — Mud Bricks Slab (placeable)
+- `mud_bricks_wall` — Mud Bricks Wall (placeable)
+- `sandstone` — Sandstone (placeable)
+- `sandstone_stairs` — Sandstone Stairs (placeable)
+- `sandstone_slab` — Sandstone Slab (placeable)
+- `sandstone_wall` — Sandstone Wall (placeable)
+- `smooth_sandstone` — Smooth Sandstone (placeable)
+- `smooth_sandstone_stairs` — Smooth Sandstone Stairs (placeable)
+- `smooth_sandstone_slab` — Smooth Sandstone Slab (placeable)
+- `smooth_sandstone_wall` — Smooth Sandstone Wall (placeable)
+- `cut_sandstone` — Cut Sandstone (placeable)
+- `cut_sandstone_stairs` — Cut Sandstone Stairs (placeable)
+- `cut_sandstone_slab` — Cut Sandstone Slab (placeable)
+- `cut_sandstone_wall` — Cut Sandstone Wall (placeable)
+- `red_sandstone` — Red Sandstone (placeable)
+- `red_sandstone_stairs` — Red Sandstone Stairs (placeable)
+- `red_sandstone_slab` — Red Sandstone Slab (placeable)
+- `red_sandstone_wall` — Red Sandstone Wall (placeable)
+- `smooth_red_sandstone` — Smooth Red Sandstone (placeable)
+- `smooth_red_sandstone_stairs` — Smooth Red Sandstone Stairs (placeable)
+- `smooth_red_sandstone_slab` — Smooth Red Sandstone Slab (placeable)
+- `smooth_red_sandstone_wall` — Smooth Red Sandstone Wall (placeable)
+- `prismarine` — Prismarine (placeable)
+- `prismarine_stairs` — Prismarine Stairs (placeable)
+- `prismarine_slab` — Prismarine Slab (placeable)
+- `prismarine_wall` — Prismarine Wall (placeable)
+- `prismarine_bricks` — Prismarine Bricks (placeable)
+- `prismarine_bricks_stairs` — Prismarine Bricks Stairs (placeable)
+- `prismarine_bricks_slab` — Prismarine Bricks Slab (placeable)
+- `prismarine_bricks_wall` — Prismarine Bricks Wall (placeable)
+- `dark_prismarine` — Dark Prismarine (placeable)
+- `dark_prismarine_stairs` — Dark Prismarine Stairs (placeable)
+- `dark_prismarine_slab` — Dark Prismarine Slab (placeable)
+- `dark_prismarine_wall` — Dark Prismarine Wall (placeable)
+- `nether_bricks` — Nether Bricks (placeable)
+- `nether_bricks_stairs` — Nether Bricks Stairs (placeable)
+- `nether_bricks_slab` — Nether Bricks Slab (placeable)
+- `nether_bricks_wall` — Nether Bricks Wall (placeable)
+- `red_nether_bricks` — Red Nether Bricks (placeable)
+- `red_nether_bricks_stairs` — Red Nether Bricks Stairs (placeable)
+- `red_nether_bricks_slab` — Red Nether Bricks Slab (placeable)
+- `red_nether_bricks_wall` — Red Nether Bricks Wall (placeable)
+- `blackstone_stairs` — Blackstone Stairs (placeable)
+- `blackstone_slab` — Blackstone Slab (placeable)
+- `blackstone_wall` — Blackstone Wall (placeable)
+- `polished_blackstone` — Polished Blackstone (placeable)
+- `polished_blackstone_stairs` — Polished Blackstone Stairs (placeable)
+- `polished_blackstone_slab` — Polished Blackstone Slab (placeable)
+- `polished_blackstone_wall` — Polished Blackstone Wall (placeable)
+- `polished_blackstone_bricks` — Polished Blackstone Bricks (placeable)
+- `polished_blackstone_bricks_stairs` — Polished Blackstone Bricks Stairs (placeable)
+- `polished_blackstone_bricks_slab` — Polished Blackstone Bricks Slab (placeable)
+- `polished_blackstone_bricks_wall` — Polished Blackstone Bricks Wall (placeable)
+- `end_stone_bricks` — End Stone Bricks (placeable)
+- `end_stone_bricks_stairs` — End Stone Bricks Stairs (placeable)
+- `end_stone_bricks_slab` — End Stone Bricks Slab (placeable)
+- `end_stone_bricks_wall` — End Stone Bricks Wall (placeable)
+- `purpur_block` — Purpur Block (placeable)
+- `purpur_stairs` — Purpur Stairs (placeable)
+- `purpur_slab` — Purpur Slab (placeable)
+- `purpur_wall` — Purpur Wall (placeable)
+- `purpur_pillar` — Purpur Pillar (placeable)
+- `purpur_pillar_stairs` — Purpur Pillar Stairs (placeable)
+- `purpur_pillar_slab` — Purpur Pillar Slab (placeable)
+- `purpur_pillar_wall` — Purpur Pillar Wall (placeable)
+- `quartz_block` — Quartz Block (placeable)
+- `quartz_stairs` — Quartz Stairs (placeable)
+- `quartz_slab` — Quartz Slab (placeable)
+- `quartz_wall` — Quartz Wall (placeable)
+- `smooth_quartz` — Smooth Quartz (placeable)
+- `smooth_quartz_stairs` — Smooth Quartz Stairs (placeable)
+- `smooth_quartz_slab` — Smooth Quartz Slab (placeable)
+- `smooth_quartz_wall` — Smooth Quartz Wall (placeable)
+- `quartz_bricks` — Quartz Bricks (placeable)
+- `quartz_bricks_stairs` — Quartz Bricks Stairs (placeable)
+- `quartz_bricks_slab` — Quartz Bricks Slab (placeable)
+- `quartz_bricks_wall` — Quartz Bricks Wall (placeable)
+- `sulfur_bricks` — Sulfur Bricks (placeable)
+- `sulfur_bricks_stairs` — Sulfur Bricks Stairs (placeable)
+- `sulfur_bricks_slab` — Sulfur Bricks Slab (placeable)
+- `sulfur_bricks_wall` — Sulfur Bricks Wall (placeable)
+- `polished_sulfur` — Polished Sulfur (placeable)
+- `polished_sulfur_stairs` — Polished Sulfur Stairs (placeable)
+- `polished_sulfur_slab` — Polished Sulfur Slab (placeable)
+- `polished_sulfur_wall` — Polished Sulfur Wall (placeable)
+- `cinnabar_bricks` — Cinnabar Bricks (placeable)
+- `cinnabar_bricks_stairs` — Cinnabar Bricks Stairs (placeable)
+- `cinnabar_bricks_slab` — Cinnabar Bricks Slab (placeable)
+- `cinnabar_bricks_wall` — Cinnabar Bricks Wall (placeable)
+- `polished_cinnabar` — Polished Cinnabar (placeable)
+- `polished_cinnabar_stairs` — Polished Cinnabar Stairs (placeable)
+- `polished_cinnabar_slab` — Polished Cinnabar Slab (placeable)
+- `polished_cinnabar_wall` — Polished Cinnabar Wall (placeable)
+- `chiseled_stone_bricks` — Chiseled Stone Bricks (placeable)
+- `chiseled_sandstone` — Chiseled Sandstone (placeable)
+- `chiseled_red_sandstone` — Chiseled Red Sandstone (placeable)
+- `chiseled_quartz_block` — Chiseled Quartz Block (placeable)
+- `quartz_pillar` — Quartz Pillar (placeable)
+- `sea_lantern` — Sea Lantern (placeable)
+- `glass` — Glass (placeable)
+- `glass_pane` — Glass Pane (placeable)
+- `iron_bars` — Iron Bars (placeable)
+- `chain` — Chain (placeable)
+- `skeleton_skull` — Skeleton Skull (placeable)
+- `honeycomb_block` — Honeycomb Block (placeable)
+- `nether_brick_fence` — Nether Brick Fence (placeable)
+- `resin_block` — Resin Block (placeable)
+- `resin_bricks` — Resin Bricks (placeable)
+- `resin_brick_stairs` — Resin Brick Stairs (placeable)
+- `resin_brick_slab` — Resin Brick Slab (placeable)
+
+## Ingredients
+
+- `coal` — Coal
+- `raw_copper` — Raw Copper
+- `copper_ingot` — Copper Ingot
+- `copper_nugget` — Copper Nugget
+- `raw_iron` — Raw Iron
+- `iron_ingot` — Iron Ingot
+- `iron_nugget` — Iron Nugget
+- `raw_gold` — Raw Gold
+- `gold_ingot` — Gold Ingot
+- `gold_nugget` — Gold Nugget
+- `redstone` — Redstone (placeable)
+- `lapis_lazuli` — Lapis Lazuli
+- `diamond` — Diamond
+- `emerald` — Emerald
+- `netherite_scrap` — Netherite Scrap
+- `netherite_ingot` — Netherite Ingot
+- `netherite_upgrade_smithing_template` — Netherite Upgrade Smithing Template
+- `quartz` — Quartz
+- `white_dye` — White Dye
+- `orange_dye` — Orange Dye
+- `magenta_dye` — Magenta Dye
+- `light_blue_dye` — Light Blue Dye
+- `yellow_dye` — Yellow Dye
+- `lime_dye` — Lime Dye
+- `pink_dye` — Pink Dye
+- `gray_dye` — Gray Dye
+- `light_gray_dye` — Light Gray Dye
+- `cyan_dye` — Cyan Dye
+- `purple_dye` — Purple Dye
+- `blue_dye` — Blue Dye
+- `brown_dye` — Brown Dye
+- `green_dye` — Green Dye
+- `red_dye` — Red Dye
+- `black_dye` — Black Dye
+- `stick` — Stick
+- `charcoal` — Charcoal
+- `flint` — Flint
+- `string` — String
+- `feather` — Feather
+- `leather` — Leather
+- `bone` — Bone
+- `bone_meal` — Bone Meal
+- `gunpowder` — Gunpowder
+- `rotten_flesh` — Rotten Flesh
+- `spider_eye` — Spider Eye
+- `fermented_spider_eye` — Fermented Spider Eye
+- `blaze_rod` — Blaze Rod
+- `blaze_powder` — Blaze Powder
+- `ghast_tear` — Ghast Tear
+- `magma_cream` — Magma Cream
+- `slime_ball` — Slime Ball
+- `shulker_shell` — Shulker Shell
+- `nether_star` — Nether Star
+- `wheat` — Wheat
+- `wheat_seeds` — Wheat Seeds
+- `beetroot_seeds` — Beetroot Seeds
+- `pumpkin_seeds` — Pumpkin Seeds
+- `melon_seeds` — Melon Seeds
+- `sugar` — Sugar
+- `paper` — Paper
+- `book` — Book
+- `enchanted_book` — Enchanted Book
+- `ink_sac` — Ink Sac
+- `glow_ink_sac` — Glow Ink Sac
+- `clay_ball` — Clay Ball
+- `brick` — Brick
+- `nether_brick` — Nether Brick
+- `honeycomb` — Honeycomb
+- `honey_bottle` — Honey Bottle
+- `amethyst_shard` — Amethyst Shard
+- `prismarine_shard` — Prismarine Shard
+- `prismarine_crystals` — Prismarine Crystals
+- `rabbit_hide` — Rabbit Hide
+- `rabbit_foot` — Rabbit Foot
+- `egg` — Egg
+- `snowball` — Snowball
+- `experience_bottle` — Experience Bottle
+- `breeze_rod` — Breeze Rod
+- `heavy_core` — Heavy Core
+- `resin_clump` — Resin Clump
+- `echo_shard` — Echo Shard
+- `scute` — Scute
+- `armadillo_scute` — Armadillo Scute
+- `glowstone_dust` — Glowstone Dust
+- `glistering_melon_slice` — Glistering Melon Slice
+- `nautilus_shell` — Nautilus Shell
+- `phantom_membrane` — Phantom Membrane
+- `torchflower_seeds` — Torchflower Seeds
+- `popped_chorus_fruit` — Popped Chorus Fruit
+
+## Redstone
+
+- `oak_button` — Oak Button (placeable)
+- `oak_pressure_plate` — Oak Pressure Plate (placeable)
+- `spruce_button` — Spruce Button (placeable)
+- `spruce_pressure_plate` — Spruce Pressure Plate (placeable)
+- `birch_button` — Birch Button (placeable)
+- `birch_pressure_plate` — Birch Pressure Plate (placeable)
+- `jungle_button` — Jungle Button (placeable)
+- `jungle_pressure_plate` — Jungle Pressure Plate (placeable)
+- `acacia_button` — Acacia Button (placeable)
+- `acacia_pressure_plate` — Acacia Pressure Plate (placeable)
+- `dark_oak_button` — Dark Oak Button (placeable)
+- `dark_oak_pressure_plate` — Dark Oak Pressure Plate (placeable)
+- `mangrove_button` — Mangrove Button (placeable)
+- `mangrove_pressure_plate` — Mangrove Pressure Plate (placeable)
+- `cherry_button` — Cherry Button (placeable)
+- `cherry_pressure_plate` — Cherry Pressure Plate (placeable)
+- `pale_oak_button` — Pale Oak Button (placeable)
+- `pale_oak_pressure_plate` — Pale Oak Pressure Plate (placeable)
+- `bamboo_button` — Bamboo Button (placeable)
+- `bamboo_pressure_plate` — Bamboo Pressure Plate (placeable)
+- `crimson_button` — Crimson Button (placeable)
+- `crimson_pressure_plate` — Crimson Pressure Plate (placeable)
+- `warped_button` — Warped Button (placeable)
+- `warped_pressure_plate` — Warped Pressure Plate (placeable)
+- `sculk_sensor` — Sculk Sensor (placeable)
+- `dispenser` — Dispenser (placeable)
+- `dropper` — Dropper (placeable)
+- `observer` — Observer (placeable)
+- `piston` — Piston (placeable)
+- `sticky_piston` — Sticky Piston (placeable)
+- `redstone_lamp` — Redstone Lamp (placeable)
+- `target` — Target (placeable)
+- `hopper` — Hopper (placeable)
+- `tnt` — Tnt (placeable)
+- `iron_door` — Iron Door (placeable)
+- `iron_trapdoor` — Iron Trapdoor (placeable)
+- `redstone_wire` — Redstone Wire (placeable)
+- `redstone_wire_on` — Redstone Wire On (State) (placeable)
+- `redstone_lamp_on` — Redstone Lamp On (State) (placeable)
+- `lever` — Lever (placeable)
+- `lever_on` — Lever On (State) (placeable)
+- `stone_button` — Stone Button (placeable)
+- `stone_pressure_plate` — Stone Pressure Plate (placeable)
+- `repeater` — Repeater (placeable)
+- `comparator` — Comparator (placeable)
+- `daylight_detector` — Daylight Detector (placeable)
+- `redstone_torch` — Redstone Torch (placeable)
+- `redstone_torch_off` — Redstone Torch Off (placeable)
+- `rail` — Rail (placeable)
+- `powered_rail` — Powered Rail (placeable)
+- `detector_rail` — Detector Rail (placeable)
+- `activator_rail` — Activator Rail (placeable)
+- `slime_block` — Slime Block (placeable)
+- `honey_block` — Honey Block (placeable)
+- `tripwire_hook` — Tripwire Hook
+- `iron_trapdoor_open` — Iron Trapdoor Open (placeable)
+- `redstone_dust` — Redstone Dust (placeable)
+- `redstone_dust_on` — Redstone Dust On (State) (placeable)
+- `piston_head` — Piston Head (placeable)
+- `iron_door_open` — Iron Door Open (State) (placeable)
+
+## Tools
+
+- `oak_boat` — Oak Boat
+- `spruce_boat` — Spruce Boat
+- `birch_boat` — Birch Boat
+- `jungle_boat` — Jungle Boat
+- `acacia_boat` — Acacia Boat
+- `dark_oak_boat` — Dark Oak Boat
+- `mangrove_boat` — Mangrove Boat
+- `cherry_boat` — Cherry Boat
+- `pale_oak_boat` — Pale Oak Boat
+- `bamboo_boat` — Bamboo Boat
+- `wooden_pickaxe` — Wooden Pickaxe
+- `wooden_axe` — Wooden Axe
+- `wooden_shovel` — Wooden Shovel
+- `wooden_hoe` — Wooden Hoe
+- `stone_pickaxe` — Stone Pickaxe
+- `stone_axe` — Stone Axe
+- `stone_shovel` — Stone Shovel
+- `stone_hoe` — Stone Hoe
+- `copper_pickaxe` — Copper Pickaxe
+- `copper_axe` — Copper Axe
+- `copper_shovel` — Copper Shovel
+- `copper_hoe` — Copper Hoe
+- `iron_pickaxe` — Iron Pickaxe
+- `iron_axe` — Iron Axe
+- `iron_shovel` — Iron Shovel
+- `iron_hoe` — Iron Hoe
+- `golden_pickaxe` — Golden Pickaxe
+- `golden_axe` — Golden Axe
+- `golden_shovel` — Golden Shovel
+- `golden_hoe` — Golden Hoe
+- `diamond_pickaxe` — Diamond Pickaxe
+- `diamond_axe` — Diamond Axe
+- `diamond_shovel` — Diamond Shovel
+- `diamond_hoe` — Diamond Hoe
+- `netherite_pickaxe` — Netherite Pickaxe
+- `netherite_axe` — Netherite Axe
+- `netherite_shovel` — Netherite Shovel
+- `netherite_hoe` — Netherite Hoe
+- `fishing_rod` — Fishing Rod
+- `shears` — Shears
+- `flint_and_steel` — Flint And Steel
+- `elytra` — Elytra
+- `bucket` — Bucket
+- `water_bucket` — Water Bucket
+- `lava_bucket` — Lava Bucket
+- `milk_bucket` — Milk Bucket
+- `powder_snow_bucket` — Powder Snow Bucket
+- `compass` — Compass
+- `clock` — Clock
+- `spyglass` — Spyglass
+- `brush` — Brush
+- `lead` — Lead
+- `saddle` — Saddle
+- `harness` — Harness
+- `firework_rocket` — Firework Rocket
+- `minecart` — Minecart
+- `chest_minecart` — Chest Minecart
+- `carrot_on_a_stick` — Carrot On A Stick
+- `warped_fungus_on_a_stick` — Warped Fungus On A Stick
+- `ender_pearl` — Ender Pearl
+- `eye_of_ender` — Eye Of Ender
+- `end_crystal` — End Crystal
+- `glass_bottle` — Glass Bottle
+- `tropical_fish_bucket` — Tropical Fish Bucket
+
+## Colored
+
+- `white_wool` — White Wool (placeable)
+- `white_concrete` — White Concrete (placeable)
+- `white_concrete_powder` — White Concrete Powder (placeable)
+- `white_terracotta` — White Terracotta (placeable)
+- `white_glazed_terracotta` — White Glazed Terracotta (placeable)
+- `white_stained_glass` — White Stained Glass (placeable)
+- `white_stained_glass_pane` — White Stained Glass Pane (placeable)
+- `white_carpet` — White Carpet (placeable)
+- `orange_wool` — Orange Wool (placeable)
+- `orange_concrete` — Orange Concrete (placeable)
+- `orange_concrete_powder` — Orange Concrete Powder (placeable)
+- `orange_terracotta` — Orange Terracotta (placeable)
+- `orange_glazed_terracotta` — Orange Glazed Terracotta (placeable)
+- `orange_stained_glass` — Orange Stained Glass (placeable)
+- `orange_stained_glass_pane` — Orange Stained Glass Pane (placeable)
+- `orange_carpet` — Orange Carpet (placeable)
+- `magenta_wool` — Magenta Wool (placeable)
+- `magenta_concrete` — Magenta Concrete (placeable)
+- `magenta_concrete_powder` — Magenta Concrete Powder (placeable)
+- `magenta_terracotta` — Magenta Terracotta (placeable)
+- `magenta_glazed_terracotta` — Magenta Glazed Terracotta (placeable)
+- `magenta_stained_glass` — Magenta Stained Glass (placeable)
+- `magenta_stained_glass_pane` — Magenta Stained Glass Pane (placeable)
+- `magenta_carpet` — Magenta Carpet (placeable)
+- `light_blue_wool` — Light Blue Wool (placeable)
+- `light_blue_concrete` — Light Blue Concrete (placeable)
+- `light_blue_concrete_powder` — Light Blue Concrete Powder (placeable)
+- `light_blue_terracotta` — Light Blue Terracotta (placeable)
+- `light_blue_glazed_terracotta` — Light Blue Glazed Terracotta (placeable)
+- `light_blue_stained_glass` — Light Blue Stained Glass (placeable)
+- `light_blue_stained_glass_pane` — Light Blue Stained Glass Pane (placeable)
+- `light_blue_carpet` — Light Blue Carpet (placeable)
+- `yellow_wool` — Yellow Wool (placeable)
+- `yellow_concrete` — Yellow Concrete (placeable)
+- `yellow_concrete_powder` — Yellow Concrete Powder (placeable)
+- `yellow_terracotta` — Yellow Terracotta (placeable)
+- `yellow_glazed_terracotta` — Yellow Glazed Terracotta (placeable)
+- `yellow_stained_glass` — Yellow Stained Glass (placeable)
+- `yellow_stained_glass_pane` — Yellow Stained Glass Pane (placeable)
+- `yellow_carpet` — Yellow Carpet (placeable)
+- `lime_wool` — Lime Wool (placeable)
+- `lime_concrete` — Lime Concrete (placeable)
+- `lime_concrete_powder` — Lime Concrete Powder (placeable)
+- `lime_terracotta` — Lime Terracotta (placeable)
+- `lime_glazed_terracotta` — Lime Glazed Terracotta (placeable)
+- `lime_stained_glass` — Lime Stained Glass (placeable)
+- `lime_stained_glass_pane` — Lime Stained Glass Pane (placeable)
+- `lime_carpet` — Lime Carpet (placeable)
+- `pink_wool` — Pink Wool (placeable)
+- `pink_concrete` — Pink Concrete (placeable)
+- `pink_concrete_powder` — Pink Concrete Powder (placeable)
+- `pink_terracotta` — Pink Terracotta (placeable)
+- `pink_glazed_terracotta` — Pink Glazed Terracotta (placeable)
+- `pink_stained_glass` — Pink Stained Glass (placeable)
+- `pink_stained_glass_pane` — Pink Stained Glass Pane (placeable)
+- `pink_carpet` — Pink Carpet (placeable)
+- `gray_wool` — Gray Wool (placeable)
+- `gray_concrete` — Gray Concrete (placeable)
+- `gray_concrete_powder` — Gray Concrete Powder (placeable)
+- `gray_terracotta` — Gray Terracotta (placeable)
+- `gray_glazed_terracotta` — Gray Glazed Terracotta (placeable)
+- `gray_stained_glass` — Gray Stained Glass (placeable)
+- `gray_stained_glass_pane` — Gray Stained Glass Pane (placeable)
+- `gray_carpet` — Gray Carpet (placeable)
+- `light_gray_wool` — Light Gray Wool (placeable)
+- `light_gray_concrete` — Light Gray Concrete (placeable)
+- `light_gray_concrete_powder` — Light Gray Concrete Powder (placeable)
+- `light_gray_terracotta` — Light Gray Terracotta (placeable)
+- `light_gray_glazed_terracotta` — Light Gray Glazed Terracotta (placeable)
+- `light_gray_stained_glass` — Light Gray Stained Glass (placeable)
+- `light_gray_stained_glass_pane` — Light Gray Stained Glass Pane (placeable)
+- `light_gray_carpet` — Light Gray Carpet (placeable)
+- `cyan_wool` — Cyan Wool (placeable)
+- `cyan_concrete` — Cyan Concrete (placeable)
+- `cyan_concrete_powder` — Cyan Concrete Powder (placeable)
+- `cyan_terracotta` — Cyan Terracotta (placeable)
+- `cyan_glazed_terracotta` — Cyan Glazed Terracotta (placeable)
+- `cyan_stained_glass` — Cyan Stained Glass (placeable)
+- `cyan_stained_glass_pane` — Cyan Stained Glass Pane (placeable)
+- `cyan_carpet` — Cyan Carpet (placeable)
+- `purple_wool` — Purple Wool (placeable)
+- `purple_concrete` — Purple Concrete (placeable)
+- `purple_concrete_powder` — Purple Concrete Powder (placeable)
+- `purple_terracotta` — Purple Terracotta (placeable)
+- `purple_glazed_terracotta` — Purple Glazed Terracotta (placeable)
+- `purple_stained_glass` — Purple Stained Glass (placeable)
+- `purple_stained_glass_pane` — Purple Stained Glass Pane (placeable)
+- `purple_carpet` — Purple Carpet (placeable)
+- `blue_wool` — Blue Wool (placeable)
+- `blue_concrete` — Blue Concrete (placeable)
+- `blue_concrete_powder` — Blue Concrete Powder (placeable)
+- `blue_terracotta` — Blue Terracotta (placeable)
+- `blue_glazed_terracotta` — Blue Glazed Terracotta (placeable)
+- `blue_stained_glass` — Blue Stained Glass (placeable)
+- `blue_stained_glass_pane` — Blue Stained Glass Pane (placeable)
+- `blue_carpet` — Blue Carpet (placeable)
+- `brown_wool` — Brown Wool (placeable)
+- `brown_concrete` — Brown Concrete (placeable)
+- `brown_concrete_powder` — Brown Concrete Powder (placeable)
+- `brown_terracotta` — Brown Terracotta (placeable)
+- `brown_glazed_terracotta` — Brown Glazed Terracotta (placeable)
+- `brown_stained_glass` — Brown Stained Glass (placeable)
+- `brown_stained_glass_pane` — Brown Stained Glass Pane (placeable)
+- `brown_carpet` — Brown Carpet (placeable)
+- `green_wool` — Green Wool (placeable)
+- `green_concrete` — Green Concrete (placeable)
+- `green_concrete_powder` — Green Concrete Powder (placeable)
+- `green_terracotta` — Green Terracotta (placeable)
+- `green_glazed_terracotta` — Green Glazed Terracotta (placeable)
+- `green_stained_glass` — Green Stained Glass (placeable)
+- `green_stained_glass_pane` — Green Stained Glass Pane (placeable)
+- `green_carpet` — Green Carpet (placeable)
+- `red_wool` — Red Wool (placeable)
+- `red_concrete` — Red Concrete (placeable)
+- `red_concrete_powder` — Red Concrete Powder (placeable)
+- `red_terracotta` — Red Terracotta (placeable)
+- `red_glazed_terracotta` — Red Glazed Terracotta (placeable)
+- `red_stained_glass` — Red Stained Glass (placeable)
+- `red_stained_glass_pane` — Red Stained Glass Pane (placeable)
+- `red_carpet` — Red Carpet (placeable)
+- `black_wool` — Black Wool (placeable)
+- `black_concrete` — Black Concrete (placeable)
+- `black_concrete_powder` — Black Concrete Powder (placeable)
+- `black_terracotta` — Black Terracotta (placeable)
+- `black_glazed_terracotta` — Black Glazed Terracotta (placeable)
+- `black_stained_glass` — Black Stained Glass (placeable)
+- `black_stained_glass_pane` — Black Stained Glass Pane (placeable)
+- `black_carpet` — Black Carpet (placeable)
+- `terracotta` — Terracotta (placeable)
+
+## Combat
+
+- `wooden_sword` — Wooden Sword
+- `wooden_spear` — Wooden Spear
+- `stone_sword` — Stone Sword
+- `stone_spear` — Stone Spear
+- `copper_sword` — Copper Sword
+- `copper_spear` — Copper Spear
+- `iron_sword` — Iron Sword
+- `iron_spear` — Iron Spear
+- `golden_sword` — Golden Sword
+- `golden_spear` — Golden Spear
+- `diamond_sword` — Diamond Sword
+- `diamond_spear` — Diamond Spear
+- `netherite_sword` — Netherite Sword
+- `netherite_spear` — Netherite Spear
+- `leather_helmet` — Leather Helmet
+- `leather_chestplate` — Leather Chestplate
+- `leather_leggings` — Leather Leggings
+- `leather_boots` — Leather Boots
+- `copper_helmet` — Copper Helmet
+- `copper_chestplate` — Copper Chestplate
+- `copper_leggings` — Copper Leggings
+- `copper_boots` — Copper Boots
+- `golden_helmet` — Golden Helmet
+- `golden_chestplate` — Golden Chestplate
+- `golden_leggings` — Golden Leggings
+- `golden_boots` — Golden Boots
+- `iron_helmet` — Iron Helmet
+- `iron_chestplate` — Iron Chestplate
+- `iron_leggings` — Iron Leggings
+- `iron_boots` — Iron Boots
+- `diamond_helmet` — Diamond Helmet
+- `diamond_chestplate` — Diamond Chestplate
+- `diamond_leggings` — Diamond Leggings
+- `diamond_boots` — Diamond Boots
+- `netherite_helmet` — Netherite Helmet
+- `netherite_chestplate` — Netherite Chestplate
+- `netherite_leggings` — Netherite Leggings
+- `netherite_boots` — Netherite Boots
+- `bow` — Bow
+- `crossbow` — Crossbow
+- `shield` — Shield
+- `trident` — Trident
+- `mace` — Mace
+- `arrow` — Arrow
+- `spectral_arrow` — Spectral Arrow
+- `totem_of_undying` — Totem Of Undying
+
+## Food
+
+- `water_bottle` — Water Bottle
+- `potion_healing` — Potion Healing
+- `potion_regeneration` — Potion Regeneration
+- `potion_strength` — Potion Strength
+- `potion_swiftness` — Potion Swiftness
+- `potion_fire_resistance` — Potion Fire Resistance
+- `potion_night_vision` — Potion Night Vision
+- `awkward_potion` — Awkward Potion
+- `apple` — Apple
+- `bread` — Bread
+- `beef` — Beef
+- `cooked_beef` — Cooked Beef
+- `porkchop` — Porkchop
+- `cooked_porkchop` — Cooked Porkchop
+- `chicken` — Chicken
+- `cooked_chicken` — Cooked Chicken
+- `mutton` — Mutton
+- `cooked_mutton` — Cooked Mutton
+- `rabbit` — Rabbit
+- `cooked_rabbit` — Cooked Rabbit
+- `cod` — Cod
+- `cooked_cod` — Cooked Cod
+- `salmon` — Salmon
+- `cooked_salmon` — Cooked Salmon
+- `potato` — Potato
+- `baked_potato` — Baked Potato
+- `carrot` — Carrot
+- `golden_carrot` — Golden Carrot
+- `golden_apple` — Golden Apple
+- `sweet_berries` — Sweet Berries
+- `glow_berries` — Glow Berries
+- `melon_slice` — Melon Slice
+- `beetroot` — Beetroot
+- `cookie` — Cookie
+- `pumpkin_pie` — Pumpkin Pie
+- `mushroom_stew` — Mushroom Stew
+- `rabbit_stew` — Rabbit Stew
+- `beetroot_soup` — Beetroot Soup
+- `chorus_fruit` — Chorus Fruit
+- `dried_kelp` — Dried Kelp
+- `raw_beef` — Raw Beef
+- `raw_porkchop` — Raw Porkchop
+- `raw_chicken` — Raw Chicken
+- `raw_mutton` — Raw Mutton
+- `raw_rabbit` — Raw Rabbit
+- `raw_cod` — Raw Cod
+- `raw_salmon` — Raw Salmon
+- `pufferfish` — Pufferfish
+- `tropical_fish` — Tropical Fish
+- `potion_speed` — Potion Speed
+
+## Spawn Eggs
+
+- `pig_spawn_egg` — Pig Spawn Egg
+- `cow_spawn_egg` — Cow Spawn Egg
+- `sheep_spawn_egg` — Sheep Spawn Egg
+- `chicken_spawn_egg` — Chicken Spawn Egg
+- `villager_spawn_egg` — Villager Spawn Egg
+- `horse_spawn_egg` — Horse Spawn Egg
+- `wolf_spawn_egg` — Wolf Spawn Egg
+- `iron_golem_spawn_egg` — Iron Golem Spawn Egg
+- `zombie_spawn_egg` — Zombie Spawn Egg
+- `skeleton_spawn_egg` — Skeleton Spawn Egg
+- `creeper_spawn_egg` — Creeper Spawn Egg
+- `spider_spawn_egg` — Spider Spawn Egg
+- `enderman_spawn_egg` — Enderman Spawn Egg
+- `slime_spawn_egg` — Slime Spawn Egg
+- `witch_spawn_egg` — Witch Spawn Egg
+- `drowned_spawn_egg` — Drowned Spawn Egg
+- `ghast_spawn_egg` — Ghast Spawn Egg
+- `blaze_spawn_egg` — Blaze Spawn Egg
+- `piglin_spawn_egg` — Piglin Spawn Egg
+- `zombified_piglin_spawn_egg` — Zombified Piglin Spawn Egg
+- `hoglin_spawn_egg` — Hoglin Spawn Egg
+- `magma_cube_spawn_egg` — Magma Cube Spawn Egg
+- `wither_skeleton_spawn_egg` — Wither Skeleton Spawn Egg
+- `strider_spawn_egg` — Strider Spawn Egg
+- `shulker_spawn_egg` — Shulker Spawn Egg
+- `ender_dragon_spawn_egg` — Ender Dragon Spawn Egg
+- `wither_spawn_egg` — Wither Spawn Egg
+- `allay_spawn_egg` — Allay Spawn Egg
+- `armadillo_spawn_egg` — Armadillo Spawn Egg
+- `axolotl_spawn_egg` — Axolotl Spawn Egg
+- `bat_spawn_egg` — Bat Spawn Egg
+- `camel_spawn_egg` — Camel Spawn Egg
+- `cat_spawn_egg` — Cat Spawn Egg
+- `cod_spawn_egg` — Cod Spawn Egg
+- `dolphin_spawn_egg` — Dolphin Spawn Egg
+- `donkey_spawn_egg` — Donkey Spawn Egg
+- `fox_spawn_egg` — Fox Spawn Egg
+- `frog_spawn_egg` — Frog Spawn Egg
+- `glow_squid_spawn_egg` — Glow Squid Spawn Egg
+- `goat_spawn_egg` — Goat Spawn Egg
+- `happy_ghast_spawn_egg` — Happy Ghast Spawn Egg
+- `ghastling_spawn_egg` — Ghastling Spawn Egg
+- `llama_spawn_egg` — Llama Spawn Egg
+- `mooshroom_spawn_egg` — Mooshroom Spawn Egg
+- `mule_spawn_egg` — Mule Spawn Egg
+- `nautilus_spawn_egg` — Nautilus Spawn Egg
+- `ocelot_spawn_egg` — Ocelot Spawn Egg
+- `panda_spawn_egg` — Panda Spawn Egg
+- `parrot_spawn_egg` — Parrot Spawn Egg
+- `polar_bear_spawn_egg` — Polar Bear Spawn Egg
+- `pufferfish_spawn_egg` — Pufferfish Spawn Egg
+- `rabbit_spawn_egg` — Rabbit Spawn Egg
+- `salmon_spawn_egg` — Salmon Spawn Egg
+- `skeleton_horse_spawn_egg` — Skeleton Horse Spawn Egg
+- `sniffer_spawn_egg` — Sniffer Spawn Egg
+- `snow_golem_spawn_egg` — Snow Golem Spawn Egg
+- `squid_spawn_egg` — Squid Spawn Egg
+- `tadpole_spawn_egg` — Tadpole Spawn Egg
+- `trader_llama_spawn_egg` — Trader Llama Spawn Egg
+- `tropical_fish_spawn_egg` — Tropical Fish Spawn Egg
+- `turtle_spawn_egg` — Turtle Spawn Egg
+- `wandering_trader_spawn_egg` — Wandering Trader Spawn Egg
+- `zombie_horse_spawn_egg` — Zombie Horse Spawn Egg
+- `copper_golem_spawn_egg` — Copper Golem Spawn Egg
+- `sulfur_cube_spawn_egg` — Sulfur Cube Spawn Egg
+- `bee_spawn_egg` — Bee Spawn Egg
+- `bogged_spawn_egg` — Bogged Spawn Egg
+- `breeze_spawn_egg` — Breeze Spawn Egg
+- `cave_spider_spawn_egg` — Cave Spider Spawn Egg
+- `creaking_spawn_egg` — Creaking Spawn Egg
+- `elder_guardian_spawn_egg` — Elder Guardian Spawn Egg
+- `endermite_spawn_egg` — Endermite Spawn Egg
+- `evoker_spawn_egg` — Evoker Spawn Egg
+- `guardian_spawn_egg` — Guardian Spawn Egg
+- `husk_spawn_egg` — Husk Spawn Egg
+- `parched_spawn_egg` — Parched Spawn Egg
+- `phantom_spawn_egg` — Phantom Spawn Egg
+- `piglin_brute_spawn_egg` — Piglin Brute Spawn Egg
+- `pillager_spawn_egg` — Pillager Spawn Egg
+- `ravager_spawn_egg` — Ravager Spawn Egg
+- `silverfish_spawn_egg` — Silverfish Spawn Egg
+- `stray_spawn_egg` — Stray Spawn Egg
+- `vex_spawn_egg` — Vex Spawn Egg
+- `vindicator_spawn_egg` — Vindicator Spawn Egg
+- `warden_spawn_egg` — Warden Spawn Egg
+- `zoglin_spawn_egg` — Zoglin Spawn Egg
+- `zombie_villager_spawn_egg` — Zombie Villager Spawn Egg
+- `zombie_nautilus_spawn_egg` — Zombie Nautilus Spawn Egg
+- `camel_husk_spawn_egg` — Camel Husk Spawn Egg
+
+## Recipes
+
+For shaped recipes, rows are separated by `/`; layouts can be mirrored. Smelting uses a fuelled furnace. Smithing upgrades use the station interface.
+
+- **coal_block × 1** [crafting]: `coal coal coal / coal coal coal / coal coal coal`
+- **coal × 9** [crafting, shapeless]: `coal_block`
+- **coal × 1** [smelting]: `coal_ore`
+- **coal × 1** [smelting]: `deepslate_coal_ore`
+- **copper_block × 1** [crafting]: `copper_ingot copper_ingot copper_ingot / copper_ingot copper_ingot copper_ingot / copper_ingot copper_ingot copper_ingot`
+- **copper_ingot × 9** [crafting, shapeless]: `copper_block`
+- **copper_ingot × 1** [smelting]: `copper_ore`
+- **copper_ingot × 1** [smelting]: `deepslate_copper_ore`
+- **copper_ingot × 1** [smelting]: `raw_copper`
+- **copper_nugget × 9** [crafting, shapeless]: `copper_ingot`
+- **copper_ingot × 1** [crafting]: `copper_nugget copper_nugget copper_nugget / copper_nugget copper_nugget copper_nugget / copper_nugget copper_nugget copper_nugget`
+- **raw_copper_block × 1** [crafting]: `raw_copper raw_copper raw_copper / raw_copper raw_copper raw_copper / raw_copper raw_copper raw_copper`
+- **raw_copper × 9** [crafting, shapeless]: `raw_copper_block`
+- **iron_block × 1** [crafting]: `iron_ingot iron_ingot iron_ingot / iron_ingot iron_ingot iron_ingot / iron_ingot iron_ingot iron_ingot`
+- **iron_ingot × 9** [crafting, shapeless]: `iron_block`
+- **iron_ingot × 1** [smelting]: `iron_ore`
+- **iron_ingot × 1** [smelting]: `deepslate_iron_ore`
+- **iron_ingot × 1** [smelting]: `raw_iron`
+- **iron_nugget × 9** [crafting, shapeless]: `iron_ingot`
+- **iron_ingot × 1** [crafting]: `iron_nugget iron_nugget iron_nugget / iron_nugget iron_nugget iron_nugget / iron_nugget iron_nugget iron_nugget`
+- **raw_iron_block × 1** [crafting]: `raw_iron raw_iron raw_iron / raw_iron raw_iron raw_iron / raw_iron raw_iron raw_iron`
+- **raw_iron × 9** [crafting, shapeless]: `raw_iron_block`
+- **gold_block × 1** [crafting]: `gold_ingot gold_ingot gold_ingot / gold_ingot gold_ingot gold_ingot / gold_ingot gold_ingot gold_ingot`
+- **gold_ingot × 9** [crafting, shapeless]: `gold_block`
+- **gold_ingot × 1** [smelting]: `gold_ore`
+- **gold_ingot × 1** [smelting]: `deepslate_gold_ore`
+- **gold_ingot × 1** [smelting]: `raw_gold`
+- **gold_nugget × 9** [crafting, shapeless]: `gold_ingot`
+- **gold_ingot × 1** [crafting]: `gold_nugget gold_nugget gold_nugget / gold_nugget gold_nugget gold_nugget / gold_nugget gold_nugget gold_nugget`
+- **raw_gold_block × 1** [crafting]: `raw_gold raw_gold raw_gold / raw_gold raw_gold raw_gold / raw_gold raw_gold raw_gold`
+- **raw_gold × 9** [crafting, shapeless]: `raw_gold_block`
+- **redstone_block × 1** [crafting]: `redstone redstone redstone / redstone redstone redstone / redstone redstone redstone`
+- **redstone × 9** [crafting, shapeless]: `redstone_block`
+- **redstone × 1** [smelting]: `redstone_ore`
+- **redstone × 1** [smelting]: `deepslate_redstone_ore`
+- **lapis_block × 1** [crafting]: `lapis_lazuli lapis_lazuli lapis_lazuli / lapis_lazuli lapis_lazuli lapis_lazuli / lapis_lazuli lapis_lazuli lapis_lazuli`
+- **lapis_lazuli × 9** [crafting, shapeless]: `lapis_block`
+- **lapis_lazuli × 1** [smelting]: `lapis_ore`
+- **lapis_lazuli × 1** [smelting]: `deepslate_lapis_ore`
+- **diamond_block × 1** [crafting]: `diamond diamond diamond / diamond diamond diamond / diamond diamond diamond`
+- **diamond × 9** [crafting, shapeless]: `diamond_block`
+- **diamond × 1** [smelting]: `diamond_ore`
+- **diamond × 1** [smelting]: `deepslate_diamond_ore`
+- **emerald_block × 1** [crafting]: `emerald emerald emerald / emerald emerald emerald / emerald emerald emerald`
+- **emerald × 9** [crafting, shapeless]: `emerald_block`
+- **emerald × 1** [smelting]: `emerald_ore`
+- **emerald × 1** [smelting]: `deepslate_emerald_ore`
+- **netherite_scrap × 1** [smelting]: `ancient_debris`
+- **netherite_ingot × 1** [crafting, shapeless]: `netherite_scrap + netherite_scrap + netherite_scrap + netherite_scrap + gold_ingot + gold_ingot + gold_ingot + gold_ingot`
+- **waxed_copper_block × 1** [crafting, shapeless]: `copper_block + honeycomb`
+- **waxed_cut_copper × 1** [crafting, shapeless]: `cut_copper + honeycomb`
+- **waxed_chiseled_copper × 1** [crafting, shapeless]: `chiseled_copper + honeycomb`
+- **waxed_exposed_copper × 1** [crafting, shapeless]: `exposed_copper + honeycomb`
+- **waxed_cut_exposed_copper × 1** [crafting, shapeless]: `cut_exposed_copper + honeycomb`
+- **waxed_chiseled_exposed_copper × 1** [crafting, shapeless]: `chiseled_exposed_copper + honeycomb`
+- **waxed_weathered_copper × 1** [crafting, shapeless]: `weathered_copper + honeycomb`
+- **waxed_cut_weathered_copper × 1** [crafting, shapeless]: `cut_weathered_copper + honeycomb`
+- **waxed_chiseled_weathered_copper × 1** [crafting, shapeless]: `chiseled_weathered_copper + honeycomb`
+- **waxed_oxidized_copper × 1** [crafting, shapeless]: `oxidized_copper + honeycomb`
+- **waxed_cut_oxidized_copper × 1** [crafting, shapeless]: `cut_oxidized_copper + honeycomb`
+- **waxed_chiseled_oxidized_copper × 1** [crafting, shapeless]: `chiseled_oxidized_copper + honeycomb`
+- **oak_planks × 4** [crafting, shapeless]: `oak_log`
+- **oak_planks × 4** [crafting, shapeless]: `stripped_oak_log`
+- **oak_slab × 6** [crafting]: `oak_planks oak_planks oak_planks`
+- **oak_stairs × 4** [crafting]: `oak_planks _ _ / oak_planks oak_planks _ / oak_planks oak_planks oak_planks`
+- **oak_door × 3** [crafting]: `oak_planks oak_planks / oak_planks oak_planks / oak_planks oak_planks`
+- **oak_trapdoor × 2** [crafting]: `oak_planks oak_planks oak_planks / oak_planks oak_planks oak_planks`
+- **oak_fence × 3** [crafting]: `oak_planks stick oak_planks / oak_planks stick oak_planks`
+- **oak_fence_gate × 1** [crafting]: `stick oak_planks stick / stick oak_planks stick`
+- **oak_button × 1** [crafting, shapeless]: `oak_planks`
+- **oak_pressure_plate × 1** [crafting]: `oak_planks oak_planks`
+- **oak_sign × 3** [crafting]: `oak_planks oak_planks oak_planks / oak_planks oak_planks oak_planks / _ stick _`
+- **oak_shelf × 6** [crafting]: `oak_planks oak_planks oak_planks / _ _ _ / oak_planks oak_planks oak_planks`
+- **oak_boat × 1** [crafting]: `oak_planks _ oak_planks / oak_planks oak_planks oak_planks`
+- **charcoal × 1** [smelting]: `oak_log`
+- **spruce_planks × 4** [crafting, shapeless]: `spruce_log`
+- **spruce_planks × 4** [crafting, shapeless]: `stripped_spruce_log`
+- **spruce_slab × 6** [crafting]: `spruce_planks spruce_planks spruce_planks`
+- **spruce_stairs × 4** [crafting]: `spruce_planks _ _ / spruce_planks spruce_planks _ / spruce_planks spruce_planks spruce_planks`
+- **spruce_door × 3** [crafting]: `spruce_planks spruce_planks / spruce_planks spruce_planks / spruce_planks spruce_planks`
+- **spruce_trapdoor × 2** [crafting]: `spruce_planks spruce_planks spruce_planks / spruce_planks spruce_planks spruce_planks`
+- **spruce_fence × 3** [crafting]: `spruce_planks stick spruce_planks / spruce_planks stick spruce_planks`
+- **spruce_fence_gate × 1** [crafting]: `stick spruce_planks stick / stick spruce_planks stick`
+- **spruce_button × 1** [crafting, shapeless]: `spruce_planks`
+- **spruce_pressure_plate × 1** [crafting]: `spruce_planks spruce_planks`
+- **spruce_sign × 3** [crafting]: `spruce_planks spruce_planks spruce_planks / spruce_planks spruce_planks spruce_planks / _ stick _`
+- **spruce_shelf × 6** [crafting]: `spruce_planks spruce_planks spruce_planks / _ _ _ / spruce_planks spruce_planks spruce_planks`
+- **spruce_boat × 1** [crafting]: `spruce_planks _ spruce_planks / spruce_planks spruce_planks spruce_planks`
+- **charcoal × 1** [smelting]: `spruce_log`
+- **birch_planks × 4** [crafting, shapeless]: `birch_log`
+- **birch_planks × 4** [crafting, shapeless]: `stripped_birch_log`
+- **birch_slab × 6** [crafting]: `birch_planks birch_planks birch_planks`
+- **birch_stairs × 4** [crafting]: `birch_planks _ _ / birch_planks birch_planks _ / birch_planks birch_planks birch_planks`
+- **birch_door × 3** [crafting]: `birch_planks birch_planks / birch_planks birch_planks / birch_planks birch_planks`
+- **birch_trapdoor × 2** [crafting]: `birch_planks birch_planks birch_planks / birch_planks birch_planks birch_planks`
+- **birch_fence × 3** [crafting]: `birch_planks stick birch_planks / birch_planks stick birch_planks`
+- **birch_fence_gate × 1** [crafting]: `stick birch_planks stick / stick birch_planks stick`
+- **birch_button × 1** [crafting, shapeless]: `birch_planks`
+- **birch_pressure_plate × 1** [crafting]: `birch_planks birch_planks`
+- **birch_sign × 3** [crafting]: `birch_planks birch_planks birch_planks / birch_planks birch_planks birch_planks / _ stick _`
+- **birch_shelf × 6** [crafting]: `birch_planks birch_planks birch_planks / _ _ _ / birch_planks birch_planks birch_planks`
+- **birch_boat × 1** [crafting]: `birch_planks _ birch_planks / birch_planks birch_planks birch_planks`
+- **charcoal × 1** [smelting]: `birch_log`
+- **jungle_planks × 4** [crafting, shapeless]: `jungle_log`
+- **jungle_planks × 4** [crafting, shapeless]: `stripped_jungle_log`
+- **jungle_slab × 6** [crafting]: `jungle_planks jungle_planks jungle_planks`
+- **jungle_stairs × 4** [crafting]: `jungle_planks _ _ / jungle_planks jungle_planks _ / jungle_planks jungle_planks jungle_planks`
+- **jungle_door × 3** [crafting]: `jungle_planks jungle_planks / jungle_planks jungle_planks / jungle_planks jungle_planks`
+- **jungle_trapdoor × 2** [crafting]: `jungle_planks jungle_planks jungle_planks / jungle_planks jungle_planks jungle_planks`
+- **jungle_fence × 3** [crafting]: `jungle_planks stick jungle_planks / jungle_planks stick jungle_planks`
+- **jungle_fence_gate × 1** [crafting]: `stick jungle_planks stick / stick jungle_planks stick`
+- **jungle_button × 1** [crafting, shapeless]: `jungle_planks`
+- **jungle_pressure_plate × 1** [crafting]: `jungle_planks jungle_planks`
+- **jungle_sign × 3** [crafting]: `jungle_planks jungle_planks jungle_planks / jungle_planks jungle_planks jungle_planks / _ stick _`
+- **jungle_shelf × 6** [crafting]: `jungle_planks jungle_planks jungle_planks / _ _ _ / jungle_planks jungle_planks jungle_planks`
+- **jungle_boat × 1** [crafting]: `jungle_planks _ jungle_planks / jungle_planks jungle_planks jungle_planks`
+- **charcoal × 1** [smelting]: `jungle_log`
+- **acacia_planks × 4** [crafting, shapeless]: `acacia_log`
+- **acacia_planks × 4** [crafting, shapeless]: `stripped_acacia_log`
+- **acacia_slab × 6** [crafting]: `acacia_planks acacia_planks acacia_planks`
+- **acacia_stairs × 4** [crafting]: `acacia_planks _ _ / acacia_planks acacia_planks _ / acacia_planks acacia_planks acacia_planks`
+- **acacia_door × 3** [crafting]: `acacia_planks acacia_planks / acacia_planks acacia_planks / acacia_planks acacia_planks`
+- **acacia_trapdoor × 2** [crafting]: `acacia_planks acacia_planks acacia_planks / acacia_planks acacia_planks acacia_planks`
+- **acacia_fence × 3** [crafting]: `acacia_planks stick acacia_planks / acacia_planks stick acacia_planks`
+- **acacia_fence_gate × 1** [crafting]: `stick acacia_planks stick / stick acacia_planks stick`
+- **acacia_button × 1** [crafting, shapeless]: `acacia_planks`
+- **acacia_pressure_plate × 1** [crafting]: `acacia_planks acacia_planks`
+- **acacia_sign × 3** [crafting]: `acacia_planks acacia_planks acacia_planks / acacia_planks acacia_planks acacia_planks / _ stick _`
+- **acacia_shelf × 6** [crafting]: `acacia_planks acacia_planks acacia_planks / _ _ _ / acacia_planks acacia_planks acacia_planks`
+- **acacia_boat × 1** [crafting]: `acacia_planks _ acacia_planks / acacia_planks acacia_planks acacia_planks`
+- **charcoal × 1** [smelting]: `acacia_log`
+- **dark_oak_planks × 4** [crafting, shapeless]: `dark_oak_log`
+- **dark_oak_planks × 4** [crafting, shapeless]: `stripped_dark_oak_log`
+- **dark_oak_slab × 6** [crafting]: `dark_oak_planks dark_oak_planks dark_oak_planks`
+- **dark_oak_stairs × 4** [crafting]: `dark_oak_planks _ _ / dark_oak_planks dark_oak_planks _ / dark_oak_planks dark_oak_planks dark_oak_planks`
+- **dark_oak_door × 3** [crafting]: `dark_oak_planks dark_oak_planks / dark_oak_planks dark_oak_planks / dark_oak_planks dark_oak_planks`
+- **dark_oak_trapdoor × 2** [crafting]: `dark_oak_planks dark_oak_planks dark_oak_planks / dark_oak_planks dark_oak_planks dark_oak_planks`
+- **dark_oak_fence × 3** [crafting]: `dark_oak_planks stick dark_oak_planks / dark_oak_planks stick dark_oak_planks`
+- **dark_oak_fence_gate × 1** [crafting]: `stick dark_oak_planks stick / stick dark_oak_planks stick`
+- **dark_oak_button × 1** [crafting, shapeless]: `dark_oak_planks`
+- **dark_oak_pressure_plate × 1** [crafting]: `dark_oak_planks dark_oak_planks`
+- **dark_oak_sign × 3** [crafting]: `dark_oak_planks dark_oak_planks dark_oak_planks / dark_oak_planks dark_oak_planks dark_oak_planks / _ stick _`
+- **dark_oak_shelf × 6** [crafting]: `dark_oak_planks dark_oak_planks dark_oak_planks / _ _ _ / dark_oak_planks dark_oak_planks dark_oak_planks`
+- **dark_oak_boat × 1** [crafting]: `dark_oak_planks _ dark_oak_planks / dark_oak_planks dark_oak_planks dark_oak_planks`
+- **charcoal × 1** [smelting]: `dark_oak_log`
+- **mangrove_planks × 4** [crafting, shapeless]: `mangrove_log`
+- **mangrove_planks × 4** [crafting, shapeless]: `stripped_mangrove_log`
+- **mangrove_slab × 6** [crafting]: `mangrove_planks mangrove_planks mangrove_planks`
+- **mangrove_stairs × 4** [crafting]: `mangrove_planks _ _ / mangrove_planks mangrove_planks _ / mangrove_planks mangrove_planks mangrove_planks`
+- **mangrove_door × 3** [crafting]: `mangrove_planks mangrove_planks / mangrove_planks mangrove_planks / mangrove_planks mangrove_planks`
+- **mangrove_trapdoor × 2** [crafting]: `mangrove_planks mangrove_planks mangrove_planks / mangrove_planks mangrove_planks mangrove_planks`
+- **mangrove_fence × 3** [crafting]: `mangrove_planks stick mangrove_planks / mangrove_planks stick mangrove_planks`
+- **mangrove_fence_gate × 1** [crafting]: `stick mangrove_planks stick / stick mangrove_planks stick`
+- **mangrove_button × 1** [crafting, shapeless]: `mangrove_planks`
+- **mangrove_pressure_plate × 1** [crafting]: `mangrove_planks mangrove_planks`
+- **mangrove_sign × 3** [crafting]: `mangrove_planks mangrove_planks mangrove_planks / mangrove_planks mangrove_planks mangrove_planks / _ stick _`
+- **mangrove_shelf × 6** [crafting]: `mangrove_planks mangrove_planks mangrove_planks / _ _ _ / mangrove_planks mangrove_planks mangrove_planks`
+- **mangrove_boat × 1** [crafting]: `mangrove_planks _ mangrove_planks / mangrove_planks mangrove_planks mangrove_planks`
+- **charcoal × 1** [smelting]: `mangrove_log`
+- **cherry_planks × 4** [crafting, shapeless]: `cherry_log`
+- **cherry_planks × 4** [crafting, shapeless]: `stripped_cherry_log`
+- **cherry_slab × 6** [crafting]: `cherry_planks cherry_planks cherry_planks`
+- **cherry_stairs × 4** [crafting]: `cherry_planks _ _ / cherry_planks cherry_planks _ / cherry_planks cherry_planks cherry_planks`
+- **cherry_door × 3** [crafting]: `cherry_planks cherry_planks / cherry_planks cherry_planks / cherry_planks cherry_planks`
+- **cherry_trapdoor × 2** [crafting]: `cherry_planks cherry_planks cherry_planks / cherry_planks cherry_planks cherry_planks`
+- **cherry_fence × 3** [crafting]: `cherry_planks stick cherry_planks / cherry_planks stick cherry_planks`
+- **cherry_fence_gate × 1** [crafting]: `stick cherry_planks stick / stick cherry_planks stick`
+- **cherry_button × 1** [crafting, shapeless]: `cherry_planks`
+- **cherry_pressure_plate × 1** [crafting]: `cherry_planks cherry_planks`
+- **cherry_sign × 3** [crafting]: `cherry_planks cherry_planks cherry_planks / cherry_planks cherry_planks cherry_planks / _ stick _`
+- **cherry_shelf × 6** [crafting]: `cherry_planks cherry_planks cherry_planks / _ _ _ / cherry_planks cherry_planks cherry_planks`
+- **cherry_boat × 1** [crafting]: `cherry_planks _ cherry_planks / cherry_planks cherry_planks cherry_planks`
+- **charcoal × 1** [smelting]: `cherry_log`
+- **pale_oak_planks × 4** [crafting, shapeless]: `pale_oak_log`
+- **pale_oak_planks × 4** [crafting, shapeless]: `stripped_pale_oak_log`
+- **pale_oak_slab × 6** [crafting]: `pale_oak_planks pale_oak_planks pale_oak_planks`
+- **pale_oak_stairs × 4** [crafting]: `pale_oak_planks _ _ / pale_oak_planks pale_oak_planks _ / pale_oak_planks pale_oak_planks pale_oak_planks`
+- **pale_oak_door × 3** [crafting]: `pale_oak_planks pale_oak_planks / pale_oak_planks pale_oak_planks / pale_oak_planks pale_oak_planks`
+- **pale_oak_trapdoor × 2** [crafting]: `pale_oak_planks pale_oak_planks pale_oak_planks / pale_oak_planks pale_oak_planks pale_oak_planks`
+- **pale_oak_fence × 3** [crafting]: `pale_oak_planks stick pale_oak_planks / pale_oak_planks stick pale_oak_planks`
+- **pale_oak_fence_gate × 1** [crafting]: `stick pale_oak_planks stick / stick pale_oak_planks stick`
+- **pale_oak_button × 1** [crafting, shapeless]: `pale_oak_planks`
+- **pale_oak_pressure_plate × 1** [crafting]: `pale_oak_planks pale_oak_planks`
+- **pale_oak_sign × 3** [crafting]: `pale_oak_planks pale_oak_planks pale_oak_planks / pale_oak_planks pale_oak_planks pale_oak_planks / _ stick _`
+- **pale_oak_shelf × 6** [crafting]: `pale_oak_planks pale_oak_planks pale_oak_planks / _ _ _ / pale_oak_planks pale_oak_planks pale_oak_planks`
+- **pale_oak_boat × 1** [crafting]: `pale_oak_planks _ pale_oak_planks / pale_oak_planks pale_oak_planks pale_oak_planks`
+- **charcoal × 1** [smelting]: `pale_oak_log`
+- **bamboo_planks × 4** [crafting, shapeless]: `bamboo_log`
+- **bamboo_planks × 4** [crafting, shapeless]: `stripped_bamboo_log`
+- **bamboo_slab × 6** [crafting]: `bamboo_planks bamboo_planks bamboo_planks`
+- **bamboo_stairs × 4** [crafting]: `bamboo_planks _ _ / bamboo_planks bamboo_planks _ / bamboo_planks bamboo_planks bamboo_planks`
+- **bamboo_door × 3** [crafting]: `bamboo_planks bamboo_planks / bamboo_planks bamboo_planks / bamboo_planks bamboo_planks`
+- **bamboo_trapdoor × 2** [crafting]: `bamboo_planks bamboo_planks bamboo_planks / bamboo_planks bamboo_planks bamboo_planks`
+- **bamboo_fence × 3** [crafting]: `bamboo_planks stick bamboo_planks / bamboo_planks stick bamboo_planks`
+- **bamboo_fence_gate × 1** [crafting]: `stick bamboo_planks stick / stick bamboo_planks stick`
+- **bamboo_button × 1** [crafting, shapeless]: `bamboo_planks`
+- **bamboo_pressure_plate × 1** [crafting]: `bamboo_planks bamboo_planks`
+- **bamboo_sign × 3** [crafting]: `bamboo_planks bamboo_planks bamboo_planks / bamboo_planks bamboo_planks bamboo_planks / _ stick _`
+- **bamboo_shelf × 6** [crafting]: `bamboo_planks bamboo_planks bamboo_planks / _ _ _ / bamboo_planks bamboo_planks bamboo_planks`
+- **bamboo_boat × 1** [crafting]: `bamboo_planks _ bamboo_planks / bamboo_planks bamboo_planks bamboo_planks`
+- **charcoal × 1** [smelting]: `bamboo_log`
+- **crimson_planks × 4** [crafting, shapeless]: `crimson_stem`
+- **crimson_planks × 4** [crafting, shapeless]: `stripped_crimson_stem`
+- **crimson_slab × 6** [crafting]: `crimson_planks crimson_planks crimson_planks`
+- **crimson_stairs × 4** [crafting]: `crimson_planks _ _ / crimson_planks crimson_planks _ / crimson_planks crimson_planks crimson_planks`
+- **crimson_door × 3** [crafting]: `crimson_planks crimson_planks / crimson_planks crimson_planks / crimson_planks crimson_planks`
+- **crimson_trapdoor × 2** [crafting]: `crimson_planks crimson_planks crimson_planks / crimson_planks crimson_planks crimson_planks`
+- **crimson_fence × 3** [crafting]: `crimson_planks stick crimson_planks / crimson_planks stick crimson_planks`
+- **crimson_fence_gate × 1** [crafting]: `stick crimson_planks stick / stick crimson_planks stick`
+- **crimson_button × 1** [crafting, shapeless]: `crimson_planks`
+- **crimson_pressure_plate × 1** [crafting]: `crimson_planks crimson_planks`
+- **crimson_sign × 3** [crafting]: `crimson_planks crimson_planks crimson_planks / crimson_planks crimson_planks crimson_planks / _ stick _`
+- **crimson_shelf × 6** [crafting]: `crimson_planks crimson_planks crimson_planks / _ _ _ / crimson_planks crimson_planks crimson_planks`
+- **charcoal × 1** [smelting]: `crimson_stem`
+- **warped_planks × 4** [crafting, shapeless]: `warped_stem`
+- **warped_planks × 4** [crafting, shapeless]: `stripped_warped_stem`
+- **warped_slab × 6** [crafting]: `warped_planks warped_planks warped_planks`
+- **warped_stairs × 4** [crafting]: `warped_planks _ _ / warped_planks warped_planks _ / warped_planks warped_planks warped_planks`
+- **warped_door × 3** [crafting]: `warped_planks warped_planks / warped_planks warped_planks / warped_planks warped_planks`
+- **warped_trapdoor × 2** [crafting]: `warped_planks warped_planks warped_planks / warped_planks warped_planks warped_planks`
+- **warped_fence × 3** [crafting]: `warped_planks stick warped_planks / warped_planks stick warped_planks`
+- **warped_fence_gate × 1** [crafting]: `stick warped_planks stick / stick warped_planks stick`
+- **warped_button × 1** [crafting, shapeless]: `warped_planks`
+- **warped_pressure_plate × 1** [crafting]: `warped_planks warped_planks`
+- **warped_sign × 3** [crafting]: `warped_planks warped_planks warped_planks / warped_planks warped_planks warped_planks / _ stick _`
+- **warped_shelf × 6** [crafting]: `warped_planks warped_planks warped_planks / _ _ _ / warped_planks warped_planks warped_planks`
+- **charcoal × 1** [smelting]: `warped_stem`
+- **stone_stairs × 4** [crafting]: `stone _ _ / stone stone _ / stone stone stone`
+- **stone_slab × 6** [crafting]: `stone stone stone`
+- **stone_wall × 6** [crafting]: `stone stone stone / stone stone stone`
+- **cobblestone_stairs × 4** [crafting]: `cobblestone _ _ / cobblestone cobblestone _ / cobblestone cobblestone cobblestone`
+- **cobblestone_slab × 6** [crafting]: `cobblestone cobblestone cobblestone`
+- **cobblestone_wall × 6** [crafting]: `cobblestone cobblestone cobblestone / cobblestone cobblestone cobblestone`
+- **mossy_cobblestone_stairs × 4** [crafting]: `mossy_cobblestone _ _ / mossy_cobblestone mossy_cobblestone _ / mossy_cobblestone mossy_cobblestone mossy_cobblestone`
+- **mossy_cobblestone_slab × 6** [crafting]: `mossy_cobblestone mossy_cobblestone mossy_cobblestone`
+- **mossy_cobblestone_wall × 6** [crafting]: `mossy_cobblestone mossy_cobblestone mossy_cobblestone / mossy_cobblestone mossy_cobblestone mossy_cobblestone`
+- **stone_bricks_stairs × 4** [crafting]: `stone_bricks _ _ / stone_bricks stone_bricks _ / stone_bricks stone_bricks stone_bricks`
+- **stone_bricks_slab × 6** [crafting]: `stone_bricks stone_bricks stone_bricks`
+- **stone_bricks_wall × 6** [crafting]: `stone_bricks stone_bricks stone_bricks / stone_bricks stone_bricks stone_bricks`
+- **mossy_stone_bricks_stairs × 4** [crafting]: `mossy_stone_bricks _ _ / mossy_stone_bricks mossy_stone_bricks _ / mossy_stone_bricks mossy_stone_bricks mossy_stone_bricks`
+- **mossy_stone_bricks_slab × 6** [crafting]: `mossy_stone_bricks mossy_stone_bricks mossy_stone_bricks`
+- **mossy_stone_bricks_wall × 6** [crafting]: `mossy_stone_bricks mossy_stone_bricks mossy_stone_bricks / mossy_stone_bricks mossy_stone_bricks mossy_stone_bricks`
+- **cracked_stone_bricks_stairs × 4** [crafting]: `cracked_stone_bricks _ _ / cracked_stone_bricks cracked_stone_bricks _ / cracked_stone_bricks cracked_stone_bricks cracked_stone_bricks`
+- **cracked_stone_bricks_slab × 6** [crafting]: `cracked_stone_bricks cracked_stone_bricks cracked_stone_bricks`
+- **cracked_stone_bricks_wall × 6** [crafting]: `cracked_stone_bricks cracked_stone_bricks cracked_stone_bricks / cracked_stone_bricks cracked_stone_bricks cracked_stone_bricks`
+- **smooth_stone_stairs × 4** [crafting]: `smooth_stone _ _ / smooth_stone smooth_stone _ / smooth_stone smooth_stone smooth_stone`
+- **smooth_stone_slab × 6** [crafting]: `smooth_stone smooth_stone smooth_stone`
+- **smooth_stone_wall × 6** [crafting]: `smooth_stone smooth_stone smooth_stone / smooth_stone smooth_stone smooth_stone`
+- **granite_stairs × 4** [crafting]: `granite _ _ / granite granite _ / granite granite granite`
+- **granite_slab × 6** [crafting]: `granite granite granite`
+- **granite_wall × 6** [crafting]: `granite granite granite / granite granite granite`
+- **polished_granite_stairs × 4** [crafting]: `polished_granite _ _ / polished_granite polished_granite _ / polished_granite polished_granite polished_granite`
+- **polished_granite_slab × 6** [crafting]: `polished_granite polished_granite polished_granite`
+- **polished_granite_wall × 6** [crafting]: `polished_granite polished_granite polished_granite / polished_granite polished_granite polished_granite`
+- **diorite_stairs × 4** [crafting]: `diorite _ _ / diorite diorite _ / diorite diorite diorite`
+- **diorite_slab × 6** [crafting]: `diorite diorite diorite`
+- **diorite_wall × 6** [crafting]: `diorite diorite diorite / diorite diorite diorite`
+- **polished_diorite_stairs × 4** [crafting]: `polished_diorite _ _ / polished_diorite polished_diorite _ / polished_diorite polished_diorite polished_diorite`
+- **polished_diorite_slab × 6** [crafting]: `polished_diorite polished_diorite polished_diorite`
+- **polished_diorite_wall × 6** [crafting]: `polished_diorite polished_diorite polished_diorite / polished_diorite polished_diorite polished_diorite`
+- **andesite_stairs × 4** [crafting]: `andesite _ _ / andesite andesite _ / andesite andesite andesite`
+- **andesite_slab × 6** [crafting]: `andesite andesite andesite`
+- **andesite_wall × 6** [crafting]: `andesite andesite andesite / andesite andesite andesite`
+- **polished_andesite_stairs × 4** [crafting]: `polished_andesite _ _ / polished_andesite polished_andesite _ / polished_andesite polished_andesite polished_andesite`
+- **polished_andesite_slab × 6** [crafting]: `polished_andesite polished_andesite polished_andesite`
+- **polished_andesite_wall × 6** [crafting]: `polished_andesite polished_andesite polished_andesite / polished_andesite polished_andesite polished_andesite`
+- **cobbled_deepslate_stairs × 4** [crafting]: `cobbled_deepslate _ _ / cobbled_deepslate cobbled_deepslate _ / cobbled_deepslate cobbled_deepslate cobbled_deepslate`
+- **cobbled_deepslate_slab × 6** [crafting]: `cobbled_deepslate cobbled_deepslate cobbled_deepslate`
+- **cobbled_deepslate_wall × 6** [crafting]: `cobbled_deepslate cobbled_deepslate cobbled_deepslate / cobbled_deepslate cobbled_deepslate cobbled_deepslate`
+- **polished_deepslate_stairs × 4** [crafting]: `polished_deepslate _ _ / polished_deepslate polished_deepslate _ / polished_deepslate polished_deepslate polished_deepslate`
+- **polished_deepslate_slab × 6** [crafting]: `polished_deepslate polished_deepslate polished_deepslate`
+- **polished_deepslate_wall × 6** [crafting]: `polished_deepslate polished_deepslate polished_deepslate / polished_deepslate polished_deepslate polished_deepslate`
+- **deepslate_bricks_stairs × 4** [crafting]: `deepslate_bricks _ _ / deepslate_bricks deepslate_bricks _ / deepslate_bricks deepslate_bricks deepslate_bricks`
+- **deepslate_bricks_slab × 6** [crafting]: `deepslate_bricks deepslate_bricks deepslate_bricks`
+- **deepslate_bricks_wall × 6** [crafting]: `deepslate_bricks deepslate_bricks deepslate_bricks / deepslate_bricks deepslate_bricks deepslate_bricks`
+- **deepslate_tiles_stairs × 4** [crafting]: `deepslate_tiles _ _ / deepslate_tiles deepslate_tiles _ / deepslate_tiles deepslate_tiles deepslate_tiles`
+- **deepslate_tiles_slab × 6** [crafting]: `deepslate_tiles deepslate_tiles deepslate_tiles`
+- **deepslate_tiles_wall × 6** [crafting]: `deepslate_tiles deepslate_tiles deepslate_tiles / deepslate_tiles deepslate_tiles deepslate_tiles`
+- **tuff_stairs × 4** [crafting]: `tuff _ _ / tuff tuff _ / tuff tuff tuff`
+- **tuff_slab × 6** [crafting]: `tuff tuff tuff`
+- **tuff_wall × 6** [crafting]: `tuff tuff tuff / tuff tuff tuff`
+- **polished_tuff_stairs × 4** [crafting]: `polished_tuff _ _ / polished_tuff polished_tuff _ / polished_tuff polished_tuff polished_tuff`
+- **polished_tuff_slab × 6** [crafting]: `polished_tuff polished_tuff polished_tuff`
+- **polished_tuff_wall × 6** [crafting]: `polished_tuff polished_tuff polished_tuff / polished_tuff polished_tuff polished_tuff`
+- **tuff_bricks_stairs × 4** [crafting]: `tuff_bricks _ _ / tuff_bricks tuff_bricks _ / tuff_bricks tuff_bricks tuff_bricks`
+- **tuff_bricks_slab × 6** [crafting]: `tuff_bricks tuff_bricks tuff_bricks`
+- **tuff_bricks_wall × 6** [crafting]: `tuff_bricks tuff_bricks tuff_bricks / tuff_bricks tuff_bricks tuff_bricks`
+- **brick_stairs × 4** [crafting]: `bricks _ _ / bricks bricks _ / bricks bricks bricks`
+- **brick_slab × 6** [crafting]: `bricks bricks bricks`
+- **brick_wall × 6** [crafting]: `bricks bricks bricks / bricks bricks bricks`
+- **mud_bricks_stairs × 4** [crafting]: `mud_bricks _ _ / mud_bricks mud_bricks _ / mud_bricks mud_bricks mud_bricks`
+- **mud_bricks_slab × 6** [crafting]: `mud_bricks mud_bricks mud_bricks`
+- **mud_bricks_wall × 6** [crafting]: `mud_bricks mud_bricks mud_bricks / mud_bricks mud_bricks mud_bricks`
+- **sandstone_stairs × 4** [crafting]: `sandstone _ _ / sandstone sandstone _ / sandstone sandstone sandstone`
+- **sandstone_slab × 6** [crafting]: `sandstone sandstone sandstone`
+- **sandstone_wall × 6** [crafting]: `sandstone sandstone sandstone / sandstone sandstone sandstone`
+- **smooth_sandstone_stairs × 4** [crafting]: `smooth_sandstone _ _ / smooth_sandstone smooth_sandstone _ / smooth_sandstone smooth_sandstone smooth_sandstone`
+- **smooth_sandstone_slab × 6** [crafting]: `smooth_sandstone smooth_sandstone smooth_sandstone`
+- **smooth_sandstone_wall × 6** [crafting]: `smooth_sandstone smooth_sandstone smooth_sandstone / smooth_sandstone smooth_sandstone smooth_sandstone`
+- **cut_sandstone_stairs × 4** [crafting]: `cut_sandstone _ _ / cut_sandstone cut_sandstone _ / cut_sandstone cut_sandstone cut_sandstone`
+- **cut_sandstone_slab × 6** [crafting]: `cut_sandstone cut_sandstone cut_sandstone`
+- **cut_sandstone_wall × 6** [crafting]: `cut_sandstone cut_sandstone cut_sandstone / cut_sandstone cut_sandstone cut_sandstone`
+- **red_sandstone_stairs × 4** [crafting]: `red_sandstone _ _ / red_sandstone red_sandstone _ / red_sandstone red_sandstone red_sandstone`
+- **red_sandstone_slab × 6** [crafting]: `red_sandstone red_sandstone red_sandstone`
+- **red_sandstone_wall × 6** [crafting]: `red_sandstone red_sandstone red_sandstone / red_sandstone red_sandstone red_sandstone`
+- **smooth_red_sandstone_stairs × 4** [crafting]: `smooth_red_sandstone _ _ / smooth_red_sandstone smooth_red_sandstone _ / smooth_red_sandstone smooth_red_sandstone smooth_red_sandstone`
+- **smooth_red_sandstone_slab × 6** [crafting]: `smooth_red_sandstone smooth_red_sandstone smooth_red_sandstone`
+- **smooth_red_sandstone_wall × 6** [crafting]: `smooth_red_sandstone smooth_red_sandstone smooth_red_sandstone / smooth_red_sandstone smooth_red_sandstone smooth_red_sandstone`
+- **prismarine_stairs × 4** [crafting]: `prismarine _ _ / prismarine prismarine _ / prismarine prismarine prismarine`
+- **prismarine_slab × 6** [crafting]: `prismarine prismarine prismarine`
+- **prismarine_wall × 6** [crafting]: `prismarine prismarine prismarine / prismarine prismarine prismarine`
+- **prismarine_bricks_stairs × 4** [crafting]: `prismarine_bricks _ _ / prismarine_bricks prismarine_bricks _ / prismarine_bricks prismarine_bricks prismarine_bricks`
+- **prismarine_bricks_slab × 6** [crafting]: `prismarine_bricks prismarine_bricks prismarine_bricks`
+- **prismarine_bricks_wall × 6** [crafting]: `prismarine_bricks prismarine_bricks prismarine_bricks / prismarine_bricks prismarine_bricks prismarine_bricks`
+- **dark_prismarine_stairs × 4** [crafting]: `dark_prismarine _ _ / dark_prismarine dark_prismarine _ / dark_prismarine dark_prismarine dark_prismarine`
+- **dark_prismarine_slab × 6** [crafting]: `dark_prismarine dark_prismarine dark_prismarine`
+- **dark_prismarine_wall × 6** [crafting]: `dark_prismarine dark_prismarine dark_prismarine / dark_prismarine dark_prismarine dark_prismarine`
+- **nether_bricks_stairs × 4** [crafting]: `nether_bricks _ _ / nether_bricks nether_bricks _ / nether_bricks nether_bricks nether_bricks`
+- **nether_bricks_slab × 6** [crafting]: `nether_bricks nether_bricks nether_bricks`
+- **nether_bricks_wall × 6** [crafting]: `nether_bricks nether_bricks nether_bricks / nether_bricks nether_bricks nether_bricks`
+- **red_nether_bricks_stairs × 4** [crafting]: `red_nether_bricks _ _ / red_nether_bricks red_nether_bricks _ / red_nether_bricks red_nether_bricks red_nether_bricks`
+- **red_nether_bricks_slab × 6** [crafting]: `red_nether_bricks red_nether_bricks red_nether_bricks`
+- **red_nether_bricks_wall × 6** [crafting]: `red_nether_bricks red_nether_bricks red_nether_bricks / red_nether_bricks red_nether_bricks red_nether_bricks`
+- **blackstone_stairs × 4** [crafting]: `blackstone _ _ / blackstone blackstone _ / blackstone blackstone blackstone`
+- **blackstone_slab × 6** [crafting]: `blackstone blackstone blackstone`
+- **blackstone_wall × 6** [crafting]: `blackstone blackstone blackstone / blackstone blackstone blackstone`
+- **polished_blackstone_stairs × 4** [crafting]: `polished_blackstone _ _ / polished_blackstone polished_blackstone _ / polished_blackstone polished_blackstone polished_blackstone`
+- **polished_blackstone_slab × 6** [crafting]: `polished_blackstone polished_blackstone polished_blackstone`
+- **polished_blackstone_wall × 6** [crafting]: `polished_blackstone polished_blackstone polished_blackstone / polished_blackstone polished_blackstone polished_blackstone`
+- **polished_blackstone_bricks_stairs × 4** [crafting]: `polished_blackstone_bricks _ _ / polished_blackstone_bricks polished_blackstone_bricks _ / polished_blackstone_bricks polished_blackstone_bricks polished_blackstone_bricks`
+- **polished_blackstone_bricks_slab × 6** [crafting]: `polished_blackstone_bricks polished_blackstone_bricks polished_blackstone_bricks`
+- **polished_blackstone_bricks_wall × 6** [crafting]: `polished_blackstone_bricks polished_blackstone_bricks polished_blackstone_bricks / polished_blackstone_bricks polished_blackstone_bricks polished_blackstone_bricks`
+- **end_stone_bricks_stairs × 4** [crafting]: `end_stone_bricks _ _ / end_stone_bricks end_stone_bricks _ / end_stone_bricks end_stone_bricks end_stone_bricks`
+- **end_stone_bricks_slab × 6** [crafting]: `end_stone_bricks end_stone_bricks end_stone_bricks`
+- **end_stone_bricks_wall × 6** [crafting]: `end_stone_bricks end_stone_bricks end_stone_bricks / end_stone_bricks end_stone_bricks end_stone_bricks`
+- **purpur_stairs × 4** [crafting]: `purpur_block _ _ / purpur_block purpur_block _ / purpur_block purpur_block purpur_block`
+- **purpur_slab × 6** [crafting]: `purpur_block purpur_block purpur_block`
+- **purpur_wall × 6** [crafting]: `purpur_block purpur_block purpur_block / purpur_block purpur_block purpur_block`
+- **purpur_pillar_stairs × 4** [crafting]: `purpur_pillar _ _ / purpur_pillar purpur_pillar _ / purpur_pillar purpur_pillar purpur_pillar`
+- **purpur_pillar_slab × 6** [crafting]: `purpur_pillar purpur_pillar purpur_pillar`
+- **purpur_pillar_wall × 6** [crafting]: `purpur_pillar purpur_pillar purpur_pillar / purpur_pillar purpur_pillar purpur_pillar`
+- **quartz_stairs × 4** [crafting]: `quartz_block _ _ / quartz_block quartz_block _ / quartz_block quartz_block quartz_block`
+- **quartz_slab × 6** [crafting]: `quartz_block quartz_block quartz_block`
+- **quartz_wall × 6** [crafting]: `quartz_block quartz_block quartz_block / quartz_block quartz_block quartz_block`
+- **smooth_quartz_stairs × 4** [crafting]: `smooth_quartz _ _ / smooth_quartz smooth_quartz _ / smooth_quartz smooth_quartz smooth_quartz`
+- **smooth_quartz_slab × 6** [crafting]: `smooth_quartz smooth_quartz smooth_quartz`
+- **smooth_quartz_wall × 6** [crafting]: `smooth_quartz smooth_quartz smooth_quartz / smooth_quartz smooth_quartz smooth_quartz`
+- **quartz_bricks_stairs × 4** [crafting]: `quartz_bricks _ _ / quartz_bricks quartz_bricks _ / quartz_bricks quartz_bricks quartz_bricks`
+- **quartz_bricks_slab × 6** [crafting]: `quartz_bricks quartz_bricks quartz_bricks`
+- **quartz_bricks_wall × 6** [crafting]: `quartz_bricks quartz_bricks quartz_bricks / quartz_bricks quartz_bricks quartz_bricks`
+- **sulfur_bricks_stairs × 4** [crafting]: `sulfur_bricks _ _ / sulfur_bricks sulfur_bricks _ / sulfur_bricks sulfur_bricks sulfur_bricks`
+- **sulfur_bricks_slab × 6** [crafting]: `sulfur_bricks sulfur_bricks sulfur_bricks`
+- **sulfur_bricks_wall × 6** [crafting]: `sulfur_bricks sulfur_bricks sulfur_bricks / sulfur_bricks sulfur_bricks sulfur_bricks`
+- **polished_sulfur_stairs × 4** [crafting]: `polished_sulfur _ _ / polished_sulfur polished_sulfur _ / polished_sulfur polished_sulfur polished_sulfur`
+- **polished_sulfur_slab × 6** [crafting]: `polished_sulfur polished_sulfur polished_sulfur`
+- **polished_sulfur_wall × 6** [crafting]: `polished_sulfur polished_sulfur polished_sulfur / polished_sulfur polished_sulfur polished_sulfur`
+- **cinnabar_bricks_stairs × 4** [crafting]: `cinnabar_bricks _ _ / cinnabar_bricks cinnabar_bricks _ / cinnabar_bricks cinnabar_bricks cinnabar_bricks`
+- **cinnabar_bricks_slab × 6** [crafting]: `cinnabar_bricks cinnabar_bricks cinnabar_bricks`
+- **cinnabar_bricks_wall × 6** [crafting]: `cinnabar_bricks cinnabar_bricks cinnabar_bricks / cinnabar_bricks cinnabar_bricks cinnabar_bricks`
+- **polished_cinnabar_stairs × 4** [crafting]: `polished_cinnabar _ _ / polished_cinnabar polished_cinnabar _ / polished_cinnabar polished_cinnabar polished_cinnabar`
+- **polished_cinnabar_slab × 6** [crafting]: `polished_cinnabar polished_cinnabar polished_cinnabar`
+- **polished_cinnabar_wall × 6** [crafting]: `polished_cinnabar polished_cinnabar polished_cinnabar / polished_cinnabar polished_cinnabar polished_cinnabar`
+- **polished_granite × 4** [crafting]: `granite granite / granite granite`
+- **polished_diorite × 4** [crafting]: `diorite diorite / diorite diorite`
+- **polished_andesite × 4** [crafting]: `andesite andesite / andesite andesite`
+- **polished_deepslate × 4** [crafting]: `deepslate deepslate / deepslate deepslate`
+- **polished_blackstone × 4** [crafting]: `blackstone blackstone / blackstone blackstone`
+- **polished_tuff × 4** [crafting]: `tuff tuff / tuff tuff`
+- **polished_sulfur × 4** [crafting]: `sulfur sulfur / sulfur sulfur`
+- **polished_cinnabar × 4** [crafting]: `cinnabar cinnabar / cinnabar cinnabar`
+- **stone_bricks × 4** [crafting]: `stone stone / stone stone`
+- **tuff_bricks × 4** [crafting]: `tuff tuff / tuff tuff`
+- **deepslate_bricks × 4** [crafting]: `deepslate deepslate / deepslate deepslate`
+- **end_stone_bricks × 4** [crafting]: `end_stone end_stone / end_stone end_stone`
+- **sulfur_bricks × 4** [crafting]: `sulfur sulfur / sulfur sulfur`
+- **cinnabar_bricks × 4** [crafting]: `cinnabar cinnabar / cinnabar cinnabar`
+- **white_carpet × 3** [crafting]: `white_wool white_wool`
+- **white_bed × 1** [crafting]: `white_wool white_wool white_wool / #planks #planks #planks`
+- **white_wool × 1** [crafting, shapeless]: `#wool + white_dye`
+- **white_concrete_powder × 8** [crafting, shapeless]: `sand + sand + sand + sand + gravel + gravel + gravel + gravel + white_dye`
+- **white_terracotta × 8** [crafting]: `terracotta terracotta terracotta / terracotta white_dye terracotta / terracotta terracotta terracotta`
+- **white_stained_glass × 8** [crafting]: `glass glass glass / glass white_dye glass / glass glass glass`
+- **white_stained_glass_pane × 16** [crafting]: `white_stained_glass white_stained_glass white_stained_glass / white_stained_glass white_stained_glass white_stained_glass`
+- **white_shulker_box × 1** [crafting, shapeless]: `shulker_box + white_dye`
+- **white_glazed_terracotta × 1** [smelting]: `white_terracotta`
+- **orange_carpet × 3** [crafting]: `orange_wool orange_wool`
+- **orange_bed × 1** [crafting]: `orange_wool orange_wool orange_wool / #planks #planks #planks`
+- **orange_wool × 1** [crafting, shapeless]: `#wool + orange_dye`
+- **orange_concrete_powder × 8** [crafting, shapeless]: `sand + sand + sand + sand + gravel + gravel + gravel + gravel + orange_dye`
+- **orange_terracotta × 8** [crafting]: `terracotta terracotta terracotta / terracotta orange_dye terracotta / terracotta terracotta terracotta`
+- **orange_stained_glass × 8** [crafting]: `glass glass glass / glass orange_dye glass / glass glass glass`
+- **orange_stained_glass_pane × 16** [crafting]: `orange_stained_glass orange_stained_glass orange_stained_glass / orange_stained_glass orange_stained_glass orange_stained_glass`
+- **orange_shulker_box × 1** [crafting, shapeless]: `shulker_box + orange_dye`
+- **orange_glazed_terracotta × 1** [smelting]: `orange_terracotta`
+- **magenta_carpet × 3** [crafting]: `magenta_wool magenta_wool`
+- **magenta_bed × 1** [crafting]: `magenta_wool magenta_wool magenta_wool / #planks #planks #planks`
+- **magenta_wool × 1** [crafting, shapeless]: `#wool + magenta_dye`
+- **magenta_concrete_powder × 8** [crafting, shapeless]: `sand + sand + sand + sand + gravel + gravel + gravel + gravel + magenta_dye`
+- **magenta_terracotta × 8** [crafting]: `terracotta terracotta terracotta / terracotta magenta_dye terracotta / terracotta terracotta terracotta`
+- **magenta_stained_glass × 8** [crafting]: `glass glass glass / glass magenta_dye glass / glass glass glass`
+- **magenta_stained_glass_pane × 16** [crafting]: `magenta_stained_glass magenta_stained_glass magenta_stained_glass / magenta_stained_glass magenta_stained_glass magenta_stained_glass`
+- **magenta_shulker_box × 1** [crafting, shapeless]: `shulker_box + magenta_dye`
+- **magenta_glazed_terracotta × 1** [smelting]: `magenta_terracotta`
+- **light_blue_carpet × 3** [crafting]: `light_blue_wool light_blue_wool`
+- **light_blue_bed × 1** [crafting]: `light_blue_wool light_blue_wool light_blue_wool / #planks #planks #planks`
+- **light_blue_wool × 1** [crafting, shapeless]: `#wool + light_blue_dye`
+- **light_blue_concrete_powder × 8** [crafting, shapeless]: `sand + sand + sand + sand + gravel + gravel + gravel + gravel + light_blue_dye`
+- **light_blue_terracotta × 8** [crafting]: `terracotta terracotta terracotta / terracotta light_blue_dye terracotta / terracotta terracotta terracotta`
+- **light_blue_stained_glass × 8** [crafting]: `glass glass glass / glass light_blue_dye glass / glass glass glass`
+- **light_blue_stained_glass_pane × 16** [crafting]: `light_blue_stained_glass light_blue_stained_glass light_blue_stained_glass / light_blue_stained_glass light_blue_stained_glass light_blue_stained_glass`
+- **light_blue_shulker_box × 1** [crafting, shapeless]: `shulker_box + light_blue_dye`
+- **light_blue_glazed_terracotta × 1** [smelting]: `light_blue_terracotta`
+- **yellow_carpet × 3** [crafting]: `yellow_wool yellow_wool`
+- **yellow_bed × 1** [crafting]: `yellow_wool yellow_wool yellow_wool / #planks #planks #planks`
+- **yellow_wool × 1** [crafting, shapeless]: `#wool + yellow_dye`
+- **yellow_concrete_powder × 8** [crafting, shapeless]: `sand + sand + sand + sand + gravel + gravel + gravel + gravel + yellow_dye`
+- **yellow_terracotta × 8** [crafting]: `terracotta terracotta terracotta / terracotta yellow_dye terracotta / terracotta terracotta terracotta`
+- **yellow_stained_glass × 8** [crafting]: `glass glass glass / glass yellow_dye glass / glass glass glass`
+- **yellow_stained_glass_pane × 16** [crafting]: `yellow_stained_glass yellow_stained_glass yellow_stained_glass / yellow_stained_glass yellow_stained_glass yellow_stained_glass`
+- **yellow_shulker_box × 1** [crafting, shapeless]: `shulker_box + yellow_dye`
+- **yellow_glazed_terracotta × 1** [smelting]: `yellow_terracotta`
+- **lime_carpet × 3** [crafting]: `lime_wool lime_wool`
+- **lime_bed × 1** [crafting]: `lime_wool lime_wool lime_wool / #planks #planks #planks`
+- **lime_wool × 1** [crafting, shapeless]: `#wool + lime_dye`
+- **lime_concrete_powder × 8** [crafting, shapeless]: `sand + sand + sand + sand + gravel + gravel + gravel + gravel + lime_dye`
+- **lime_terracotta × 8** [crafting]: `terracotta terracotta terracotta / terracotta lime_dye terracotta / terracotta terracotta terracotta`
+- **lime_stained_glass × 8** [crafting]: `glass glass glass / glass lime_dye glass / glass glass glass`
+- **lime_stained_glass_pane × 16** [crafting]: `lime_stained_glass lime_stained_glass lime_stained_glass / lime_stained_glass lime_stained_glass lime_stained_glass`
+- **lime_shulker_box × 1** [crafting, shapeless]: `shulker_box + lime_dye`
+- **lime_glazed_terracotta × 1** [smelting]: `lime_terracotta`
+- **pink_carpet × 3** [crafting]: `pink_wool pink_wool`
+- **pink_bed × 1** [crafting]: `pink_wool pink_wool pink_wool / #planks #planks #planks`
+- **pink_wool × 1** [crafting, shapeless]: `#wool + pink_dye`
+- **pink_concrete_powder × 8** [crafting, shapeless]: `sand + sand + sand + sand + gravel + gravel + gravel + gravel + pink_dye`
+- **pink_terracotta × 8** [crafting]: `terracotta terracotta terracotta / terracotta pink_dye terracotta / terracotta terracotta terracotta`
+- **pink_stained_glass × 8** [crafting]: `glass glass glass / glass pink_dye glass / glass glass glass`
+- **pink_stained_glass_pane × 16** [crafting]: `pink_stained_glass pink_stained_glass pink_stained_glass / pink_stained_glass pink_stained_glass pink_stained_glass`
+- **pink_shulker_box × 1** [crafting, shapeless]: `shulker_box + pink_dye`
+- **pink_glazed_terracotta × 1** [smelting]: `pink_terracotta`
+- **gray_carpet × 3** [crafting]: `gray_wool gray_wool`
+- **gray_bed × 1** [crafting]: `gray_wool gray_wool gray_wool / #planks #planks #planks`
+- **gray_wool × 1** [crafting, shapeless]: `#wool + gray_dye`
+- **gray_concrete_powder × 8** [crafting, shapeless]: `sand + sand + sand + sand + gravel + gravel + gravel + gravel + gray_dye`
+- **gray_terracotta × 8** [crafting]: `terracotta terracotta terracotta / terracotta gray_dye terracotta / terracotta terracotta terracotta`
+- **gray_stained_glass × 8** [crafting]: `glass glass glass / glass gray_dye glass / glass glass glass`
+- **gray_stained_glass_pane × 16** [crafting]: `gray_stained_glass gray_stained_glass gray_stained_glass / gray_stained_glass gray_stained_glass gray_stained_glass`
+- **gray_shulker_box × 1** [crafting, shapeless]: `shulker_box + gray_dye`
+- **gray_glazed_terracotta × 1** [smelting]: `gray_terracotta`
+- **light_gray_carpet × 3** [crafting]: `light_gray_wool light_gray_wool`
+- **light_gray_bed × 1** [crafting]: `light_gray_wool light_gray_wool light_gray_wool / #planks #planks #planks`
+- **light_gray_wool × 1** [crafting, shapeless]: `#wool + light_gray_dye`
+- **light_gray_concrete_powder × 8** [crafting, shapeless]: `sand + sand + sand + sand + gravel + gravel + gravel + gravel + light_gray_dye`
+- **light_gray_terracotta × 8** [crafting]: `terracotta terracotta terracotta / terracotta light_gray_dye terracotta / terracotta terracotta terracotta`
+- **light_gray_stained_glass × 8** [crafting]: `glass glass glass / glass light_gray_dye glass / glass glass glass`
+- **light_gray_stained_glass_pane × 16** [crafting]: `light_gray_stained_glass light_gray_stained_glass light_gray_stained_glass / light_gray_stained_glass light_gray_stained_glass light_gray_stained_glass`
+- **light_gray_shulker_box × 1** [crafting, shapeless]: `shulker_box + light_gray_dye`
+- **light_gray_glazed_terracotta × 1** [smelting]: `light_gray_terracotta`
+- **cyan_carpet × 3** [crafting]: `cyan_wool cyan_wool`
+- **cyan_bed × 1** [crafting]: `cyan_wool cyan_wool cyan_wool / #planks #planks #planks`
+- **cyan_wool × 1** [crafting, shapeless]: `#wool + cyan_dye`
+- **cyan_concrete_powder × 8** [crafting, shapeless]: `sand + sand + sand + sand + gravel + gravel + gravel + gravel + cyan_dye`
+- **cyan_terracotta × 8** [crafting]: `terracotta terracotta terracotta / terracotta cyan_dye terracotta / terracotta terracotta terracotta`
+- **cyan_stained_glass × 8** [crafting]: `glass glass glass / glass cyan_dye glass / glass glass glass`
+- **cyan_stained_glass_pane × 16** [crafting]: `cyan_stained_glass cyan_stained_glass cyan_stained_glass / cyan_stained_glass cyan_stained_glass cyan_stained_glass`
+- **cyan_shulker_box × 1** [crafting, shapeless]: `shulker_box + cyan_dye`
+- **cyan_glazed_terracotta × 1** [smelting]: `cyan_terracotta`
+- **purple_carpet × 3** [crafting]: `purple_wool purple_wool`
+- **purple_bed × 1** [crafting]: `purple_wool purple_wool purple_wool / #planks #planks #planks`
+- **purple_wool × 1** [crafting, shapeless]: `#wool + purple_dye`
+- **purple_concrete_powder × 8** [crafting, shapeless]: `sand + sand + sand + sand + gravel + gravel + gravel + gravel + purple_dye`
+- **purple_terracotta × 8** [crafting]: `terracotta terracotta terracotta / terracotta purple_dye terracotta / terracotta terracotta terracotta`
+- **purple_stained_glass × 8** [crafting]: `glass glass glass / glass purple_dye glass / glass glass glass`
+- **purple_stained_glass_pane × 16** [crafting]: `purple_stained_glass purple_stained_glass purple_stained_glass / purple_stained_glass purple_stained_glass purple_stained_glass`
+- **purple_shulker_box × 1** [crafting, shapeless]: `shulker_box + purple_dye`
+- **purple_glazed_terracotta × 1** [smelting]: `purple_terracotta`
+- **blue_carpet × 3** [crafting]: `blue_wool blue_wool`
+- **blue_bed × 1** [crafting]: `blue_wool blue_wool blue_wool / #planks #planks #planks`
+- **blue_wool × 1** [crafting, shapeless]: `#wool + blue_dye`
+- **blue_concrete_powder × 8** [crafting, shapeless]: `sand + sand + sand + sand + gravel + gravel + gravel + gravel + blue_dye`
+- **blue_terracotta × 8** [crafting]: `terracotta terracotta terracotta / terracotta blue_dye terracotta / terracotta terracotta terracotta`
+- **blue_stained_glass × 8** [crafting]: `glass glass glass / glass blue_dye glass / glass glass glass`
+- **blue_stained_glass_pane × 16** [crafting]: `blue_stained_glass blue_stained_glass blue_stained_glass / blue_stained_glass blue_stained_glass blue_stained_glass`
+- **blue_shulker_box × 1** [crafting, shapeless]: `shulker_box + blue_dye`
+- **blue_glazed_terracotta × 1** [smelting]: `blue_terracotta`
+- **brown_carpet × 3** [crafting]: `brown_wool brown_wool`
+- **brown_bed × 1** [crafting]: `brown_wool brown_wool brown_wool / #planks #planks #planks`
+- **brown_wool × 1** [crafting, shapeless]: `#wool + brown_dye`
+- **brown_concrete_powder × 8** [crafting, shapeless]: `sand + sand + sand + sand + gravel + gravel + gravel + gravel + brown_dye`
+- **brown_terracotta × 8** [crafting]: `terracotta terracotta terracotta / terracotta brown_dye terracotta / terracotta terracotta terracotta`
+- **brown_stained_glass × 8** [crafting]: `glass glass glass / glass brown_dye glass / glass glass glass`
+- **brown_stained_glass_pane × 16** [crafting]: `brown_stained_glass brown_stained_glass brown_stained_glass / brown_stained_glass brown_stained_glass brown_stained_glass`
+- **brown_shulker_box × 1** [crafting, shapeless]: `shulker_box + brown_dye`
+- **brown_glazed_terracotta × 1** [smelting]: `brown_terracotta`
+- **green_carpet × 3** [crafting]: `green_wool green_wool`
+- **green_bed × 1** [crafting]: `green_wool green_wool green_wool / #planks #planks #planks`
+- **green_wool × 1** [crafting, shapeless]: `#wool + green_dye`
+- **green_concrete_powder × 8** [crafting, shapeless]: `sand + sand + sand + sand + gravel + gravel + gravel + gravel + green_dye`
+- **green_terracotta × 8** [crafting]: `terracotta terracotta terracotta / terracotta green_dye terracotta / terracotta terracotta terracotta`
+- **green_stained_glass × 8** [crafting]: `glass glass glass / glass green_dye glass / glass glass glass`
+- **green_stained_glass_pane × 16** [crafting]: `green_stained_glass green_stained_glass green_stained_glass / green_stained_glass green_stained_glass green_stained_glass`
+- **green_shulker_box × 1** [crafting, shapeless]: `shulker_box + green_dye`
+- **green_glazed_terracotta × 1** [smelting]: `green_terracotta`
+- **red_carpet × 3** [crafting]: `red_wool red_wool`
+- **red_bed × 1** [crafting]: `red_wool red_wool red_wool / #planks #planks #planks`
+- **red_wool × 1** [crafting, shapeless]: `#wool + red_dye`
+- **red_concrete_powder × 8** [crafting, shapeless]: `sand + sand + sand + sand + gravel + gravel + gravel + gravel + red_dye`
+- **red_terracotta × 8** [crafting]: `terracotta terracotta terracotta / terracotta red_dye terracotta / terracotta terracotta terracotta`
+- **red_stained_glass × 8** [crafting]: `glass glass glass / glass red_dye glass / glass glass glass`
+- **red_stained_glass_pane × 16** [crafting]: `red_stained_glass red_stained_glass red_stained_glass / red_stained_glass red_stained_glass red_stained_glass`
+- **red_shulker_box × 1** [crafting, shapeless]: `shulker_box + red_dye`
+- **red_glazed_terracotta × 1** [smelting]: `red_terracotta`
+- **black_carpet × 3** [crafting]: `black_wool black_wool`
+- **black_bed × 1** [crafting]: `black_wool black_wool black_wool / #planks #planks #planks`
+- **black_wool × 1** [crafting, shapeless]: `#wool + black_dye`
+- **black_concrete_powder × 8** [crafting, shapeless]: `sand + sand + sand + sand + gravel + gravel + gravel + gravel + black_dye`
+- **black_terracotta × 8** [crafting]: `terracotta terracotta terracotta / terracotta black_dye terracotta / terracotta terracotta terracotta`
+- **black_stained_glass × 8** [crafting]: `glass glass glass / glass black_dye glass / glass glass glass`
+- **black_stained_glass_pane × 16** [crafting]: `black_stained_glass black_stained_glass black_stained_glass / black_stained_glass black_stained_glass black_stained_glass`
+- **black_shulker_box × 1** [crafting, shapeless]: `shulker_box + black_dye`
+- **black_glazed_terracotta × 1** [smelting]: `black_terracotta`
+- **wooden_sword × 1** [crafting]: `#planks / #planks / stick`
+- **wooden_pickaxe × 1** [crafting]: `#planks #planks #planks / _ stick _ / _ stick _`
+- **wooden_axe × 1** [crafting]: `#planks #planks / #planks stick / _ stick`
+- **wooden_shovel × 1** [crafting]: `#planks / stick / stick`
+- **wooden_hoe × 1** [crafting]: `#planks #planks / _ stick / _ stick`
+- **wooden_spear × 1** [crafting]: `_ _ #planks / _ stick _ / stick _ _`
+- **stone_sword × 1** [crafting]: `#stone / #stone / stick`
+- **stone_pickaxe × 1** [crafting]: `#stone #stone #stone / _ stick _ / _ stick _`
+- **stone_axe × 1** [crafting]: `#stone #stone / #stone stick / _ stick`
+- **stone_shovel × 1** [crafting]: `#stone / stick / stick`
+- **stone_hoe × 1** [crafting]: `#stone #stone / _ stick / _ stick`
+- **stone_spear × 1** [crafting]: `_ _ #stone / _ stick _ / stick _ _`
+- **copper_sword × 1** [crafting]: `copper_ingot / copper_ingot / stick`
+- **copper_pickaxe × 1** [crafting]: `copper_ingot copper_ingot copper_ingot / _ stick _ / _ stick _`
+- **copper_axe × 1** [crafting]: `copper_ingot copper_ingot / copper_ingot stick / _ stick`
+- **copper_shovel × 1** [crafting]: `copper_ingot / stick / stick`
+- **copper_hoe × 1** [crafting]: `copper_ingot copper_ingot / _ stick / _ stick`
+- **copper_spear × 1** [crafting]: `_ _ copper_ingot / _ stick _ / stick _ _`
+- **iron_sword × 1** [crafting]: `iron_ingot / iron_ingot / stick`
+- **iron_pickaxe × 1** [crafting]: `iron_ingot iron_ingot iron_ingot / _ stick _ / _ stick _`
+- **iron_axe × 1** [crafting]: `iron_ingot iron_ingot / iron_ingot stick / _ stick`
+- **iron_shovel × 1** [crafting]: `iron_ingot / stick / stick`
+- **iron_hoe × 1** [crafting]: `iron_ingot iron_ingot / _ stick / _ stick`
+- **iron_spear × 1** [crafting]: `_ _ iron_ingot / _ stick _ / stick _ _`
+- **golden_sword × 1** [crafting]: `gold_ingot / gold_ingot / stick`
+- **golden_pickaxe × 1** [crafting]: `gold_ingot gold_ingot gold_ingot / _ stick _ / _ stick _`
+- **golden_axe × 1** [crafting]: `gold_ingot gold_ingot / gold_ingot stick / _ stick`
+- **golden_shovel × 1** [crafting]: `gold_ingot / stick / stick`
+- **golden_hoe × 1** [crafting]: `gold_ingot gold_ingot / _ stick / _ stick`
+- **golden_spear × 1** [crafting]: `_ _ gold_ingot / _ stick _ / stick _ _`
+- **diamond_sword × 1** [crafting]: `diamond / diamond / stick`
+- **diamond_pickaxe × 1** [crafting]: `diamond diamond diamond / _ stick _ / _ stick _`
+- **diamond_axe × 1** [crafting]: `diamond diamond / diamond stick / _ stick`
+- **diamond_shovel × 1** [crafting]: `diamond / stick / stick`
+- **diamond_hoe × 1** [crafting]: `diamond diamond / _ stick / _ stick`
+- **diamond_spear × 1** [crafting]: `_ _ diamond / _ stick _ / stick _ _`
+- **netherite_sword × 1** [smithing, shapeless]: `diamond_sword + netherite_ingot`
+- **netherite_pickaxe × 1** [smithing, shapeless]: `diamond_pickaxe + netherite_ingot`
+- **netherite_axe × 1** [smithing, shapeless]: `diamond_axe + netherite_ingot`
+- **netherite_shovel × 1** [smithing, shapeless]: `diamond_shovel + netherite_ingot`
+- **netherite_hoe × 1** [smithing, shapeless]: `diamond_hoe + netherite_ingot`
+- **netherite_spear × 1** [smithing, shapeless]: `diamond_spear + netherite_ingot`
+- **leather_helmet × 1** [crafting]: `leather leather leather / leather _ leather`
+- **leather_chestplate × 1** [crafting]: `leather _ leather / leather leather leather / leather leather leather`
+- **leather_leggings × 1** [crafting]: `leather leather leather / leather _ leather / leather _ leather`
+- **leather_boots × 1** [crafting]: `leather _ leather / leather _ leather`
+- **copper_helmet × 1** [crafting]: `copper_ingot copper_ingot copper_ingot / copper_ingot _ copper_ingot`
+- **copper_chestplate × 1** [crafting]: `copper_ingot _ copper_ingot / copper_ingot copper_ingot copper_ingot / copper_ingot copper_ingot copper_ingot`
+- **copper_leggings × 1** [crafting]: `copper_ingot copper_ingot copper_ingot / copper_ingot _ copper_ingot / copper_ingot _ copper_ingot`
+- **copper_boots × 1** [crafting]: `copper_ingot _ copper_ingot / copper_ingot _ copper_ingot`
+- **golden_helmet × 1** [crafting]: `gold_ingot gold_ingot gold_ingot / gold_ingot _ gold_ingot`
+- **golden_chestplate × 1** [crafting]: `gold_ingot _ gold_ingot / gold_ingot gold_ingot gold_ingot / gold_ingot gold_ingot gold_ingot`
+- **golden_leggings × 1** [crafting]: `gold_ingot gold_ingot gold_ingot / gold_ingot _ gold_ingot / gold_ingot _ gold_ingot`
+- **golden_boots × 1** [crafting]: `gold_ingot _ gold_ingot / gold_ingot _ gold_ingot`
+- **iron_helmet × 1** [crafting]: `iron_ingot iron_ingot iron_ingot / iron_ingot _ iron_ingot`
+- **iron_chestplate × 1** [crafting]: `iron_ingot _ iron_ingot / iron_ingot iron_ingot iron_ingot / iron_ingot iron_ingot iron_ingot`
+- **iron_leggings × 1** [crafting]: `iron_ingot iron_ingot iron_ingot / iron_ingot _ iron_ingot / iron_ingot _ iron_ingot`
+- **iron_boots × 1** [crafting]: `iron_ingot _ iron_ingot / iron_ingot _ iron_ingot`
+- **diamond_helmet × 1** [crafting]: `diamond diamond diamond / diamond _ diamond`
+- **diamond_chestplate × 1** [crafting]: `diamond _ diamond / diamond diamond diamond / diamond diamond diamond`
+- **diamond_leggings × 1** [crafting]: `diamond diamond diamond / diamond _ diamond / diamond _ diamond`
+- **diamond_boots × 1** [crafting]: `diamond _ diamond / diamond _ diamond`
+- **netherite_helmet × 1** [smithing, shapeless]: `diamond_helmet + netherite_ingot`
+- **netherite_chestplate × 1** [smithing, shapeless]: `diamond_chestplate + netherite_ingot`
+- **netherite_leggings × 1** [smithing, shapeless]: `diamond_leggings + netherite_ingot`
+- **netherite_boots × 1** [smithing, shapeless]: `diamond_boots + netherite_ingot`
+- **cooked_beef × 1** [smelting]: `beef`
+- **cooked_porkchop × 1** [smelting]: `porkchop`
+- **cooked_chicken × 1** [smelting]: `chicken`
+- **cooked_mutton × 1** [smelting]: `mutton`
+- **cooked_rabbit × 1** [smelting]: `rabbit`
+- **cooked_cod × 1** [smelting]: `cod`
+- **cooked_salmon × 1** [smelting]: `salmon`
+- **cooked_beef × 1** [smelting]: `raw_beef`
+- **cooked_porkchop × 1** [smelting]: `raw_porkchop`
+- **cooked_chicken × 1** [smelting]: `raw_chicken`
+- **cooked_mutton × 1** [smelting]: `raw_mutton`
+- **cooked_rabbit × 1** [smelting]: `raw_rabbit`
+- **cooked_cod × 1** [smelting]: `raw_cod`
+- **cooked_salmon × 1** [smelting]: `raw_salmon`
+- **baked_potato × 1** [smelting]: `potato`
+- **stick × 4** [crafting]: `#planks / #planks`
+- **crafting_table × 1** [crafting]: `#planks #planks / #planks #planks`
+- **chest × 1** [crafting]: `#planks #planks #planks / #planks _ #planks / #planks #planks #planks`
+- **furnace × 1** [crafting]: `#stone #stone #stone / #stone _ #stone / #stone #stone #stone`
+- **torch × 4** [crafting]: `#coal / stick`
+- **soul_torch × 4** [crafting]: `#coal / stick / soul_sand`
+- **copper_torch × 4** [crafting]: `copper_ingot / stick`
+- **ladder × 3** [crafting]: `stick _ stick / stick stick stick / stick _ stick`
+- **bucket × 1** [crafting]: `iron_ingot _ iron_ingot / _ iron_ingot _`
+- **flint_and_steel × 1** [crafting, shapeless]: `iron_ingot + flint`
+- **bow × 1** [crafting]: `_ stick string / stick _ string / _ stick string`
+- **arrow × 4** [crafting]: `flint / stick / feather`
+- **shield × 1** [crafting]: `#planks iron_ingot #planks / #planks #planks #planks / _ #planks _`
+- **crossbow × 1** [crafting]: `stick iron_ingot stick / string tripwire_hook string / _ stick _`
+- **tripwire_hook × 2** [crafting]: `iron_ingot / stick / #planks`
+- **shears × 1** [crafting]: `_ iron_ingot / iron_ingot _`
+- **fishing_rod × 1** [crafting]: `_ _ stick / _ stick string / stick _ string`
+- **compass × 1** [crafting]: `_ iron_ingot _ / iron_ingot redstone iron_ingot / _ iron_ingot _`
+- **clock × 1** [crafting]: `_ gold_ingot _ / gold_ingot redstone gold_ingot / _ gold_ingot _`
+- **minecart × 1** [crafting]: `iron_ingot _ iron_ingot / iron_ingot iron_ingot iron_ingot`
+- **chest_minecart × 1** [crafting, shapeless]: `minecart + chest`
+- **rail × 16** [crafting]: `iron_ingot _ iron_ingot / iron_ingot stick iron_ingot / iron_ingot _ iron_ingot`
+- **powered_rail × 6** [crafting]: `gold_ingot _ gold_ingot / gold_ingot stick gold_ingot / gold_ingot redstone gold_ingot`
+- **tnt × 1** [crafting]: `gunpowder #sand gunpowder / #sand gunpowder #sand / gunpowder #sand gunpowder`
+- **eye_of_ender × 1** [crafting, shapeless]: `ender_pearl + blaze_powder`
+- **blaze_powder × 2** [crafting, shapeless]: `blaze_rod`
+- **bone_meal × 3** [crafting, shapeless]: `bone`
+- **ender_chest × 1** [crafting]: `obsidian obsidian obsidian / obsidian eye_of_ender obsidian / obsidian obsidian obsidian`
+- **end_crystal × 1** [crafting]: `glass glass glass / glass eye_of_ender glass / glass ghast_tear glass`
+- **beacon × 1** [crafting]: `glass glass glass / glass nether_star glass / obsidian obsidian obsidian`
+- **shulker_box × 1** [crafting]: `shulker_shell / chest / shulker_shell`
+- **firework_rocket × 3** [crafting, shapeless]: `paper + gunpowder`
+- **paper × 3** [crafting]: `sugar_cane sugar_cane sugar_cane`
+- **sugar × 1** [crafting, shapeless]: `sugar_cane`
+- **book × 1** [crafting, shapeless]: `paper + paper + paper + leather`
+- **bookshelf × 1** [crafting]: `#planks #planks #planks / book book book / #planks #planks #planks`
+- **enchanting_table × 1** [crafting]: `_ book _ / diamond obsidian diamond / obsidian obsidian obsidian`
+- **brewing_stand × 1** [crafting]: `_ blaze_rod _ / #stone #stone #stone`
+- **anvil × 1** [crafting]: `iron_block iron_block iron_block / _ iron_ingot _ / iron_ingot iron_ingot iron_ingot`
+- **smithing_table × 1** [crafting]: `iron_ingot iron_ingot / #planks #planks / #planks #planks`
+- **smoker × 1** [crafting]: `_ #logs _ / #logs furnace #logs / _ #logs _`
+- **blast_furnace × 1** [crafting]: `iron_ingot iron_ingot iron_ingot / iron_ingot furnace iron_ingot / smooth_stone smooth_stone smooth_stone`
+- **stonecutter × 1** [crafting]: `_ iron_ingot _ / stone stone stone`
+- **barrel × 1** [crafting]: `#planks #planks #planks / #planks _ #planks / #planks #planks #planks`
+- **campfire × 1** [crafting]: `_ stick _ / stick #coal stick / #logs #logs #logs`
+- **lantern × 1** [crafting]: `iron_nugget iron_nugget iron_nugget / iron_nugget torch iron_nugget / iron_nugget iron_nugget iron_nugget`
+- **copper_chest × 1** [crafting]: `copper_ingot copper_ingot copper_ingot / copper_ingot chest copper_ingot / copper_ingot copper_ingot copper_ingot`
+- **glass_pane × 16** [crafting]: `glass glass glass / glass glass glass`
+- **iron_bars × 16** [crafting]: `iron_ingot iron_ingot iron_ingot / iron_ingot iron_ingot iron_ingot`
+- **bread × 1** [crafting]: `wheat wheat wheat`
+- **hay_block × 1** [crafting]: `wheat wheat wheat / wheat wheat wheat / wheat wheat wheat`
+- **wheat × 9** [crafting, shapeless]: `hay_block`
+- **pumpkin_pie × 1** [crafting, shapeless]: `pumpkin + sugar + egg`
+- **golden_apple × 1** [crafting]: `gold_ingot gold_ingot gold_ingot / gold_ingot apple gold_ingot / gold_ingot gold_ingot gold_ingot`
+- **golden_carrot × 1** [crafting]: `gold_nugget gold_nugget gold_nugget / gold_nugget carrot gold_nugget / gold_nugget gold_nugget gold_nugget`
+- **white_wool × 1** [crafting]: `string string / string string`
+- **yellow_dye × 1** [crafting, shapeless]: `dandelion`
+- **red_dye × 1** [crafting, shapeless]: `poppy`
+- **white_dye × 1** [crafting, shapeless]: `bone_meal`
+- **orange_dye × 2** [crafting, shapeless]: `red_dye + yellow_dye`
+- **pink_dye × 2** [crafting, shapeless]: `red_dye + white_dye`
+- **purple_dye × 2** [crafting, shapeless]: `red_dye + blue_dye`
+- **blue_dye × 1** [crafting, shapeless]: `lapis_lazuli`
+- **black_dye × 1** [crafting, shapeless]: `ink_sac`
+- **lever × 1** [crafting]: `stick / cobblestone`
+- **stone_button × 1** [crafting, shapeless]: `stone`
+- **stone_pressure_plate × 1** [crafting]: `stone stone`
+- **redstone_torch × 1** [crafting]: `redstone / stick`
+- **redstone_lamp × 1** [crafting]: `_ redstone _ / redstone glowstone redstone / _ redstone _`
+- **repeater × 1** [crafting]: `redstone_torch redstone redstone_torch / stone stone stone`
+- **comparator × 1** [crafting]: `_ redstone_torch _ / redstone_torch quartz redstone_torch / stone stone stone`
+- **piston × 1** [crafting]: `#planks #planks #planks / #stone iron_ingot #stone / #stone redstone #stone`
+- **sticky_piston × 1** [crafting, shapeless]: `slime_ball + piston`
+- **hopper × 1** [crafting]: `iron_ingot _ iron_ingot / iron_ingot chest iron_ingot / _ iron_ingot _`
+- **dispenser × 1** [crafting]: `#stone #stone #stone / #stone bow #stone / #stone redstone #stone`
+- **dropper × 1** [crafting]: `#stone #stone #stone / #stone _ #stone / #stone redstone #stone`
+- **observer × 1** [crafting]: `cobblestone cobblestone cobblestone / redstone redstone quartz / cobblestone cobblestone cobblestone`
+- **target × 1** [crafting]: `_ redstone _ / redstone hay_block redstone / _ redstone _`
+- **glass_bottle × 3** [crafting]: `glass _ glass / _ glass _`
+- **glass × 1** [smelting]: `#sand`
+- **stone × 1** [smelting]: `cobblestone`
+- **smooth_stone × 1** [smelting]: `stone`
+- **terracotta × 1** [smelting]: `clay`
+- **brick × 1** [smelting]: `clay_ball`
+- **nether_brick × 1** [smelting]: `netherrack`
+- **sponge × 1** [smelting]: `wet_sponge`
+- **green_dye × 1** [smelting]: `cactus`
+- **bricks × 1** [crafting]: `brick brick / brick brick`
+- **nether_bricks × 1** [crafting]: `nether_brick nether_brick / nether_brick nether_brick`
+- **quartz_block × 1** [crafting]: `quartz quartz / quartz quartz`
+- **sandstone × 1** [crafting]: `sand sand / sand sand`
+- **red_sandstone × 1** [crafting]: `red_sand red_sand / red_sand red_sand`
+- **mace × 1** [crafting]: `heavy_core / breeze_rod`
+- **spyglass × 1** [crafting]: `amethyst_shard / copper_ingot / copper_ingot`
+- **respawn_anchor × 1** [crafting]: `crying_obsidian crying_obsidian crying_obsidian / glowstone glowstone glowstone / crying_obsidian crying_obsidian crying_obsidian`
+- **glistering_melon_slice × 1** [crafting]: `gold_nugget gold_nugget gold_nugget / gold_nugget melon_slice gold_nugget / gold_nugget gold_nugget gold_nugget`
+- **glowstone × 1** [crafting]: `glowstone_dust glowstone_dust / glowstone_dust glowstone_dust`
+- **netherite_block × 1** [crafting]: `netherite_ingot netherite_ingot netherite_ingot / netherite_ingot netherite_ingot netherite_ingot / netherite_ingot netherite_ingot netherite_ingot`
+- **netherite_ingot × 9** [crafting, shapeless]: `netherite_block`
+- **popped_chorus_fruit × 1** [smelting]: `chorus_fruit`
+- **purpur_block × 4** [crafting]: `popped_chorus_fruit popped_chorus_fruit / popped_chorus_fruit popped_chorus_fruit`
+- **dried_kelp × 1** [smelting]: `kelp`
+- **end_rod × 4** [crafting]: `blaze_rod / chorus_fruit`
+- **amethyst_block × 1** [crafting]: `amethyst_shard amethyst_shard / amethyst_shard amethyst_shard`

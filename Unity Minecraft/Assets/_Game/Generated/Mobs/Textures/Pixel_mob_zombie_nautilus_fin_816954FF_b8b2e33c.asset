@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!28 &2800000
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Pixel mob_zombie_nautilus_fin_816954FF
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 4
+  m_Width: 16
+  m_Height: 16
+  m_CompleteImageSize: 1024
+  m_MipsStripped: 0
+  m_TextureFormat: 4
+  m_MipCount: 1
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 1
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 0
+    m_Aniso: 0
+    m_MipBias: 0
+    m_WrapU: 1
+    m_WrapV: 1
+    m_WrapW: 1
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 1024
+  _typelessdata: 76604dff846b56ff745f4cff725d4aff745e4cff836a55ff846c56ff77614dff7b6450ff79624fff806853ff7e6752ff846c56ff8a705aff8b715aff89705aff856c56ff816954ff826954ff836b55ff7e6752ff735d4bff8d735cff897059ff846c56ff8c725bff836a55ff77614dff755f4cff78624eff836b55ff866d58ff866d57ff856c57ff7e6752ff7e6652ff7a6350ff76604dff846c56ff725d4aff836a55ff816954ff735e4bff876e58ff745f4cff8d735cff866d57ff8c725bff816954ff886f58ff866d57ff755f4cff745e4bff735d4bff725d4aff78624eff856c57ff7c6551ff77614dff78624eff806853ff866d57ff755f4cff75604dff806853ff7e6652ff8a705aff8c725bff896f59ff78624eff7a634fff866d57ff7f6753ff7c6550ff89705aff876e58ff876e58ff7b6450ff755f4cff876e58ff7d6551ff8e735cff7b6450ff886f59ff826a55ff75604cff8e735cff7b6450ff755f4cff7b6450ff7b6450ff876e58ff826a55ff7f6853ff78624eff7d6551ff78624eff816954ff8c725bff755f4cff806853ff896f59ff836b56ff725d4bff78614eff876e58ff7e6652ff78614eff735e4bff836b55ff8a705aff77614dff8e735cff886e58ff886e58ff78624eff745f4cff76604dff7e6652ff816954ff816954ff755f4cff735e4bff896f59ff7c6551ff866d57ff8c725bff78624eff7c6551ff846b56ff7e6652ff856c57ff8d735cff7c6551ff846c56ff7b6450ff816954ff806954ff8b715aff866d57ff76604dff7e6652ff8b715aff755f4cff806954ff856d57ff755f4cff8b715bff8c725bff7c6551ff725d4aff78624eff745f4cff735d4bff866d57ff7c6551ff78614eff846b56ff806853ff826a55ff886f58ff816954ff755f4cff8e735cff735d4bff897059ff8b715bff8e735cff866d57ff7d6651ff7f6853ff886e58ff806853ff725d4aff836a55ff846c56ff806954ff735e4bff886e58ff7a634fff846b56ff7c6551ff79634fff866d57ff876e58ff78614eff826a55ff836b55ff886f59ff735d4bff856c57ff856c57ff8e735cff8a705aff735d4bff8b715bff79624fff8b715bff755f4cff7b6450ff856d57ff8c725bff806853ff846b56ff7b6450ff897059ff745f4cff77614dff806853ff806954ff7f6853ff846b56ff826a55ff7c6550ff77614dff876e58ff8a705aff866d57ff876e58ff826a55ff8c725bff7c6551ff8d735cff8d735cff8a705aff8b715aff7f6853ff79634fff8d735cff876e58ff7c6551ff8d735cff7b6450ff755f4cff77614eff725d4aff77614dff76604dff7d6551ff886e58ff8c725bff77614dff8b715aff866d57ff7c6551ff866d57ff76604dff725d4aff816954ff79634fff826a55ff7b6450ff856c56ff8e735cff846c56ff8d735cff
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 

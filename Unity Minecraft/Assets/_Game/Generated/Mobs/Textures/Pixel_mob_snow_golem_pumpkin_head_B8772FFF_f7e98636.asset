@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!28 &2800000
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Pixel mob_snow_golem_pumpkin head_B8772FFF
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 4
+  m_Width: 16
+  m_Height: 16
+  m_CompleteImageSize: 1024
+  m_MipsStripped: 0
+  m_TextureFormat: 4
+  m_MipCount: 1
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 1
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 0
+    m_Aniso: 0
+    m_MipBias: 0
+    m_WrapU: 1
+    m_WrapV: 1
+    m_WrapW: 1
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 1024
+  _typelessdata: c98233ffbd7a30ffb2732effa86d2bffc17d31ffad702cffad702cffaa6e2cffa86c2bffa46a2affc57f32ffc07c31ffb7762fffc57f32ffbc7a30ffa66c2affc47f32ffbc7930ffc17d31ffb9782fffa26929ffa36a2affb4752effb6762fffa36a2affa36a2affb7762fffa96d2bffb1732dffbe7b30ffc37e32ffba7830ffa36a2affc78133ffa46a2affbd7b30ffad702cffca8334ffb7762fffc88133ffbf7c31ffb9772fffb5752effb3742effb8772fffb6762effaa6e2bffa96e2bffbd7a30ffc47f32ffaa6e2bffab6e2cffbe7b30ffb8772fffae712cffb3742effba7830ffc68033ffc57f32ffc17d31ffa36a2affa46a2affc88133ffc57f32ffad702cffb5752effa76c2bffb1732dffb4752effc37e32ffaa6e2cffb0722dffc88233ffb4742effa76c2bffc68032ffc88233ffa76c2bffc78033ffc27d31ffb0722dffac6f2cffa76c2bffc78133ffa96e2bffb2732dffad702cffb6762fffc27e32ffbe7b31ffad702cffb6762fffb3742effc37e32ffb1732dffbc7a30ffc37e32ffa56a2affa76c2bffbe7b31ffa36a2affb5752effb0722dffb8772fffb4752effae712cffaa6e2bffb7762fffb0722dffa46a2affaf712dffa86d2bffb5752effb5752effaa6e2bffa3692affb5752effc37e32ffbf7b31ffbd7a30ffb8772fffc47f32ffac6f2cffa86d2bffc68033ffc88133ffb8772fffa3692affbd7a30ffa66b2affbc7a30ffc78133ffad702cffaa6e2bffc68033ffb1732dffbf7c31ffb0722dffb0722dffad702cffc68033ffba7930ffc47f32ffa3692affb8772fffa66b2affb8772fffc98233ffb2732dffba7830ffb8772fffc78133ffb6762fffbc7930ffac6f2cffc27d32ffa56b2affc47e32ffc88133ffa56b2affa3692affa46a2affac6f2cffa66c2bffc37e32ffb6762fffb2732dffc98233ffac6f2cffca8233ffa66b2affb1732dffb4752effc47f32ffb0722dffbe7b31ffab6f2cffca8334ffc37e32ffc07c31ffc98233ffb0722dffa96d2bffa46a2affae712dffc07c31ffac6f2cffc47f32ffb8772fffb0722dffa46a2affc17d31ffaa6e2bffc78033ffa76c2bffa56b2affac702cffbe7b31ffc07c31ffb3742effb8772fffa46a2affc68033ffbd7a30ffc88133ffb7762fffa36a2affb4752effbe7b31ffb3742effb0722dffb8772fffab6e2cffaa6e2cffae702cffbc7a30ffc47f32ffc07c31ffaa6e2bffb7762fffac6f2cffad702cffc17c31ffa26929ffc07c31ffc98233ffb2732dffc68033ffb2732dffaa6e2cffb5752effbf7c31ffb3742effb8772fffb2732effb5752effa86d2bffc37e32ffb0722dffa56b2affb9782fffb8772fffaf712dffc78133ffba7830ffa66b2affa46a2affa86c2bffc98233ffc98233ffbb7930ffbe7b31ffaf712dffa66b2affc17d31ffae712cff
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 

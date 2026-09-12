@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!28 &2800000
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Pixel mob_copper_golem_antenna_56927AFF
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 4
+  m_Width: 16
+  m_Height: 16
+  m_CompleteImageSize: 1024
+  m_MipsStripped: 0
+  m_TextureFormat: 4
+  m_MipCount: 1
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 1
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 0
+    m_Aniso: 0
+    m_MipBias: 0
+    m_WrapU: 1
+    m_WrapV: 1
+    m_WrapW: 1
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 1024
+  _typelessdata: 559179ff4c826cff5a9980ff58967dff58957dff5c9c83ff57937bff548f78ff508871ff4e846eff59977eff58967dff59987fff5b9a81ff57947cff5fa186ff528b74ff559179ff528b74ff508872ff4d826dff5c9d83ff508872ff4c816cff4c826dff508871ff569179ff538c75ff5e9f85ff59967eff5ea086ff5ea086ff5d9f85ff58957cff57947cff518a73ff518a73ff56927aff56937bff548f77ff4f8670ff4c816cff558f78ff5b9b81ff5c9d83ff518a73ff5d9e84ff56927aff5a9980ff538c75ff548e77ff4f8670ff5c9d83ff538d76ff56917aff59977eff4d836dff58957dff4e856fff5b9a81ff528b74ff5b9b81ff538d76ff5a987fff4c816cff548e77ff59977eff528c75ff5e9f85ff4f8670ff518a73ff5e9f85ff559078ff508872ff5a9980ff538c75ff4f8670ff569179ff5b9b82ff559179ff548f77ff5d9e84ff4c816cff518a73ff508771ff4c816bff5e9f85ff5b9b82ff5a987fff4d846eff58957dff4e846eff5b9a81ff4d826dff5c9d83ff5d9e84ff57937bff4c816bff4c826cff4f8670ff508771ff548f78ff528b75ff528b74ff528b74ff56927aff548f77ff559078ff518a74ff5e9f85ff5ea086ff4d836dff518a73ff4d836eff5c9c82ff4f8670ff518973ff559179ff57937bff59977eff559078ff508872ff5b9b81ff548f77ff5ea086ff4e856fff518a73ff5d9e84ff528a74ff528a74ff559179ff518973ff5ea085ff518a74ff5ea086ff548e77ff57947bff538c75ff4d836dff548f78ff508771ff4e846eff5a987fff559179ff5c9d83ff5c9c83ff508872ff5a987fff5a9980ff508871ff5b9b81ff58957cff5a9980ff4e856fff59987fff4e856fff559179ff518972ff56927aff59977eff56937bff4d836eff4d826dff4e846fff59987fff5ea085ff5a9980ff58967dff518972ff548f78ff538d76ff57947bff4f8670ff4d836dff548e76ff5d9e84ff5c9c82ff57947cff5a9980ff4f8670ff4e846eff4d826dff538d76ff4c816cff5c9b82ff528c75ff559078ff538e76ff4d826dff559078ff4c816bff4e856fff59977eff4c816cff4d836dff528b74ff508871ff559078ff559079ff508771ff4f8670ff4d836eff59967eff59987fff5e9f85ff5ea086ff5b9a81ff5a9980ff4d836dff4f8670ff4f8771ff4e846eff528b75ff5d9e84ff59987fff5d9d83ff4e856fff59977eff5b9a81ff4f8670ff59967eff5ea086ff5a9a80ff548f77ff58967dff548e77ff559179ff548f78ff4e846fff538d76ff538e76ff4c816cff5d9d83ff518a73ff559078ff5a987fff5c9c83ff59987fff4e856fff4f8770ff518972ff508872ff548f77ff548f77ff58967dff548f77ff5a987fff5d9d83ff548f77ff4c826cff5d9e84ff538e76ff56927aff5b9b81ff5a987fff5d9d84ff
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 

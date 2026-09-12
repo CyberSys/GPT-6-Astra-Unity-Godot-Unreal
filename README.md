@@ -6,12 +6,20 @@
 | --- | --- | --- |
 | [`Godot Minecraft`](./Godot%20Minecraft/) | Готовый проект Godot 4.7.2 | Windows: `PLAY_WINDOWS.bat`; macOS: `PLAY_MAC.command` |
 | [`Unreal Minecraft`](./Unreal%20Minecraft/) | Готовый C++-проект Unreal Engine 5.8 | Windows: `Launch_Astra.bat`; macOS: `Launch_Astra.command` |
-| [`Unity Minecraft`](./Unity%20Minecraft/) | Зарезервировано для будущей версии Unity | — |
+| [`Unity Minecraft`](./Unity%20Minecraft/) | Готовый проект Unity 6000.6.0f1 | Готовые ZIP-сборки для Windows и macOS |
 
 ## Как скачать
 
 Нажмите **Code → Download ZIP**, полностью распакуйте архив и откройте папку нужного движка. Каждый проект изолирован, содержит собственный исходный benchmark-промпт и подробную инструкцию.
 
+### Unity
+
+- [Обзор, управление и быстрый старт](./Unity%20Minecraft/README.md)
+- [Запуск на Windows](./Unity%20Minecraft/RUN_WINDOWS_RU.md)
+- [Запуск на macOS](./Unity%20Minecraft/RUN_MAC_RU.md)
+- [Исходный промпт](./Unity%20Minecraft/GPT-6-Astra_Unity_Minecraft_Prompt.md)
+
+Готовые архивы находятся в [Unity Minecraft/Play Builds](./Unity%20Minecraft/Play%20Builds/): распакуйте архив для своей платформы и следуйте инструкции. Unity Editor для обычного запуска не нужен.
 ### Godot
 
 - [Инструкция на русском](./Godot%20Minecraft/START_HERE_RU.md)

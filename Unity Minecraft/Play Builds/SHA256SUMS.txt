@@ -1,0 +1,2 @@
+ac924ac121c18f7684b139fb2389026120fd617b56fffd9a0045019144277ebc *Windows/Astra-Blocklands-Windows-x64.zip
+64d766c87b6b4bf0e3b09b24b803742645d79e1b9794cd1573dd2dee8dcb4f9f *macOS/Astra-Blocklands-macOS-Universal.zip

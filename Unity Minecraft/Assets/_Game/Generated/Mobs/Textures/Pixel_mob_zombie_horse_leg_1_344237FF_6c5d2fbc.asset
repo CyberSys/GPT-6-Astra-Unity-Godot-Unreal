@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!28 &2800000
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Pixel mob_zombie_horse_leg 1_344237FF
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 4
+  m_Width: 16
+  m_Height: 16
+  m_CompleteImageSize: 1024
+  m_MipsStripped: 0
+  m_TextureFormat: 4
+  m_MipCount: 1
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 1
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 0
+    m_Aniso: 0
+    m_MipBias: 0
+    m_WrapU: 1
+    m_WrapV: 1
+    m_WrapW: 1
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 1024
+  _typelessdata: 171d18ff171d18ff171d18ff313e34ff2f3b31ff313e34ff344237ff39483cff39483cff364539ff2e3a31ff2f3b32ff313e34ff364439ff344237ff171d18ff171d18ff171d18ff171d18ff2e3b31ff2f3c32ff37453aff323f34ff2e3b31ff2e3b31ff323f34ff354338ff2f3b31ff334036ff344137ff354338ff171d18ff171d18ff171d18ff171d18ff2e3a31ff354439ff323f35ff2f3c32ff2f3c32ff38473bff37453aff39483cff37463aff303d32ff37453aff37453aff171d18ff171d18ff171d18ff171d18ff354439ff303d33ff36453aff37453aff313e34ff303d33ff354338ff38473bff303d33ff171d18ff171d18ff171d18ff171d18ff171d18ff171d18ff171d18ff334136ff39483cff39483cff303c32ff323f35ff364539ff334136ff364439ff2f3c32ff171d18ff171d18ff171d18ff171d18ff171d18ff171d18ff171d18ff303d33ff354338ff2f3c32ff324035ff364439ff2f3c32ff334136ff39483cff313f34ff171d18ff171d18ff171d18ff171d18ff2e3a31ff354338ff39483cff303d32ff39483cff344237ff303d33ff354438ff2f3c32ff303d33ff2e3a31ff37463bff171d18ff171d18ff171d18ff2f3c32ff354338ff303d33ff324035ff354438ff364539ff39483cff324035ff2f3c32ff38473bff334136ff313f34ff324035ff171d18ff171d18ff171d18ff39493cff323f34ff313e33ff313f34ff344136ff2e3a31ff334036ff354438ff2e3a31ff38473bff313e34ff354438ff334136ff171d18ff171d18ff171d18ff37463aff354338ff334136ff37463bff2e3b31ff364539ff354439ff171d18ff171d18ff171d18ff171d18ff171d18ff171d18ff364539ff364539ff323f35ff364539ff38463bff38473bff38473bff38473bff323f35ff344137ff171d18ff171d18ff171d18ff171d18ff171d18ff171d18ff38473bff39483cff334136ff37463bff37463aff313e34ff2f3b31ff303d33ff303d33ff344237ff171d18ff171d18ff171d18ff171d18ff171d18ff171d18ff38473cff364439ff323f34ff2f3c32ff2f3c32ff2f3c32ff323f35ff334136ff38473bff37463aff171d18ff171d18ff171d18ff171d18ff171d18ff171d18ff171d18ff171d18ff171d18ff354438ff2f3c32ff313e34ff38473bff39483cff344137ff38473bff171d18ff171d18ff171d18ff171d18ff171d18ff171d18ff171d18ff171d18ff171d18ff364439ff303d32ff364539ff364439ff334136ff344237ff354438ff171d18ff171d18ff171d18ff171d18ff171d18ff171d18ff171d18ff171d18ff171d18ff303d33ff364439ff344237ff344337ff313e33ff344237ff313e34ff313e34ff303d33ff313e34ff171d18ff171d18ff171d18ff171d18ff171d18ff171d18ff171d18ff
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 

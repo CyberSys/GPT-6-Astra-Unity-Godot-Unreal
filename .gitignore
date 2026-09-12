@@ -37,8 +37,9 @@ Desktop.ini
 **/*.sln
 **/*.xcodeproj/
 
-# Exported binaries should be attached to Releases, not committed
+# Unpacked exported binaries should be attached to Releases; curated ZIP archives may be committed
 **/*.exe
 **/*.app/
 **/*.dmg
 **/*.pck
+**/*.pid
