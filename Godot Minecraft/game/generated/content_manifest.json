@@ -1,0 +1,8588 @@
+{
+	"blocks": 527,
+	"icons": {
+		"acacia_button": {
+			"block": 149,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				128,
+				192,
+				32,
+				32
+			],
+			"name": "Acacia Button"
+		},
+		"acacia_door": {
+			"block": 147,
+			"category": "Building Blocks",
+			"icon_rect": [
+				64,
+				192,
+				32,
+				32
+			],
+			"name": "Acacia Door"
+		},
+		"acacia_fence": {
+			"block": 145,
+			"category": "Building Blocks",
+			"icon_rect": [
+				0,
+				192,
+				32,
+				32
+			],
+			"name": "Acacia Fence"
+		},
+		"acacia_fence_gate": {
+			"block": 146,
+			"category": "Building Blocks",
+			"icon_rect": [
+				32,
+				192,
+				32,
+				32
+			],
+			"name": "Acacia Fence Gate"
+		},
+		"acacia_leaves": {
+			"block": 141,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				640,
+				160,
+				32,
+				32
+			],
+			"name": "Acacia Leaves"
+		},
+		"acacia_log": {
+			"block": 138,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				544,
+				160,
+				32,
+				32
+			],
+			"name": "Acacia Log"
+		},
+		"acacia_planks": {
+			"block": 140,
+			"category": "Building Blocks",
+			"icon_rect": [
+				608,
+				160,
+				32,
+				32
+			],
+			"name": "Acacia Planks"
+		},
+		"acacia_pressure_plate": {
+			"block": 150,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				160,
+				192,
+				32,
+				32
+			],
+			"name": "Acacia Pressure Plate"
+		},
+		"acacia_sapling": {
+			"block": 142,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				672,
+				160,
+				32,
+				32
+			],
+			"name": "Acacia Sapling"
+		},
+		"acacia_shelf": {
+			"block": 151,
+			"category": "Building Blocks",
+			"icon_rect": [
+				192,
+				192,
+				32,
+				32
+			],
+			"name": "Acacia Shelf"
+		},
+		"acacia_slab": {
+			"block": 144,
+			"category": "Building Blocks",
+			"icon_rect": [
+				736,
+				160,
+				32,
+				32
+			],
+			"name": "Acacia Slab"
+		},
+		"acacia_stairs": {
+			"block": 143,
+			"category": "Building Blocks",
+			"icon_rect": [
+				704,
+				160,
+				32,
+				32
+			],
+			"name": "Acacia Stairs"
+		},
+		"acacia_trapdoor": {
+			"block": 148,
+			"category": "Building Blocks",
+			"icon_rect": [
+				96,
+				192,
+				32,
+				32
+			],
+			"name": "Acacia Trapdoor"
+		},
+		"allay_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				0,
+				1024,
+				32,
+				32
+			],
+			"name": "Allay Spawn Egg"
+		},
+		"amethyst_block": {
+			"block": 48,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				736,
+				32,
+				32,
+				32
+			],
+			"name": "Amethyst Block"
+		},
+		"amethyst_cluster": {
+			"block": 511,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				608,
+				672,
+				32,
+				32
+			],
+			"name": "Amethyst Cluster"
+		},
+		"amethyst_shard": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				320,
+				768,
+				32,
+				32
+			],
+			"name": "Amethyst Shard"
+		},
+		"ancient_debris": {
+			"block": 80,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				224,
+				96,
+				32,
+				32
+			],
+			"name": "Ancient Debris"
+		},
+		"andesite": {
+			"block": 12,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				352,
+				0,
+				32,
+				32
+			],
+			"name": "Andesite"
+		},
+		"anvil": {
+			"block": 440,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				736,
+				576,
+				32,
+				32
+			],
+			"name": "Anvil"
+		},
+		"apple": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				320,
+				896,
+				32,
+				32
+			],
+			"name": "Apple"
+		},
+		"armadillo_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				320,
+				1024,
+				32,
+				32
+			],
+			"name": "Armadillo Spawn Egg"
+		},
+		"arrow": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				288,
+				896,
+				32,
+				32
+			],
+			"name": "Arrow"
+		},
+		"axolotl_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				32,
+				1024,
+				32,
+				32
+			],
+			"name": "Axolotl Spawn Egg"
+		},
+		"baked_potato": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				736,
+				896,
+				32,
+				32
+			],
+			"name": "Baked Potato"
+		},
+		"bamboo": {
+			"block": 504,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				384,
+				672,
+				32,
+				32
+			],
+			"name": "Bamboo"
+		},
+		"bamboo_button": {
+			"block": 219,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				64,
+				288,
+				32,
+				32
+			],
+			"name": "Bamboo Button"
+		},
+		"bamboo_door": {
+			"block": 217,
+			"category": "Building Blocks",
+			"icon_rect": [
+				0,
+				288,
+				32,
+				32
+			],
+			"name": "Bamboo Door"
+		},
+		"bamboo_fence": {
+			"block": 215,
+			"category": "Building Blocks",
+			"icon_rect": [
+				704,
+				256,
+				32,
+				32
+			],
+			"name": "Bamboo Fence"
+		},
+		"bamboo_fence_gate": {
+			"block": 216,
+			"category": "Building Blocks",
+			"icon_rect": [
+				736,
+				256,
+				32,
+				32
+			],
+			"name": "Bamboo Fence Gate"
+		},
+		"bamboo_leaves": {
+			"block": 211,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				576,
+				256,
+				32,
+				32
+			],
+			"name": "Bamboo Leaves"
+		},
+		"bamboo_log": {
+			"block": 208,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				480,
+				256,
+				32,
+				32
+			],
+			"name": "Bamboo Log"
+		},
+		"bamboo_planks": {
+			"block": 210,
+			"category": "Building Blocks",
+			"icon_rect": [
+				544,
+				256,
+				32,
+				32
+			],
+			"name": "Bamboo Planks"
+		},
+		"bamboo_pressure_plate": {
+			"block": 220,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				96,
+				288,
+				32,
+				32
+			],
+			"name": "Bamboo Pressure Plate"
+		},
+		"bamboo_sapling": {
+			"block": 212,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				608,
+				256,
+				32,
+				32
+			],
+			"name": "Bamboo Sapling"
+		},
+		"bamboo_shelf": {
+			"block": 221,
+			"category": "Building Blocks",
+			"icon_rect": [
+				128,
+				288,
+				32,
+				32
+			],
+			"name": "Bamboo Shelf"
+		},
+		"bamboo_slab": {
+			"block": 214,
+			"category": "Building Blocks",
+			"icon_rect": [
+				672,
+				256,
+				32,
+				32
+			],
+			"name": "Bamboo Slab"
+		},
+		"bamboo_stairs": {
+			"block": 213,
+			"category": "Building Blocks",
+			"icon_rect": [
+				640,
+				256,
+				32,
+				32
+			],
+			"name": "Bamboo Stairs"
+		},
+		"bamboo_trapdoor": {
+			"block": 218,
+			"category": "Building Blocks",
+			"icon_rect": [
+				32,
+				288,
+				32,
+				32
+			],
+			"name": "Bamboo Trapdoor"
+		},
+		"barrel": {
+			"block": 436,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				608,
+				576,
+				32,
+				32
+			],
+			"name": "Barrel"
+		},
+		"basalt": {
+			"block": 34,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				288,
+				32,
+				32,
+				32
+			],
+			"name": "Basalt"
+		},
+		"bat_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				64,
+				1024,
+				32,
+				32
+			],
+			"name": "Bat Spawn Egg"
+		},
+		"beacon": {
+			"block": 465,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				0,
+				640,
+				32,
+				32
+			],
+			"name": "Beacon"
+		},
+		"bed": {
+			"block": 451,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				320,
+				608,
+				32,
+				32
+			],
+			"name": "Bed"
+		},
+		"bedrock": {
+			"block": 24,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				736,
+				0,
+				32,
+				32
+			],
+			"name": "Bedrock"
+		},
+		"bee_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				160,
+				992,
+				32,
+				32
+			],
+			"name": "Bee Spawn Egg"
+		},
+		"birch_button": {
+			"block": 121,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				0,
+				160,
+				32,
+				32
+			],
+			"name": "Birch Button"
+		},
+		"birch_door": {
+			"block": 119,
+			"category": "Building Blocks",
+			"icon_rect": [
+				704,
+				128,
+				32,
+				32
+			],
+			"name": "Birch Door"
+		},
+		"birch_fence": {
+			"block": 117,
+			"category": "Building Blocks",
+			"icon_rect": [
+				640,
+				128,
+				32,
+				32
+			],
+			"name": "Birch Fence"
+		},
+		"birch_fence_gate": {
+			"block": 118,
+			"category": "Building Blocks",
+			"icon_rect": [
+				672,
+				128,
+				32,
+				32
+			],
+			"name": "Birch Fence Gate"
+		},
+		"birch_leaves": {
+			"block": 113,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				512,
+				128,
+				32,
+				32
+			],
+			"name": "Birch Leaves"
+		},
+		"birch_log": {
+			"block": 110,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				416,
+				128,
+				32,
+				32
+			],
+			"name": "Birch Log"
+		},
+		"birch_planks": {
+			"block": 112,
+			"category": "Building Blocks",
+			"icon_rect": [
+				480,
+				128,
+				32,
+				32
+			],
+			"name": "Birch Planks"
+		},
+		"birch_pressure_plate": {
+			"block": 122,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				32,
+				160,
+				32,
+				32
+			],
+			"name": "Birch Pressure Plate"
+		},
+		"birch_sapling": {
+			"block": 114,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				544,
+				128,
+				32,
+				32
+			],
+			"name": "Birch Sapling"
+		},
+		"birch_shelf": {
+			"block": 123,
+			"category": "Building Blocks",
+			"icon_rect": [
+				64,
+				160,
+				32,
+				32
+			],
+			"name": "Birch Shelf"
+		},
+		"birch_slab": {
+			"block": 116,
+			"category": "Building Blocks",
+			"icon_rect": [
+				608,
+				128,
+				32,
+				32
+			],
+			"name": "Birch Slab"
+		},
+		"birch_stairs": {
+			"block": 115,
+			"category": "Building Blocks",
+			"icon_rect": [
+				576,
+				128,
+				32,
+				32
+			],
+			"name": "Birch Stairs"
+		},
+		"birch_trapdoor": {
+			"block": 120,
+			"category": "Building Blocks",
+			"icon_rect": [
+				736,
+				128,
+				32,
+				32
+			],
+			"name": "Birch Trapdoor"
+		},
+		"black_concrete": {
+			"block": 311,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				416,
+				416,
+				32,
+				32
+			],
+			"name": "Black Concrete"
+		},
+		"black_dye": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				512,
+				416,
+				32,
+				32
+			],
+			"name": "Black Dye"
+		},
+		"black_stained_glass": {
+			"block": 313,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				480,
+				416,
+				32,
+				32
+			],
+			"name": "Black Stained Glass"
+		},
+		"black_terracotta": {
+			"block": 312,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				448,
+				416,
+				32,
+				32
+			],
+			"name": "Black Terracotta"
+		},
+		"black_wool": {
+			"block": 310,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				384,
+				416,
+				32,
+				32
+			],
+			"name": "Black Wool"
+		},
+		"blackstone": {
+			"block": 35,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				320,
+				32,
+				32,
+				32
+			],
+			"name": "Blackstone"
+		},
+		"blackstone_bricks": {
+			"block": 382,
+			"category": "Building Blocks",
+			"icon_rect": [
+				416,
+				512,
+				32,
+				32
+			],
+			"name": "Blackstone Bricks"
+		},
+		"blackstone_bricks_slab": {
+			"block": 383,
+			"category": "Building Blocks",
+			"icon_rect": [
+				448,
+				512,
+				32,
+				32
+			],
+			"name": "Blackstone Bricks Slab"
+		},
+		"blackstone_bricks_stairs": {
+			"block": 384,
+			"category": "Building Blocks",
+			"icon_rect": [
+				480,
+				512,
+				32,
+				32
+			],
+			"name": "Blackstone Bricks Stairs"
+		},
+		"blackstone_bricks_wall": {
+			"block": 385,
+			"category": "Building Blocks",
+			"icon_rect": [
+				512,
+				512,
+				32,
+				32
+			],
+			"name": "Blackstone Bricks Wall"
+		},
+		"blast_furnace": {
+			"block": 432,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				480,
+				576,
+				32,
+				32
+			],
+			"name": "Blast Furnace"
+		},
+		"blaze_powder": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				416,
+				736,
+				32,
+				32
+			],
+			"name": "Blaze Powder"
+		},
+		"blaze_rod": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				384,
+				736,
+				32,
+				32
+			],
+			"name": "Blaze Rod"
+		},
+		"blaze_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				352,
+				960,
+				32,
+				32
+			],
+			"name": "Blaze Spawn Egg"
+		},
+		"blue_concrete": {
+			"block": 295,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				544,
+				384,
+				32,
+				32
+			],
+			"name": "Blue Concrete"
+		},
+		"blue_dye": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				640,
+				384,
+				32,
+				32
+			],
+			"name": "Blue Dye"
+		},
+		"blue_ice": {
+			"block": 23,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				704,
+				0,
+				32,
+				32
+			],
+			"name": "Blue Ice"
+		},
+		"blue_orchid": {
+			"block": 500,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				256,
+				672,
+				32,
+				32
+			],
+			"name": "Blue Orchid"
+		},
+		"blue_stained_glass": {
+			"block": 297,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				608,
+				384,
+				32,
+				32
+			],
+			"name": "Blue Stained Glass"
+		},
+		"blue_terracotta": {
+			"block": 296,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				576,
+				384,
+				32,
+				32
+			],
+			"name": "Blue Terracotta"
+		},
+		"blue_wool": {
+			"block": 294,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				512,
+				384,
+				32,
+				32
+			],
+			"name": "Blue Wool"
+		},
+		"boat": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				32,
+				896,
+				32,
+				32
+			],
+			"name": "Boat"
+		},
+		"bone": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				160,
+				736,
+				32,
+				32
+			],
+			"name": "Bone"
+		},
+		"bone_meal": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				192,
+				736,
+				32,
+				32
+			],
+			"name": "Bone Meal"
+		},
+		"book": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				736,
+				736,
+				32,
+				32
+			],
+			"name": "Book"
+		},
+		"bookshelf": {
+			"block": 449,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				256,
+				608,
+				32,
+				32
+			],
+			"name": "Bookshelf"
+		},
+		"bow": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				448,
+				864,
+				32,
+				32
+			],
+			"name": "Bow"
+		},
+		"bread": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				352,
+				896,
+				32,
+				32
+			],
+			"name": "Bread"
+		},
+		"breeze_rod": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				384,
+				768,
+				32,
+				32
+			],
+			"name": "Breeze Rod"
+		},
+		"breeze_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				544,
+				992,
+				32,
+				32
+			],
+			"name": "Breeze Spawn Egg"
+		},
+		"brewing_stand": {
+			"block": 442,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				32,
+				608,
+				32,
+				32
+			],
+			"name": "Brewing Stand"
+		},
+		"bricks": {
+			"block": 326,
+			"category": "Building Blocks",
+			"icon_rect": [
+				160,
+				448,
+				32,
+				32
+			],
+			"name": "Bricks"
+		},
+		"bricks_slab": {
+			"block": 327,
+			"category": "Building Blocks",
+			"icon_rect": [
+				192,
+				448,
+				32,
+				32
+			],
+			"name": "Bricks Slab"
+		},
+		"bricks_stairs": {
+			"block": 328,
+			"category": "Building Blocks",
+			"icon_rect": [
+				224,
+				448,
+				32,
+				32
+			],
+			"name": "Bricks Stairs"
+		},
+		"bricks_wall": {
+			"block": 329,
+			"category": "Building Blocks",
+			"icon_rect": [
+				256,
+				448,
+				32,
+				32
+			],
+			"name": "Bricks Wall"
+		},
+		"brown_concrete": {
+			"block": 299,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				704,
+				384,
+				32,
+				32
+			],
+			"name": "Brown Concrete"
+		},
+		"brown_dye": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				32,
+				416,
+				32,
+				32
+			],
+			"name": "Brown Dye"
+		},
+		"brown_mushroom": {
+			"block": 508,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				512,
+				672,
+				32,
+				32
+			],
+			"name": "Brown Mushroom"
+		},
+		"brown_stained_glass": {
+			"block": 301,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				0,
+				416,
+				32,
+				32
+			],
+			"name": "Brown Stained Glass"
+		},
+		"brown_terracotta": {
+			"block": 300,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				736,
+				384,
+				32,
+				32
+			],
+			"name": "Brown Terracotta"
+		},
+		"brown_wool": {
+			"block": 298,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				672,
+				384,
+				32,
+				32
+			],
+			"name": "Brown Wool"
+		},
+		"brush": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				192,
+				896,
+				32,
+				32
+			],
+			"name": "Brush"
+		},
+		"bucket": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				320,
+				864,
+				32,
+				32
+			],
+			"name": "Bucket"
+		},
+		"cactus": {
+			"block": 492,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				0,
+				672,
+				32,
+				32
+			],
+			"name": "Cactus"
+		},
+		"calcite": {
+			"block": 14,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				416,
+				0,
+				32,
+				32
+			],
+			"name": "Calcite"
+		},
+		"camel_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				384,
+				992,
+				32,
+				32
+			],
+			"name": "Camel Spawn Egg"
+		},
+		"campfire": {
+			"block": 457,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				512,
+				608,
+				32,
+				32
+			],
+			"name": "Campfire"
+		},
+		"carrot": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				0,
+				928,
+				32,
+				32
+			],
+			"name": "Carrot"
+		},
+		"carrot_crop": {
+			"block": 523,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				192,
+				704,
+				32,
+				32
+			],
+			"name": "Carrot Crop"
+		},
+		"carrot_mature": {
+			"block": 524,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				224,
+				704,
+				32,
+				32
+			],
+			"name": "Carrot Mature"
+		},
+		"carrots": {
+			"block": 489,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				672,
+				640,
+				32,
+				32
+			],
+			"name": "Carrots"
+		},
+		"cat_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				96,
+				992,
+				32,
+				32
+			],
+			"name": "Cat Spawn Egg"
+		},
+		"charcoal": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				384,
+				704,
+				32,
+				32
+			],
+			"name": "Charcoal"
+		},
+		"cherry_button": {
+			"block": 191,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				704,
+				224,
+				32,
+				32
+			],
+			"name": "Cherry Button"
+		},
+		"cherry_door": {
+			"block": 189,
+			"category": "Building Blocks",
+			"icon_rect": [
+				640,
+				224,
+				32,
+				32
+			],
+			"name": "Cherry Door"
+		},
+		"cherry_fence": {
+			"block": 187,
+			"category": "Building Blocks",
+			"icon_rect": [
+				576,
+				224,
+				32,
+				32
+			],
+			"name": "Cherry Fence"
+		},
+		"cherry_fence_gate": {
+			"block": 188,
+			"category": "Building Blocks",
+			"icon_rect": [
+				608,
+				224,
+				32,
+				32
+			],
+			"name": "Cherry Fence Gate"
+		},
+		"cherry_leaves": {
+			"block": 183,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				448,
+				224,
+				32,
+				32
+			],
+			"name": "Cherry Leaves"
+		},
+		"cherry_log": {
+			"block": 180,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				352,
+				224,
+				32,
+				32
+			],
+			"name": "Cherry Log"
+		},
+		"cherry_planks": {
+			"block": 182,
+			"category": "Building Blocks",
+			"icon_rect": [
+				416,
+				224,
+				32,
+				32
+			],
+			"name": "Cherry Planks"
+		},
+		"cherry_pressure_plate": {
+			"block": 192,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				736,
+				224,
+				32,
+				32
+			],
+			"name": "Cherry Pressure Plate"
+		},
+		"cherry_sapling": {
+			"block": 184,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				480,
+				224,
+				32,
+				32
+			],
+			"name": "Cherry Sapling"
+		},
+		"cherry_shelf": {
+			"block": 193,
+			"category": "Building Blocks",
+			"icon_rect": [
+				0,
+				256,
+				32,
+				32
+			],
+			"name": "Cherry Shelf"
+		},
+		"cherry_slab": {
+			"block": 186,
+			"category": "Building Blocks",
+			"icon_rect": [
+				544,
+				224,
+				32,
+				32
+			],
+			"name": "Cherry Slab"
+		},
+		"cherry_stairs": {
+			"block": 185,
+			"category": "Building Blocks",
+			"icon_rect": [
+				512,
+				224,
+				32,
+				32
+			],
+			"name": "Cherry Stairs"
+		},
+		"cherry_trapdoor": {
+			"block": 190,
+			"category": "Building Blocks",
+			"icon_rect": [
+				672,
+				224,
+				32,
+				32
+			],
+			"name": "Cherry Trapdoor"
+		},
+		"chest": {
+			"block": 434,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				544,
+				576,
+				32,
+				32
+			],
+			"name": "Chest"
+		},
+		"chicken_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				672,
+				928,
+				32,
+				32
+			],
+			"name": "Chicken Spawn Egg"
+		},
+		"chiseled_bookshelf": {
+			"block": 450,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				288,
+				608,
+				32,
+				32
+			],
+			"name": "Chiseled Bookshelf"
+		},
+		"chorus_flower": {
+			"block": 497,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				160,
+				672,
+				32,
+				32
+			],
+			"name": "Chorus Flower"
+		},
+		"chorus_plant": {
+			"block": 496,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				128,
+				672,
+				32,
+				32
+			],
+			"name": "Chorus Plant"
+		},
+		"cinnabar": {
+			"block": 45,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				640,
+				32,
+				32,
+				32
+			],
+			"name": "Cinnabar"
+		},
+		"cinnabar_bricks": {
+			"block": 398,
+			"category": "Building Blocks",
+			"icon_rect": [
+				160,
+				544,
+				32,
+				32
+			],
+			"name": "Cinnabar Bricks"
+		},
+		"cinnabar_bricks_slab": {
+			"block": 399,
+			"category": "Building Blocks",
+			"icon_rect": [
+				192,
+				544,
+				32,
+				32
+			],
+			"name": "Cinnabar Bricks Slab"
+		},
+		"cinnabar_bricks_stairs": {
+			"block": 400,
+			"category": "Building Blocks",
+			"icon_rect": [
+				224,
+				544,
+				32,
+				32
+			],
+			"name": "Cinnabar Bricks Stairs"
+		},
+		"cinnabar_bricks_wall": {
+			"block": 401,
+			"category": "Building Blocks",
+			"icon_rect": [
+				256,
+				544,
+				32,
+				32
+			],
+			"name": "Cinnabar Bricks Wall"
+		},
+		"clay": {
+			"block": 18,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				544,
+				0,
+				32,
+				32
+			],
+			"name": "Clay"
+		},
+		"clock": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				672,
+				864,
+				32,
+				32
+			],
+			"name": "Clock"
+		},
+		"coal": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				352,
+				704,
+				32,
+				32
+			],
+			"name": "Coal"
+		},
+		"coal_block": {
+			"block": 53,
+			"category": "Building Blocks",
+			"icon_rect": [
+				128,
+				64,
+				32,
+				32
+			],
+			"name": "Coal Block"
+		},
+		"coal_ore": {
+			"block": 51,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				64,
+				64,
+				32,
+				32
+			],
+			"name": "Coal Ore"
+		},
+		"coarse_dirt": {
+			"block": 3,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				64,
+				0,
+				32,
+				32
+			],
+			"name": "Coarse Dirt"
+		},
+		"cobbled_deepslate": {
+			"block": 9,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				256,
+				0,
+				32,
+				32
+			],
+			"name": "Cobbled Deepslate"
+		},
+		"cobblestone": {
+			"block": 7,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				192,
+				0,
+				32,
+				32
+			],
+			"name": "Cobblestone"
+		},
+		"cod_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				160,
+				1024,
+				32,
+				32
+			],
+			"name": "Cod Spawn Egg"
+		},
+		"comparator": {
+			"block": 476,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				288,
+				640,
+				32,
+				32
+			],
+			"name": "Comparator"
+		},
+		"compass": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				640,
+				864,
+				32,
+				32
+			],
+			"name": "Compass"
+		},
+		"composter": {
+			"block": 447,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				192,
+				608,
+				32,
+				32
+			],
+			"name": "Composter"
+		},
+		"cooked_beef": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				416,
+				896,
+				32,
+				32
+			],
+			"name": "Cooked Beef"
+		},
+		"cooked_chicken": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				544,
+				896,
+				32,
+				32
+			],
+			"name": "Cooked Chicken"
+		},
+		"cooked_fish": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				672,
+				896,
+				32,
+				32
+			],
+			"name": "Cooked Fish"
+		},
+		"cooked_mutton": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				608,
+				896,
+				32,
+				32
+			],
+			"name": "Cooked Mutton"
+		},
+		"cooked_porkchop": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				480,
+				896,
+				32,
+				32
+			],
+			"name": "Cooked Porkchop"
+		},
+		"cookie": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				160,
+				928,
+				32,
+				32
+			],
+			"name": "Cookie"
+		},
+		"copper_axe": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				128,
+				800,
+				32,
+				32
+			],
+			"name": "Copper Axe"
+		},
+		"copper_bars": {
+			"block": 407,
+			"category": "Building Blocks",
+			"icon_rect": [
+				448,
+				544,
+				32,
+				32
+			],
+			"name": "Copper Bars"
+		},
+		"copper_block": {
+			"block": 56,
+			"category": "Building Blocks",
+			"icon_rect": [
+				224,
+				64,
+				32,
+				32
+			],
+			"name": "Copper Block"
+		},
+		"copper_boots": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				512,
+				832,
+				32,
+				32
+			],
+			"name": "Copper Boots"
+		},
+		"copper_bulb": {
+			"block": 406,
+			"category": "Building Blocks",
+			"icon_rect": [
+				416,
+				544,
+				32,
+				32
+			],
+			"name": "Copper Bulb"
+		},
+		"copper_chain": {
+			"block": 408,
+			"category": "Building Blocks",
+			"icon_rect": [
+				480,
+				544,
+				32,
+				32
+			],
+			"name": "Copper Chain"
+		},
+		"copper_chest": {
+			"block": 437,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				640,
+				576,
+				32,
+				32
+			],
+			"name": "Copper Chest"
+		},
+		"copper_chestplate": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				448,
+				832,
+				32,
+				32
+			],
+			"name": "Copper Chestplate"
+		},
+		"copper_cut": {
+			"block": 402,
+			"category": "Building Blocks",
+			"icon_rect": [
+				288,
+				544,
+				32,
+				32
+			],
+			"name": "Copper Cut"
+		},
+		"copper_door": {
+			"block": 404,
+			"category": "Building Blocks",
+			"icon_rect": [
+				352,
+				544,
+				32,
+				32
+			],
+			"name": "Copper Door"
+		},
+		"copper_golem_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				672,
+				960,
+				32,
+				32
+			],
+			"name": "Copper Golem Spawn Egg"
+		},
+		"copper_grate": {
+			"block": 403,
+			"category": "Building Blocks",
+			"icon_rect": [
+				320,
+				544,
+				32,
+				32
+			],
+			"name": "Copper Grate"
+		},
+		"copper_helmet": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				416,
+				832,
+				32,
+				32
+			],
+			"name": "Copper Helmet"
+		},
+		"copper_hoe": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				192,
+				800,
+				32,
+				32
+			],
+			"name": "Copper Hoe"
+		},
+		"copper_ingot": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				512,
+				704,
+				32,
+				32
+			],
+			"name": "Copper Ingot"
+		},
+		"copper_lantern": {
+			"block": 456,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				480,
+				608,
+				32,
+				32
+			],
+			"name": "Copper Lantern"
+		},
+		"copper_leggings": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				480,
+				832,
+				32,
+				32
+			],
+			"name": "Copper Leggings"
+		},
+		"copper_ore": {
+			"block": 54,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				160,
+				64,
+				32,
+				32
+			],
+			"name": "Copper Ore"
+		},
+		"copper_pickaxe": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				96,
+				800,
+				32,
+				32
+			],
+			"name": "Copper Pickaxe"
+		},
+		"copper_shovel": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				160,
+				800,
+				32,
+				32
+			],
+			"name": "Copper Shovel"
+		},
+		"copper_spear": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				256,
+				800,
+				32,
+				32
+			],
+			"name": "Copper Spear"
+		},
+		"copper_sword": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				224,
+				800,
+				32,
+				32
+			],
+			"name": "Copper Sword"
+		},
+		"copper_torch": {
+			"block": 454,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				416,
+				608,
+				32,
+				32
+			],
+			"name": "Copper Torch"
+		},
+		"copper_trapdoor": {
+			"block": 405,
+			"category": "Building Blocks",
+			"icon_rect": [
+				384,
+				544,
+				32,
+				32
+			],
+			"name": "Copper Trapdoor"
+		},
+		"cow_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				608,
+				928,
+				32,
+				32
+			],
+			"name": "Cow Spawn Egg"
+		},
+		"cracked_stone_bricks": {
+			"block": 322,
+			"category": "Building Blocks",
+			"icon_rect": [
+				32,
+				448,
+				32,
+				32
+			],
+			"name": "Cracked Stone Bricks"
+		},
+		"cracked_stone_bricks_slab": {
+			"block": 323,
+			"category": "Building Blocks",
+			"icon_rect": [
+				64,
+				448,
+				32,
+				32
+			],
+			"name": "Cracked Stone Bricks Slab"
+		},
+		"cracked_stone_bricks_stairs": {
+			"block": 324,
+			"category": "Building Blocks",
+			"icon_rect": [
+				96,
+				448,
+				32,
+				32
+			],
+			"name": "Cracked Stone Bricks Stairs"
+		},
+		"cracked_stone_bricks_wall": {
+			"block": 325,
+			"category": "Building Blocks",
+			"icon_rect": [
+				128,
+				448,
+				32,
+				32
+			],
+			"name": "Cracked Stone Bricks Wall"
+		},
+		"crafting_table": {
+			"block": 430,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				416,
+				576,
+				32,
+				32
+			],
+			"name": "Crafting Table"
+		},
+		"creaking_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				0,
+				992,
+				32,
+				32
+			],
+			"name": "Creaking Spawn Egg"
+		},
+		"creeper_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				128,
+				960,
+				32,
+				32
+			],
+			"name": "Creeper Spawn Egg"
+		},
+		"crimson_button": {
+			"block": 233,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				512,
+				288,
+				32,
+				32
+			],
+			"name": "Crimson Button"
+		},
+		"crimson_door": {
+			"block": 231,
+			"category": "Building Blocks",
+			"icon_rect": [
+				448,
+				288,
+				32,
+				32
+			],
+			"name": "Crimson Door"
+		},
+		"crimson_fence": {
+			"block": 229,
+			"category": "Building Blocks",
+			"icon_rect": [
+				384,
+				288,
+				32,
+				32
+			],
+			"name": "Crimson Fence"
+		},
+		"crimson_fence_gate": {
+			"block": 230,
+			"category": "Building Blocks",
+			"icon_rect": [
+				416,
+				288,
+				32,
+				32
+			],
+			"name": "Crimson Fence Gate"
+		},
+		"crimson_leaves": {
+			"block": 225,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				256,
+				288,
+				32,
+				32
+			],
+			"name": "Crimson Leaves"
+		},
+		"crimson_log": {
+			"block": 222,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				160,
+				288,
+				32,
+				32
+			],
+			"name": "Crimson Log"
+		},
+		"crimson_nylium": {
+			"block": 38,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				416,
+				32,
+				32,
+				32
+			],
+			"name": "Crimson Nylium"
+		},
+		"crimson_planks": {
+			"block": 224,
+			"category": "Building Blocks",
+			"icon_rect": [
+				224,
+				288,
+				32,
+				32
+			],
+			"name": "Crimson Planks"
+		},
+		"crimson_pressure_plate": {
+			"block": 234,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				544,
+				288,
+				32,
+				32
+			],
+			"name": "Crimson Pressure Plate"
+		},
+		"crimson_sapling": {
+			"block": 226,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				288,
+				288,
+				32,
+				32
+			],
+			"name": "Crimson Sapling"
+		},
+		"crimson_shelf": {
+			"block": 235,
+			"category": "Building Blocks",
+			"icon_rect": [
+				576,
+				288,
+				32,
+				32
+			],
+			"name": "Crimson Shelf"
+		},
+		"crimson_slab": {
+			"block": 228,
+			"category": "Building Blocks",
+			"icon_rect": [
+				352,
+				288,
+				32,
+				32
+			],
+			"name": "Crimson Slab"
+		},
+		"crimson_stairs": {
+			"block": 227,
+			"category": "Building Blocks",
+			"icon_rect": [
+				320,
+				288,
+				32,
+				32
+			],
+			"name": "Crimson Stairs"
+		},
+		"crimson_trapdoor": {
+			"block": 232,
+			"category": "Building Blocks",
+			"icon_rect": [
+				480,
+				288,
+				32,
+				32
+			],
+			"name": "Crimson Trapdoor"
+		},
+		"crossbow": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				480,
+				864,
+				32,
+				32
+			],
+			"name": "Crossbow"
+		},
+		"crying_obsidian": {
+			"block": 26,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				32,
+				32,
+				32,
+				32
+			],
+			"name": "Crying Obsidian"
+		},
+		"cyan_concrete": {
+			"block": 287,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				224,
+				384,
+				32,
+				32
+			],
+			"name": "Cyan Concrete"
+		},
+		"cyan_dye": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				320,
+				384,
+				32,
+				32
+			],
+			"name": "Cyan Dye"
+		},
+		"cyan_stained_glass": {
+			"block": 289,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				288,
+				384,
+				32,
+				32
+			],
+			"name": "Cyan Stained Glass"
+		},
+		"cyan_terracotta": {
+			"block": 288,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				256,
+				384,
+				32,
+				32
+			],
+			"name": "Cyan Terracotta"
+		},
+		"cyan_wool": {
+			"block": 286,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				192,
+				384,
+				32,
+				32
+			],
+			"name": "Cyan Wool"
+		},
+		"dandelion": {
+			"block": 499,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				224,
+				672,
+				32,
+				32
+			],
+			"name": "Dandelion"
+		},
+		"dark_oak_button": {
+			"block": 163,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				576,
+				192,
+				32,
+				32
+			],
+			"name": "Dark Oak Button"
+		},
+		"dark_oak_door": {
+			"block": 161,
+			"category": "Building Blocks",
+			"icon_rect": [
+				512,
+				192,
+				32,
+				32
+			],
+			"name": "Dark Oak Door"
+		},
+		"dark_oak_fence": {
+			"block": 159,
+			"category": "Building Blocks",
+			"icon_rect": [
+				448,
+				192,
+				32,
+				32
+			],
+			"name": "Dark Oak Fence"
+		},
+		"dark_oak_fence_gate": {
+			"block": 160,
+			"category": "Building Blocks",
+			"icon_rect": [
+				480,
+				192,
+				32,
+				32
+			],
+			"name": "Dark Oak Fence Gate"
+		},
+		"dark_oak_leaves": {
+			"block": 155,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				320,
+				192,
+				32,
+				32
+			],
+			"name": "Dark Oak Leaves"
+		},
+		"dark_oak_log": {
+			"block": 152,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				224,
+				192,
+				32,
+				32
+			],
+			"name": "Dark Oak Log"
+		},
+		"dark_oak_planks": {
+			"block": 154,
+			"category": "Building Blocks",
+			"icon_rect": [
+				288,
+				192,
+				32,
+				32
+			],
+			"name": "Dark Oak Planks"
+		},
+		"dark_oak_pressure_plate": {
+			"block": 164,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				608,
+				192,
+				32,
+				32
+			],
+			"name": "Dark Oak Pressure Plate"
+		},
+		"dark_oak_sapling": {
+			"block": 156,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				352,
+				192,
+				32,
+				32
+			],
+			"name": "Dark Oak Sapling"
+		},
+		"dark_oak_shelf": {
+			"block": 165,
+			"category": "Building Blocks",
+			"icon_rect": [
+				640,
+				192,
+				32,
+				32
+			],
+			"name": "Dark Oak Shelf"
+		},
+		"dark_oak_slab": {
+			"block": 158,
+			"category": "Building Blocks",
+			"icon_rect": [
+				416,
+				192,
+				32,
+				32
+			],
+			"name": "Dark Oak Slab"
+		},
+		"dark_oak_stairs": {
+			"block": 157,
+			"category": "Building Blocks",
+			"icon_rect": [
+				384,
+				192,
+				32,
+				32
+			],
+			"name": "Dark Oak Stairs"
+		},
+		"dark_oak_trapdoor": {
+			"block": 162,
+			"category": "Building Blocks",
+			"icon_rect": [
+				544,
+				192,
+				32,
+				32
+			],
+			"name": "Dark Oak Trapdoor"
+		},
+		"dark_prismarine": {
+			"block": 366,
+			"category": "Building Blocks",
+			"icon_rect": [
+				672,
+				480,
+				32,
+				32
+			],
+			"name": "Dark Prismarine"
+		},
+		"dark_prismarine_slab": {
+			"block": 367,
+			"category": "Building Blocks",
+			"icon_rect": [
+				704,
+				480,
+				32,
+				32
+			],
+			"name": "Dark Prismarine Slab"
+		},
+		"dark_prismarine_stairs": {
+			"block": 368,
+			"category": "Building Blocks",
+			"icon_rect": [
+				736,
+				480,
+				32,
+				32
+			],
+			"name": "Dark Prismarine Stairs"
+		},
+		"dark_prismarine_wall": {
+			"block": 369,
+			"category": "Building Blocks",
+			"icon_rect": [
+				0,
+				512,
+				32,
+				32
+			],
+			"name": "Dark Prismarine Wall"
+		},
+		"dead_bush": {
+			"block": 503,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				352,
+				672,
+				32,
+				32
+			],
+			"name": "Dead Bush"
+		},
+		"deepslate": {
+			"block": 8,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				224,
+				0,
+				32,
+				32
+			],
+			"name": "Deepslate"
+		},
+		"deepslate_coal_ore": {
+			"block": 52,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				96,
+				64,
+				32,
+				32
+			],
+			"name": "Deepslate Coal Ore"
+		},
+		"deepslate_copper_ore": {
+			"block": 55,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				192,
+				64,
+				32,
+				32
+			],
+			"name": "Deepslate Copper Ore"
+		},
+		"deepslate_diamond_ore": {
+			"block": 73,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				0,
+				96,
+				32,
+				32
+			],
+			"name": "Deepslate Diamond Ore"
+		},
+		"deepslate_emerald_ore": {
+			"block": 76,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				96,
+				96,
+				32,
+				32
+			],
+			"name": "Deepslate Emerald Ore"
+		},
+		"deepslate_gold_ore": {
+			"block": 63,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				448,
+				64,
+				32,
+				32
+			],
+			"name": "Deepslate Gold Ore"
+		},
+		"deepslate_iron_ore": {
+			"block": 59,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				320,
+				64,
+				32,
+				32
+			],
+			"name": "Deepslate Iron Ore"
+		},
+		"deepslate_lapis_ore": {
+			"block": 70,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				672,
+				64,
+				32,
+				32
+			],
+			"name": "Deepslate Lapis Ore"
+		},
+		"deepslate_redstone_ore": {
+			"block": 67,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				576,
+				64,
+				32,
+				32
+			],
+			"name": "Deepslate Redstone Ore"
+		},
+		"diamond": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				672,
+				704,
+				32,
+				32
+			],
+			"name": "Diamond"
+		},
+		"diamond_axe": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				704,
+				800,
+				32,
+				32
+			],
+			"name": "Diamond Axe"
+		},
+		"diamond_block": {
+			"block": 74,
+			"category": "Building Blocks",
+			"icon_rect": [
+				32,
+				96,
+				32,
+				32
+			],
+			"name": "Diamond Block"
+		},
+		"diamond_boots": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				128,
+				864,
+				32,
+				32
+			],
+			"name": "Diamond Boots"
+		},
+		"diamond_chestplate": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				64,
+				864,
+				32,
+				32
+			],
+			"name": "Diamond Chestplate"
+		},
+		"diamond_helmet": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				32,
+				864,
+				32,
+				32
+			],
+			"name": "Diamond Helmet"
+		},
+		"diamond_hoe": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				0,
+				832,
+				32,
+				32
+			],
+			"name": "Diamond Hoe"
+		},
+		"diamond_leggings": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				96,
+				864,
+				32,
+				32
+			],
+			"name": "Diamond Leggings"
+		},
+		"diamond_ore": {
+			"block": 72,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				736,
+				64,
+				32,
+				32
+			],
+			"name": "Diamond Ore"
+		},
+		"diamond_pickaxe": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				672,
+				800,
+				32,
+				32
+			],
+			"name": "Diamond Pickaxe"
+		},
+		"diamond_shovel": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				736,
+				800,
+				32,
+				32
+			],
+			"name": "Diamond Shovel"
+		},
+		"diamond_spear": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				64,
+				832,
+				32,
+				32
+			],
+			"name": "Diamond Spear"
+		},
+		"diamond_sword": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				32,
+				832,
+				32,
+				32
+			],
+			"name": "Diamond Sword"
+		},
+		"diorite": {
+			"block": 11,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				320,
+				0,
+				32,
+				32
+			],
+			"name": "Diorite"
+		},
+		"dirt": {
+			"block": 2,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				32,
+				0,
+				32,
+				32
+			],
+			"name": "Dirt"
+		},
+		"dirt_path": {
+			"block": 517,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				0,
+				704,
+				32,
+				32
+			],
+			"name": "Dirt Path"
+		},
+		"dispenser": {
+			"block": 480,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				416,
+				640,
+				32,
+				32
+			],
+			"name": "Dispenser"
+		},
+		"donkey_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				416,
+				992,
+				32,
+				32
+			],
+			"name": "Donkey Spawn Egg"
+		},
+		"dragon_breath": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				672,
+				736,
+				32,
+				32
+			],
+			"name": "Dragon Breath"
+		},
+		"dripstone_block": {
+			"block": 29,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				128,
+				32,
+				32,
+				32
+			],
+			"name": "Dripstone Block"
+		},
+		"dropper": {
+			"block": 481,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				448,
+				640,
+				32,
+				32
+			],
+			"name": "Dropper"
+		},
+		"drowned_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				288,
+				960,
+				32,
+				32
+			],
+			"name": "Drowned Spawn Egg"
+		},
+		"echo_shard": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				352,
+				768,
+				32,
+				32
+			],
+			"name": "Echo Shard"
+		},
+		"elytra": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				96,
+				896,
+				32,
+				32
+			],
+			"name": "Elytra"
+		},
+		"emerald": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				704,
+				704,
+				32,
+				32
+			],
+			"name": "Emerald"
+		},
+		"emerald_block": {
+			"block": 77,
+			"category": "Building Blocks",
+			"icon_rect": [
+				128,
+				96,
+				32,
+				32
+			],
+			"name": "Emerald Block"
+		},
+		"emerald_ore": {
+			"block": 75,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				64,
+				96,
+				32,
+				32
+			],
+			"name": "Emerald Ore"
+		},
+		"enchanting_table": {
+			"block": 441,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				0,
+				608,
+				32,
+				32
+			],
+			"name": "Enchanting Table"
+		},
+		"end_crystal": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				0,
+				896,
+				32,
+				32
+			],
+			"name": "End Crystal"
+		},
+		"end_gateway": {
+			"block": 514,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				704,
+				672,
+				32,
+				32
+			],
+			"name": "End Gateway"
+		},
+		"end_portal": {
+			"block": 513,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				672,
+				672,
+				32,
+				32
+			],
+			"name": "End Portal"
+		},
+		"end_portal_frame": {
+			"block": 515,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				736,
+				672,
+				32,
+				32
+			],
+			"name": "End Portal Frame"
+		},
+		"end_stone": {
+			"block": 41,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				512,
+				32,
+				32,
+				32
+			],
+			"name": "End Stone"
+		},
+		"end_stone_bricks": {
+			"block": 386,
+			"category": "Building Blocks",
+			"icon_rect": [
+				544,
+				512,
+				32,
+				32
+			],
+			"name": "End Stone Bricks"
+		},
+		"end_stone_bricks_slab": {
+			"block": 387,
+			"category": "Building Blocks",
+			"icon_rect": [
+				576,
+				512,
+				32,
+				32
+			],
+			"name": "End Stone Bricks Slab"
+		},
+		"end_stone_bricks_stairs": {
+			"block": 388,
+			"category": "Building Blocks",
+			"icon_rect": [
+				608,
+				512,
+				32,
+				32
+			],
+			"name": "End Stone Bricks Stairs"
+		},
+		"end_stone_bricks_wall": {
+			"block": 389,
+			"category": "Building Blocks",
+			"icon_rect": [
+				640,
+				512,
+				32,
+				32
+			],
+			"name": "End Stone Bricks Wall"
+		},
+		"ender_chest": {
+			"block": 438,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				672,
+				576,
+				32,
+				32
+			],
+			"name": "Ender Chest"
+		},
+		"ender_dragon_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				608,
+				960,
+				32,
+				32
+			],
+			"name": "Ender Dragon Spawn Egg"
+		},
+		"ender_pearl": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				352,
+				736,
+				32,
+				32
+			],
+			"name": "Ender Pearl"
+		},
+		"enderman_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				192,
+				960,
+				32,
+				32
+			],
+			"name": "Enderman Spawn Egg"
+		},
+		"evoker_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				640,
+				992,
+				32,
+				32
+			],
+			"name": "Evoker Spawn Egg"
+		},
+		"exposed_copper_bars": {
+			"block": 414,
+			"category": "Building Blocks",
+			"icon_rect": [
+				672,
+				544,
+				32,
+				32
+			],
+			"name": "Exposed Copper Bars"
+		},
+		"exposed_copper_bulb": {
+			"block": 413,
+			"category": "Building Blocks",
+			"icon_rect": [
+				640,
+				544,
+				32,
+				32
+			],
+			"name": "Exposed Copper Bulb"
+		},
+		"exposed_copper_chain": {
+			"block": 415,
+			"category": "Building Blocks",
+			"icon_rect": [
+				704,
+				544,
+				32,
+				32
+			],
+			"name": "Exposed Copper Chain"
+		},
+		"exposed_copper_cut": {
+			"block": 409,
+			"category": "Building Blocks",
+			"icon_rect": [
+				512,
+				544,
+				32,
+				32
+			],
+			"name": "Exposed Copper Cut"
+		},
+		"exposed_copper_door": {
+			"block": 411,
+			"category": "Building Blocks",
+			"icon_rect": [
+				576,
+				544,
+				32,
+				32
+			],
+			"name": "Exposed Copper Door"
+		},
+		"exposed_copper_grate": {
+			"block": 410,
+			"category": "Building Blocks",
+			"icon_rect": [
+				544,
+				544,
+				32,
+				32
+			],
+			"name": "Exposed Copper Grate"
+		},
+		"exposed_copper_trapdoor": {
+			"block": 412,
+			"category": "Building Blocks",
+			"icon_rect": [
+				608,
+				544,
+				32,
+				32
+			],
+			"name": "Exposed Copper Trapdoor"
+		},
+		"eye_of_ender": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				736,
+				864,
+				32,
+				32
+			],
+			"name": "Eye Of Ender"
+		},
+		"farmland": {
+			"block": 486,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				608,
+				640,
+				32,
+				32
+			],
+			"name": "Farmland"
+		},
+		"feather": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				128,
+				736,
+				32,
+				32
+			],
+			"name": "Feather"
+		},
+		"fern": {
+			"block": 502,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				320,
+				672,
+				32,
+				32
+			],
+			"name": "Fern"
+		},
+		"firework_rocket": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				128,
+				896,
+				32,
+				32
+			],
+			"name": "Firework Rocket"
+		},
+		"fishing_rod": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				576,
+				864,
+				32,
+				32
+			],
+			"name": "Fishing Rod"
+		},
+		"flint": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				64,
+				736,
+				32,
+				32
+			],
+			"name": "Flint"
+		},
+		"flint_and_steel": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				288,
+				864,
+				32,
+				32
+			],
+			"name": "Flint And Steel"
+		},
+		"fox_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				128,
+				992,
+				32,
+				32
+			],
+			"name": "Fox Spawn Egg"
+		},
+		"frog_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				192,
+				992,
+				32,
+				32
+			],
+			"name": "Frog Spawn Egg"
+		},
+		"furnace": {
+			"block": 431,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				448,
+				576,
+				32,
+				32
+			],
+			"name": "Furnace"
+		},
+		"ghast_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				320,
+				960,
+				32,
+				32
+			],
+			"name": "Ghast Spawn Egg"
+		},
+		"ghast_tear": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				448,
+				736,
+				32,
+				32
+			],
+			"name": "Ghast Tear"
+		},
+		"ghastling_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				64,
+				992,
+				32,
+				32
+			],
+			"name": "Ghastling Spawn Egg"
+		},
+		"glass": {
+			"block": 460,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				608,
+				608,
+				32,
+				32
+			],
+			"name": "Glass"
+		},
+		"glass_bottle": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				32,
+				768,
+				32,
+				32
+			],
+			"name": "Glass Bottle"
+		},
+		"glass_pane": {
+			"block": 461,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				640,
+				608,
+				32,
+				32
+			],
+			"name": "Glass Pane"
+		},
+		"glistering_melon_slice": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				544,
+				928,
+				32,
+				32
+			],
+			"name": "Glistering Melon Slice"
+		},
+		"glow_squid_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				128,
+				1024,
+				32,
+				32
+			],
+			"name": "Glow Squid Spawn Egg"
+		},
+		"glowstone": {
+			"block": 37,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				384,
+				32,
+				32,
+				32
+			],
+			"name": "Glowstone"
+		},
+		"goat_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				256,
+				992,
+				32,
+				32
+			],
+			"name": "Goat Spawn Egg"
+		},
+		"gold_block": {
+			"block": 64,
+			"category": "Building Blocks",
+			"icon_rect": [
+				480,
+				64,
+				32,
+				32
+			],
+			"name": "Gold Block"
+		},
+		"gold_ingot": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				576,
+				704,
+				32,
+				32
+			],
+			"name": "Gold Ingot"
+		},
+		"gold_nugget": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				480,
+				736,
+				32,
+				32
+			],
+			"name": "Gold Nugget"
+		},
+		"gold_ore": {
+			"block": 62,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				416,
+				64,
+				32,
+				32
+			],
+			"name": "Gold Ore"
+		},
+		"golden_apple": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				64,
+				928,
+				32,
+				32
+			],
+			"name": "Golden Apple"
+		},
+		"golden_axe": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				512,
+				800,
+				32,
+				32
+			],
+			"name": "Golden Axe"
+		},
+		"golden_boots": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				640,
+				832,
+				32,
+				32
+			],
+			"name": "Golden Boots"
+		},
+		"golden_carrot": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				32,
+				928,
+				32,
+				32
+			],
+			"name": "Golden Carrot"
+		},
+		"golden_chestplate": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				576,
+				832,
+				32,
+				32
+			],
+			"name": "Golden Chestplate"
+		},
+		"golden_helmet": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				544,
+				832,
+				32,
+				32
+			],
+			"name": "Golden Helmet"
+		},
+		"golden_hoe": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				576,
+				800,
+				32,
+				32
+			],
+			"name": "Golden Hoe"
+		},
+		"golden_leggings": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				608,
+				832,
+				32,
+				32
+			],
+			"name": "Golden Leggings"
+		},
+		"golden_pickaxe": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				480,
+				800,
+				32,
+				32
+			],
+			"name": "Golden Pickaxe"
+		},
+		"golden_shovel": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				544,
+				800,
+				32,
+				32
+			],
+			"name": "Golden Shovel"
+		},
+		"golden_spear": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				640,
+				800,
+				32,
+				32
+			],
+			"name": "Golden Spear"
+		},
+		"golden_sword": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				608,
+				800,
+				32,
+				32
+			],
+			"name": "Golden Sword"
+		},
+		"granite": {
+			"block": 10,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				288,
+				0,
+				32,
+				32
+			],
+			"name": "Granite"
+		},
+		"grass": {
+			"block": 1,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				0,
+				0,
+				32,
+				32
+			],
+			"name": "Grass"
+		},
+		"gravel": {
+			"block": 17,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				512,
+				0,
+				32,
+				32
+			],
+			"name": "Gravel"
+		},
+		"gray_concrete": {
+			"block": 279,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				672,
+				352,
+				32,
+				32
+			],
+			"name": "Gray Concrete"
+		},
+		"gray_dye": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				0,
+				384,
+				32,
+				32
+			],
+			"name": "Gray Dye"
+		},
+		"gray_stained_glass": {
+			"block": 281,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				736,
+				352,
+				32,
+				32
+			],
+			"name": "Gray Stained Glass"
+		},
+		"gray_terracotta": {
+			"block": 280,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				704,
+				352,
+				32,
+				32
+			],
+			"name": "Gray Terracotta"
+		},
+		"gray_wool": {
+			"block": 278,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				640,
+				352,
+				32,
+				32
+			],
+			"name": "Gray Wool"
+		},
+		"green_concrete": {
+			"block": 303,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				96,
+				416,
+				32,
+				32
+			],
+			"name": "Green Concrete"
+		},
+		"green_dye": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				192,
+				416,
+				32,
+				32
+			],
+			"name": "Green Dye"
+		},
+		"green_stained_glass": {
+			"block": 305,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				160,
+				416,
+				32,
+				32
+			],
+			"name": "Green Stained Glass"
+		},
+		"green_terracotta": {
+			"block": 304,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				128,
+				416,
+				32,
+				32
+			],
+			"name": "Green Terracotta"
+		},
+		"green_wool": {
+			"block": 302,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				64,
+				416,
+				32,
+				32
+			],
+			"name": "Green Wool"
+		},
+		"grindstone": {
+			"block": 446,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				160,
+				608,
+				32,
+				32
+			],
+			"name": "Grindstone"
+		},
+		"guardian_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				704,
+				992,
+				32,
+				32
+			],
+			"name": "Guardian Spawn Egg"
+		},
+		"gunpowder": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				256,
+				736,
+				32,
+				32
+			],
+			"name": "Gunpowder"
+		},
+		"happy_ghast_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				32,
+				992,
+				32,
+				32
+			],
+			"name": "Happy Ghast Spawn Egg"
+		},
+		"harness": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				256,
+				768,
+				32,
+				32
+			],
+			"name": "Harness"
+		},
+		"hoglin_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				448,
+				960,
+				32,
+				32
+			],
+			"name": "Hoglin Spawn Egg"
+		},
+		"hopper": {
+			"block": 482,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				480,
+				640,
+				32,
+				32
+			],
+			"name": "Hopper"
+		},
+		"horse_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				736,
+				928,
+				32,
+				32
+			],
+			"name": "Horse Spawn Egg"
+		},
+		"ice": {
+			"block": 21,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				640,
+				0,
+				32,
+				32
+			],
+			"name": "Ice"
+		},
+		"iron_axe": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				320,
+				800,
+				32,
+				32
+			],
+			"name": "Iron Axe"
+		},
+		"iron_bars": {
+			"block": 467,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				64,
+				640,
+				32,
+				32
+			],
+			"name": "Iron Bars"
+		},
+		"iron_block": {
+			"block": 60,
+			"category": "Building Blocks",
+			"icon_rect": [
+				352,
+				64,
+				32,
+				32
+			],
+			"name": "Iron Block"
+		},
+		"iron_boots": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				0,
+				864,
+				32,
+				32
+			],
+			"name": "Iron Boots"
+		},
+		"iron_chestplate": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				704,
+				832,
+				32,
+				32
+			],
+			"name": "Iron Chestplate"
+		},
+		"iron_door": {
+			"block": 468,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				96,
+				640,
+				32,
+				32
+			],
+			"name": "Iron Door"
+		},
+		"iron_golem_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				32,
+				960,
+				32,
+				32
+			],
+			"name": "Iron Golem Spawn Egg"
+		},
+		"iron_helmet": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				672,
+				832,
+				32,
+				32
+			],
+			"name": "Iron Helmet"
+		},
+		"iron_hoe": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				384,
+				800,
+				32,
+				32
+			],
+			"name": "Iron Hoe"
+		},
+		"iron_ingot": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				544,
+				704,
+				32,
+				32
+			],
+			"name": "Iron Ingot"
+		},
+		"iron_leggings": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				736,
+				832,
+				32,
+				32
+			],
+			"name": "Iron Leggings"
+		},
+		"iron_nugget": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				512,
+				736,
+				32,
+				32
+			],
+			"name": "Iron Nugget"
+		},
+		"iron_ore": {
+			"block": 58,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				288,
+				64,
+				32,
+				32
+			],
+			"name": "Iron Ore"
+		},
+		"iron_pickaxe": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				288,
+				800,
+				32,
+				32
+			],
+			"name": "Iron Pickaxe"
+		},
+		"iron_shovel": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				352,
+				800,
+				32,
+				32
+			],
+			"name": "Iron Shovel"
+		},
+		"iron_spear": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				448,
+				800,
+				32,
+				32
+			],
+			"name": "Iron Spear"
+		},
+		"iron_sword": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				416,
+				800,
+				32,
+				32
+			],
+			"name": "Iron Sword"
+		},
+		"jukebox": {
+			"block": 463,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				704,
+				608,
+				32,
+				32
+			],
+			"name": "Jukebox"
+		},
+		"jungle_button": {
+			"block": 135,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				448,
+				160,
+				32,
+				32
+			],
+			"name": "Jungle Button"
+		},
+		"jungle_door": {
+			"block": 133,
+			"category": "Building Blocks",
+			"icon_rect": [
+				384,
+				160,
+				32,
+				32
+			],
+			"name": "Jungle Door"
+		},
+		"jungle_fence": {
+			"block": 131,
+			"category": "Building Blocks",
+			"icon_rect": [
+				320,
+				160,
+				32,
+				32
+			],
+			"name": "Jungle Fence"
+		},
+		"jungle_fence_gate": {
+			"block": 132,
+			"category": "Building Blocks",
+			"icon_rect": [
+				352,
+				160,
+				32,
+				32
+			],
+			"name": "Jungle Fence Gate"
+		},
+		"jungle_leaves": {
+			"block": 127,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				192,
+				160,
+				32,
+				32
+			],
+			"name": "Jungle Leaves"
+		},
+		"jungle_log": {
+			"block": 124,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				96,
+				160,
+				32,
+				32
+			],
+			"name": "Jungle Log"
+		},
+		"jungle_planks": {
+			"block": 126,
+			"category": "Building Blocks",
+			"icon_rect": [
+				160,
+				160,
+				32,
+				32
+			],
+			"name": "Jungle Planks"
+		},
+		"jungle_pressure_plate": {
+			"block": 136,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				480,
+				160,
+				32,
+				32
+			],
+			"name": "Jungle Pressure Plate"
+		},
+		"jungle_sapling": {
+			"block": 128,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				224,
+				160,
+				32,
+				32
+			],
+			"name": "Jungle Sapling"
+		},
+		"jungle_shelf": {
+			"block": 137,
+			"category": "Building Blocks",
+			"icon_rect": [
+				512,
+				160,
+				32,
+				32
+			],
+			"name": "Jungle Shelf"
+		},
+		"jungle_slab": {
+			"block": 130,
+			"category": "Building Blocks",
+			"icon_rect": [
+				288,
+				160,
+				32,
+				32
+			],
+			"name": "Jungle Slab"
+		},
+		"jungle_stairs": {
+			"block": 129,
+			"category": "Building Blocks",
+			"icon_rect": [
+				256,
+				160,
+				32,
+				32
+			],
+			"name": "Jungle Stairs"
+		},
+		"jungle_trapdoor": {
+			"block": 134,
+			"category": "Building Blocks",
+			"icon_rect": [
+				416,
+				160,
+				32,
+				32
+			],
+			"name": "Jungle Trapdoor"
+		},
+		"ladder": {
+			"block": 458,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				544,
+				608,
+				32,
+				32
+			],
+			"name": "Ladder"
+		},
+		"lantern": {
+			"block": 455,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				448,
+				608,
+				32,
+				32
+			],
+			"name": "Lantern"
+		},
+		"lapis_block": {
+			"block": 71,
+			"category": "Building Blocks",
+			"icon_rect": [
+				704,
+				64,
+				32,
+				32
+			],
+			"name": "Lapis Block"
+		},
+		"lapis_lazuli": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				0,
+				736,
+				32,
+				32
+			],
+			"name": "Lapis Lazuli"
+		},
+		"lapis_ore": {
+			"block": 69,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				640,
+				64,
+				32,
+				32
+			],
+			"name": "Lapis Ore"
+		},
+		"lava": {
+			"block": 50,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				32,
+				64,
+				32,
+				32
+			],
+			"name": "Lava"
+		},
+		"lava_bucket": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				384,
+				864,
+				32,
+				32
+			],
+			"name": "Lava Bucket"
+		},
+		"lead": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				160,
+				896,
+				32,
+				32
+			],
+			"name": "Lead"
+		},
+		"leather": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				96,
+				736,
+				32,
+				32
+			],
+			"name": "Leather"
+		},
+		"leather_boots": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				384,
+				832,
+				32,
+				32
+			],
+			"name": "Leather Boots"
+		},
+		"leather_chestplate": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				320,
+				832,
+				32,
+				32
+			],
+			"name": "Leather Chestplate"
+		},
+		"leather_helmet": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				288,
+				832,
+				32,
+				32
+			],
+			"name": "Leather Helmet"
+		},
+		"leather_leggings": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				352,
+				832,
+				32,
+				32
+			],
+			"name": "Leather Leggings"
+		},
+		"lectern": {
+			"block": 448,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				224,
+				608,
+				32,
+				32
+			],
+			"name": "Lectern"
+		},
+		"lever": {
+			"block": 470,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				160,
+				640,
+				32,
+				32
+			],
+			"name": "Lever"
+		},
+		"light_blue_concrete": {
+			"block": 263,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				32,
+				352,
+				32,
+				32
+			],
+			"name": "Light Blue Concrete"
+		},
+		"light_blue_dye": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				128,
+				352,
+				32,
+				32
+			],
+			"name": "Light Blue Dye"
+		},
+		"light_blue_stained_glass": {
+			"block": 265,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				96,
+				352,
+				32,
+				32
+			],
+			"name": "Light Blue Stained Glass"
+		},
+		"light_blue_terracotta": {
+			"block": 264,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				64,
+				352,
+				32,
+				32
+			],
+			"name": "Light Blue Terracotta"
+		},
+		"light_blue_wool": {
+			"block": 262,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				0,
+				352,
+				32,
+				32
+			],
+			"name": "Light Blue Wool"
+		},
+		"light_gray_concrete": {
+			"block": 283,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				64,
+				384,
+				32,
+				32
+			],
+			"name": "Light Gray Concrete"
+		},
+		"light_gray_dye": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				160,
+				384,
+				32,
+				32
+			],
+			"name": "Light Gray Dye"
+		},
+		"light_gray_stained_glass": {
+			"block": 285,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				128,
+				384,
+				32,
+				32
+			],
+			"name": "Light Gray Stained Glass"
+		},
+		"light_gray_terracotta": {
+			"block": 284,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				96,
+				384,
+				32,
+				32
+			],
+			"name": "Light Gray Terracotta"
+		},
+		"light_gray_wool": {
+			"block": 282,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				32,
+				384,
+				32,
+				32
+			],
+			"name": "Light Gray Wool"
+		},
+		"lime_concrete": {
+			"block": 271,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				352,
+				352,
+				32,
+				32
+			],
+			"name": "Lime Concrete"
+		},
+		"lime_dye": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				448,
+				352,
+				32,
+				32
+			],
+			"name": "Lime Dye"
+		},
+		"lime_stained_glass": {
+			"block": 273,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				416,
+				352,
+				32,
+				32
+			],
+			"name": "Lime Stained Glass"
+		},
+		"lime_terracotta": {
+			"block": 272,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				384,
+				352,
+				32,
+				32
+			],
+			"name": "Lime Terracotta"
+		},
+		"lime_wool": {
+			"block": 270,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				320,
+				352,
+				32,
+				32
+			],
+			"name": "Lime Wool"
+		},
+		"llama_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				448,
+				992,
+				32,
+				32
+			],
+			"name": "Llama Spawn Egg"
+		},
+		"loom": {
+			"block": 445,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				128,
+				608,
+				32,
+				32
+			],
+			"name": "Loom"
+		},
+		"magenta_concrete": {
+			"block": 259,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				640,
+				320,
+				32,
+				32
+			],
+			"name": "Magenta Concrete"
+		},
+		"magenta_dye": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				736,
+				320,
+				32,
+				32
+			],
+			"name": "Magenta Dye"
+		},
+		"magenta_stained_glass": {
+			"block": 261,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				704,
+				320,
+				32,
+				32
+			],
+			"name": "Magenta Stained Glass"
+		},
+		"magenta_terracotta": {
+			"block": 260,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				672,
+				320,
+				32,
+				32
+			],
+			"name": "Magenta Terracotta"
+		},
+		"magenta_wool": {
+			"block": 258,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				608,
+				320,
+				32,
+				32
+			],
+			"name": "Magenta Wool"
+		},
+		"magma": {
+			"block": 36,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				352,
+				32,
+				32,
+				32
+			],
+			"name": "Magma"
+		},
+		"magma_cream": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				576,
+				736,
+				32,
+				32
+			],
+			"name": "Magma Cream"
+		},
+		"magma_cube_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				480,
+				960,
+				32,
+				32
+			],
+			"name": "Magma Cube Spawn Egg"
+		},
+		"mangrove_button": {
+			"block": 177,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				256,
+				224,
+				32,
+				32
+			],
+			"name": "Mangrove Button"
+		},
+		"mangrove_door": {
+			"block": 175,
+			"category": "Building Blocks",
+			"icon_rect": [
+				192,
+				224,
+				32,
+				32
+			],
+			"name": "Mangrove Door"
+		},
+		"mangrove_fence": {
+			"block": 173,
+			"category": "Building Blocks",
+			"icon_rect": [
+				128,
+				224,
+				32,
+				32
+			],
+			"name": "Mangrove Fence"
+		},
+		"mangrove_fence_gate": {
+			"block": 174,
+			"category": "Building Blocks",
+			"icon_rect": [
+				160,
+				224,
+				32,
+				32
+			],
+			"name": "Mangrove Fence Gate"
+		},
+		"mangrove_leaves": {
+			"block": 169,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				0,
+				224,
+				32,
+				32
+			],
+			"name": "Mangrove Leaves"
+		},
+		"mangrove_log": {
+			"block": 166,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				672,
+				192,
+				32,
+				32
+			],
+			"name": "Mangrove Log"
+		},
+		"mangrove_planks": {
+			"block": 168,
+			"category": "Building Blocks",
+			"icon_rect": [
+				736,
+				192,
+				32,
+				32
+			],
+			"name": "Mangrove Planks"
+		},
+		"mangrove_pressure_plate": {
+			"block": 178,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				288,
+				224,
+				32,
+				32
+			],
+			"name": "Mangrove Pressure Plate"
+		},
+		"mangrove_sapling": {
+			"block": 170,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				32,
+				224,
+				32,
+				32
+			],
+			"name": "Mangrove Sapling"
+		},
+		"mangrove_shelf": {
+			"block": 179,
+			"category": "Building Blocks",
+			"icon_rect": [
+				320,
+				224,
+				32,
+				32
+			],
+			"name": "Mangrove Shelf"
+		},
+		"mangrove_slab": {
+			"block": 172,
+			"category": "Building Blocks",
+			"icon_rect": [
+				96,
+				224,
+				32,
+				32
+			],
+			"name": "Mangrove Slab"
+		},
+		"mangrove_stairs": {
+			"block": 171,
+			"category": "Building Blocks",
+			"icon_rect": [
+				64,
+				224,
+				32,
+				32
+			],
+			"name": "Mangrove Stairs"
+		},
+		"mangrove_trapdoor": {
+			"block": 176,
+			"category": "Building Blocks",
+			"icon_rect": [
+				224,
+				224,
+				32,
+				32
+			],
+			"name": "Mangrove Trapdoor"
+		},
+		"melon": {
+			"block": 494,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				64,
+				672,
+				32,
+				32
+			],
+			"name": "Melon"
+		},
+		"melon_seeds": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				192,
+				768,
+				32,
+				32
+			],
+			"name": "Melon Seeds"
+		},
+		"melon_slice": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				128,
+				928,
+				32,
+				32
+			],
+			"name": "Melon Slice"
+		},
+		"milk_bucket": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				416,
+				864,
+				32,
+				32
+			],
+			"name": "Milk Bucket"
+		},
+		"minecart": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				64,
+				896,
+				32,
+				32
+			],
+			"name": "Minecart"
+		},
+		"mooshroom_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				480,
+				992,
+				32,
+				32
+			],
+			"name": "Mooshroom Spawn Egg"
+		},
+		"moss_block": {
+			"block": 27,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				64,
+				32,
+				32,
+				32
+			],
+			"name": "Moss Block"
+		},
+		"mossy_stone_bricks": {
+			"block": 318,
+			"category": "Building Blocks",
+			"icon_rect": [
+				672,
+				416,
+				32,
+				32
+			],
+			"name": "Mossy Stone Bricks"
+		},
+		"mossy_stone_bricks_slab": {
+			"block": 319,
+			"category": "Building Blocks",
+			"icon_rect": [
+				704,
+				416,
+				32,
+				32
+			],
+			"name": "Mossy Stone Bricks Slab"
+		},
+		"mossy_stone_bricks_stairs": {
+			"block": 320,
+			"category": "Building Blocks",
+			"icon_rect": [
+				736,
+				416,
+				32,
+				32
+			],
+			"name": "Mossy Stone Bricks Stairs"
+		},
+		"mossy_stone_bricks_wall": {
+			"block": 321,
+			"category": "Building Blocks",
+			"icon_rect": [
+				0,
+				448,
+				32,
+				32
+			],
+			"name": "Mossy Stone Bricks Wall"
+		},
+		"mud": {
+			"block": 5,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				128,
+				0,
+				32,
+				32
+			],
+			"name": "Mud"
+		},
+		"name_tag": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				256,
+				896,
+				32,
+				32
+			],
+			"name": "Name Tag"
+		},
+		"nautilus_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				288,
+				1024,
+				32,
+				32
+			],
+			"name": "Nautilus Spawn Egg"
+		},
+		"nether_bricks": {
+			"block": 370,
+			"category": "Building Blocks",
+			"icon_rect": [
+				32,
+				512,
+				32,
+				32
+			],
+			"name": "Nether Bricks"
+		},
+		"nether_bricks_slab": {
+			"block": 371,
+			"category": "Building Blocks",
+			"icon_rect": [
+				64,
+				512,
+				32,
+				32
+			],
+			"name": "Nether Bricks Slab"
+		},
+		"nether_bricks_stairs": {
+			"block": 372,
+			"category": "Building Blocks",
+			"icon_rect": [
+				96,
+				512,
+				32,
+				32
+			],
+			"name": "Nether Bricks Stairs"
+		},
+		"nether_bricks_wall": {
+			"block": 373,
+			"category": "Building Blocks",
+			"icon_rect": [
+				128,
+				512,
+				32,
+				32
+			],
+			"name": "Nether Bricks Wall"
+		},
+		"nether_gold_ore": {
+			"block": 79,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				192,
+				96,
+				32,
+				32
+			],
+			"name": "Nether Gold Ore"
+		},
+		"nether_portal": {
+			"block": 512,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				640,
+				672,
+				32,
+				32
+			],
+			"name": "Nether Portal"
+		},
+		"nether_quartz_ore": {
+			"block": 78,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				160,
+				96,
+				32,
+				32
+			],
+			"name": "Nether Quartz Ore"
+		},
+		"nether_star": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				608,
+				736,
+				32,
+				32
+			],
+			"name": "Nether Star"
+		},
+		"nether_wart": {
+			"block": 495,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				96,
+				672,
+				32,
+				32
+			],
+			"name": "Nether Wart"
+		},
+		"nether_wart_block": {
+			"block": 518,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				32,
+				704,
+				32,
+				32
+			],
+			"name": "Nether Wart Block"
+		},
+		"nether_wart_item": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				64,
+				768,
+				32,
+				32
+			],
+			"name": "Nether Wart Item"
+		},
+		"netherite_axe": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				128,
+				832,
+				32,
+				32
+			],
+			"name": "Netherite Axe"
+		},
+		"netherite_block": {
+			"block": 81,
+			"category": "Building Blocks",
+			"icon_rect": [
+				256,
+				96,
+				32,
+				32
+			],
+			"name": "Netherite Block"
+		},
+		"netherite_boots": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				256,
+				864,
+				32,
+				32
+			],
+			"name": "Netherite Boots"
+		},
+		"netherite_chestplate": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				192,
+				864,
+				32,
+				32
+			],
+			"name": "Netherite Chestplate"
+		},
+		"netherite_helmet": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				160,
+				864,
+				32,
+				32
+			],
+			"name": "Netherite Helmet"
+		},
+		"netherite_hoe": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				192,
+				832,
+				32,
+				32
+			],
+			"name": "Netherite Hoe"
+		},
+		"netherite_ingot": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				608,
+				704,
+				32,
+				32
+			],
+			"name": "Netherite Ingot"
+		},
+		"netherite_leggings": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				224,
+				864,
+				32,
+				32
+			],
+			"name": "Netherite Leggings"
+		},
+		"netherite_pickaxe": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				96,
+				832,
+				32,
+				32
+			],
+			"name": "Netherite Pickaxe"
+		},
+		"netherite_scrap": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				640,
+				704,
+				32,
+				32
+			],
+			"name": "Netherite Scrap"
+		},
+		"netherite_shovel": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				160,
+				832,
+				32,
+				32
+			],
+			"name": "Netherite Shovel"
+		},
+		"netherite_spear": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				256,
+				832,
+				32,
+				32
+			],
+			"name": "Netherite Spear"
+		},
+		"netherite_sword": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				224,
+				832,
+				32,
+				32
+			],
+			"name": "Netherite Sword"
+		},
+		"netherrack": {
+			"block": 31,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				192,
+				32,
+				32,
+				32
+			],
+			"name": "Netherrack"
+		},
+		"oak_button": {
+			"block": 93,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				640,
+				96,
+				32,
+				32
+			],
+			"name": "Oak Button"
+		},
+		"oak_door": {
+			"block": 91,
+			"category": "Building Blocks",
+			"icon_rect": [
+				576,
+				96,
+				32,
+				32
+			],
+			"name": "Oak Door"
+		},
+		"oak_fence": {
+			"block": 89,
+			"category": "Building Blocks",
+			"icon_rect": [
+				512,
+				96,
+				32,
+				32
+			],
+			"name": "Oak Fence"
+		},
+		"oak_fence_gate": {
+			"block": 90,
+			"category": "Building Blocks",
+			"icon_rect": [
+				544,
+				96,
+				32,
+				32
+			],
+			"name": "Oak Fence Gate"
+		},
+		"oak_leaves": {
+			"block": 85,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				384,
+				96,
+				32,
+				32
+			],
+			"name": "Oak Leaves"
+		},
+		"oak_log": {
+			"block": 82,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				288,
+				96,
+				32,
+				32
+			],
+			"name": "Oak Log"
+		},
+		"oak_planks": {
+			"block": 84,
+			"category": "Building Blocks",
+			"icon_rect": [
+				352,
+				96,
+				32,
+				32
+			],
+			"name": "Oak Planks"
+		},
+		"oak_pressure_plate": {
+			"block": 94,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				672,
+				96,
+				32,
+				32
+			],
+			"name": "Oak Pressure Plate"
+		},
+		"oak_sapling": {
+			"block": 86,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				416,
+				96,
+				32,
+				32
+			],
+			"name": "Oak Sapling"
+		},
+		"oak_shelf": {
+			"block": 95,
+			"category": "Building Blocks",
+			"icon_rect": [
+				704,
+				96,
+				32,
+				32
+			],
+			"name": "Oak Shelf"
+		},
+		"oak_slab": {
+			"block": 88,
+			"category": "Building Blocks",
+			"icon_rect": [
+				480,
+				96,
+				32,
+				32
+			],
+			"name": "Oak Slab"
+		},
+		"oak_stairs": {
+			"block": 87,
+			"category": "Building Blocks",
+			"icon_rect": [
+				448,
+				96,
+				32,
+				32
+			],
+			"name": "Oak Stairs"
+		},
+		"oak_trapdoor": {
+			"block": 92,
+			"category": "Building Blocks",
+			"icon_rect": [
+				608,
+				96,
+				32,
+				32
+			],
+			"name": "Oak Trapdoor"
+		},
+		"observer": {
+			"block": 479,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				384,
+				640,
+				32,
+				32
+			],
+			"name": "Observer"
+		},
+		"obsidian": {
+			"block": 25,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				0,
+				32,
+				32,
+				32
+			],
+			"name": "Obsidian"
+		},
+		"orange_concrete": {
+			"block": 255,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				480,
+				320,
+				32,
+				32
+			],
+			"name": "Orange Concrete"
+		},
+		"orange_dye": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				576,
+				320,
+				32,
+				32
+			],
+			"name": "Orange Dye"
+		},
+		"orange_stained_glass": {
+			"block": 257,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				544,
+				320,
+				32,
+				32
+			],
+			"name": "Orange Stained Glass"
+		},
+		"orange_terracotta": {
+			"block": 256,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				512,
+				320,
+				32,
+				32
+			],
+			"name": "Orange Terracotta"
+		},
+		"orange_wool": {
+			"block": 254,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				448,
+				320,
+				32,
+				32
+			],
+			"name": "Orange Wool"
+		},
+		"oxidized_copper_bars": {
+			"block": 428,
+			"category": "Building Blocks",
+			"icon_rect": [
+				352,
+				576,
+				32,
+				32
+			],
+			"name": "Oxidized Copper Bars"
+		},
+		"oxidized_copper_bulb": {
+			"block": 427,
+			"category": "Building Blocks",
+			"icon_rect": [
+				320,
+				576,
+				32,
+				32
+			],
+			"name": "Oxidized Copper Bulb"
+		},
+		"oxidized_copper_chain": {
+			"block": 429,
+			"category": "Building Blocks",
+			"icon_rect": [
+				384,
+				576,
+				32,
+				32
+			],
+			"name": "Oxidized Copper Chain"
+		},
+		"oxidized_copper_cut": {
+			"block": 423,
+			"category": "Building Blocks",
+			"icon_rect": [
+				192,
+				576,
+				32,
+				32
+			],
+			"name": "Oxidized Copper Cut"
+		},
+		"oxidized_copper_door": {
+			"block": 425,
+			"category": "Building Blocks",
+			"icon_rect": [
+				256,
+				576,
+				32,
+				32
+			],
+			"name": "Oxidized Copper Door"
+		},
+		"oxidized_copper_grate": {
+			"block": 424,
+			"category": "Building Blocks",
+			"icon_rect": [
+				224,
+				576,
+				32,
+				32
+			],
+			"name": "Oxidized Copper Grate"
+		},
+		"oxidized_copper_trapdoor": {
+			"block": 426,
+			"category": "Building Blocks",
+			"icon_rect": [
+				288,
+				576,
+				32,
+				32
+			],
+			"name": "Oxidized Copper Trapdoor"
+		},
+		"packed_ice": {
+			"block": 22,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				672,
+				0,
+				32,
+				32
+			],
+			"name": "Packed Ice"
+		},
+		"pale_oak_button": {
+			"block": 205,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				384,
+				256,
+				32,
+				32
+			],
+			"name": "Pale Oak Button"
+		},
+		"pale_oak_door": {
+			"block": 203,
+			"category": "Building Blocks",
+			"icon_rect": [
+				320,
+				256,
+				32,
+				32
+			],
+			"name": "Pale Oak Door"
+		},
+		"pale_oak_fence": {
+			"block": 201,
+			"category": "Building Blocks",
+			"icon_rect": [
+				256,
+				256,
+				32,
+				32
+			],
+			"name": "Pale Oak Fence"
+		},
+		"pale_oak_fence_gate": {
+			"block": 202,
+			"category": "Building Blocks",
+			"icon_rect": [
+				288,
+				256,
+				32,
+				32
+			],
+			"name": "Pale Oak Fence Gate"
+		},
+		"pale_oak_leaves": {
+			"block": 197,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				128,
+				256,
+				32,
+				32
+			],
+			"name": "Pale Oak Leaves"
+		},
+		"pale_oak_log": {
+			"block": 194,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				32,
+				256,
+				32,
+				32
+			],
+			"name": "Pale Oak Log"
+		},
+		"pale_oak_planks": {
+			"block": 196,
+			"category": "Building Blocks",
+			"icon_rect": [
+				96,
+				256,
+				32,
+				32
+			],
+			"name": "Pale Oak Planks"
+		},
+		"pale_oak_pressure_plate": {
+			"block": 206,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				416,
+				256,
+				32,
+				32
+			],
+			"name": "Pale Oak Pressure Plate"
+		},
+		"pale_oak_sapling": {
+			"block": 198,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				160,
+				256,
+				32,
+				32
+			],
+			"name": "Pale Oak Sapling"
+		},
+		"pale_oak_shelf": {
+			"block": 207,
+			"category": "Building Blocks",
+			"icon_rect": [
+				448,
+				256,
+				32,
+				32
+			],
+			"name": "Pale Oak Shelf"
+		},
+		"pale_oak_slab": {
+			"block": 200,
+			"category": "Building Blocks",
+			"icon_rect": [
+				224,
+				256,
+				32,
+				32
+			],
+			"name": "Pale Oak Slab"
+		},
+		"pale_oak_stairs": {
+			"block": 199,
+			"category": "Building Blocks",
+			"icon_rect": [
+				192,
+				256,
+				32,
+				32
+			],
+			"name": "Pale Oak Stairs"
+		},
+		"pale_oak_trapdoor": {
+			"block": 204,
+			"category": "Building Blocks",
+			"icon_rect": [
+				352,
+				256,
+				32,
+				32
+			],
+			"name": "Pale Oak Trapdoor"
+		},
+		"panda_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				288,
+				992,
+				32,
+				32
+			],
+			"name": "Panda Spawn Egg"
+		},
+		"paper": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				704,
+				736,
+				32,
+				32
+			],
+			"name": "Paper"
+		},
+		"phantom_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				736,
+				992,
+				32,
+				32
+			],
+			"name": "Phantom Spawn Egg"
+		},
+		"pig_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				576,
+				928,
+				32,
+				32
+			],
+			"name": "Pig Spawn Egg"
+		},
+		"piglin_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				384,
+				960,
+				32,
+				32
+			],
+			"name": "Piglin Spawn Egg"
+		},
+		"pillager_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				576,
+				992,
+				32,
+				32
+			],
+			"name": "Pillager Spawn Egg"
+		},
+		"pink_concrete": {
+			"block": 275,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				512,
+				352,
+				32,
+				32
+			],
+			"name": "Pink Concrete"
+		},
+		"pink_dye": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				608,
+				352,
+				32,
+				32
+			],
+			"name": "Pink Dye"
+		},
+		"pink_petals": {
+			"block": 506,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				448,
+				672,
+				32,
+				32
+			],
+			"name": "Pink Petals"
+		},
+		"pink_stained_glass": {
+			"block": 277,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				576,
+				352,
+				32,
+				32
+			],
+			"name": "Pink Stained Glass"
+		},
+		"pink_terracotta": {
+			"block": 276,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				544,
+				352,
+				32,
+				32
+			],
+			"name": "Pink Terracotta"
+		},
+		"pink_wool": {
+			"block": 274,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				480,
+				352,
+				32,
+				32
+			],
+			"name": "Pink Wool"
+		},
+		"piston": {
+			"block": 477,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				320,
+				640,
+				32,
+				32
+			],
+			"name": "Piston"
+		},
+		"podzol": {
+			"block": 4,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				96,
+				0,
+				32,
+				32
+			],
+			"name": "Podzol"
+		},
+		"pointed_dripstone": {
+			"block": 510,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				576,
+				672,
+				32,
+				32
+			],
+			"name": "Pointed Dripstone"
+		},
+		"polar_bear_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				320,
+				992,
+				32,
+				32
+			],
+			"name": "Polar Bear Spawn Egg"
+		},
+		"polished_andesite": {
+			"block": 338,
+			"category": "Building Blocks",
+			"icon_rect": [
+				544,
+				448,
+				32,
+				32
+			],
+			"name": "Polished Andesite"
+		},
+		"polished_andesite_slab": {
+			"block": 339,
+			"category": "Building Blocks",
+			"icon_rect": [
+				576,
+				448,
+				32,
+				32
+			],
+			"name": "Polished Andesite Slab"
+		},
+		"polished_andesite_stairs": {
+			"block": 340,
+			"category": "Building Blocks",
+			"icon_rect": [
+				608,
+				448,
+				32,
+				32
+			],
+			"name": "Polished Andesite Stairs"
+		},
+		"polished_andesite_wall": {
+			"block": 341,
+			"category": "Building Blocks",
+			"icon_rect": [
+				640,
+				448,
+				32,
+				32
+			],
+			"name": "Polished Andesite Wall"
+		},
+		"polished_blackstone": {
+			"block": 378,
+			"category": "Building Blocks",
+			"icon_rect": [
+				288,
+				512,
+				32,
+				32
+			],
+			"name": "Polished Blackstone"
+		},
+		"polished_blackstone_slab": {
+			"block": 379,
+			"category": "Building Blocks",
+			"icon_rect": [
+				320,
+				512,
+				32,
+				32
+			],
+			"name": "Polished Blackstone Slab"
+		},
+		"polished_blackstone_stairs": {
+			"block": 380,
+			"category": "Building Blocks",
+			"icon_rect": [
+				352,
+				512,
+				32,
+				32
+			],
+			"name": "Polished Blackstone Stairs"
+		},
+		"polished_blackstone_wall": {
+			"block": 381,
+			"category": "Building Blocks",
+			"icon_rect": [
+				384,
+				512,
+				32,
+				32
+			],
+			"name": "Polished Blackstone Wall"
+		},
+		"polished_diorite": {
+			"block": 334,
+			"category": "Building Blocks",
+			"icon_rect": [
+				416,
+				448,
+				32,
+				32
+			],
+			"name": "Polished Diorite"
+		},
+		"polished_diorite_slab": {
+			"block": 335,
+			"category": "Building Blocks",
+			"icon_rect": [
+				448,
+				448,
+				32,
+				32
+			],
+			"name": "Polished Diorite Slab"
+		},
+		"polished_diorite_stairs": {
+			"block": 336,
+			"category": "Building Blocks",
+			"icon_rect": [
+				480,
+				448,
+				32,
+				32
+			],
+			"name": "Polished Diorite Stairs"
+		},
+		"polished_diorite_wall": {
+			"block": 337,
+			"category": "Building Blocks",
+			"icon_rect": [
+				512,
+				448,
+				32,
+				32
+			],
+			"name": "Polished Diorite Wall"
+		},
+		"polished_granite": {
+			"block": 330,
+			"category": "Building Blocks",
+			"icon_rect": [
+				288,
+				448,
+				32,
+				32
+			],
+			"name": "Polished Granite"
+		},
+		"polished_granite_slab": {
+			"block": 331,
+			"category": "Building Blocks",
+			"icon_rect": [
+				320,
+				448,
+				32,
+				32
+			],
+			"name": "Polished Granite Slab"
+		},
+		"polished_granite_stairs": {
+			"block": 332,
+			"category": "Building Blocks",
+			"icon_rect": [
+				352,
+				448,
+				32,
+				32
+			],
+			"name": "Polished Granite Stairs"
+		},
+		"polished_granite_wall": {
+			"block": 333,
+			"category": "Building Blocks",
+			"icon_rect": [
+				384,
+				448,
+				32,
+				32
+			],
+			"name": "Polished Granite Wall"
+		},
+		"poppy": {
+			"block": 498,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				192,
+				672,
+				32,
+				32
+			],
+			"name": "Poppy"
+		},
+		"potato": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				704,
+				896,
+				32,
+				32
+			],
+			"name": "Potato"
+		},
+		"potato_crop": {
+			"block": 525,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				256,
+				704,
+				32,
+				32
+			],
+			"name": "Potato Crop"
+		},
+		"potato_mature": {
+			"block": 526,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				288,
+				704,
+				32,
+				32
+			],
+			"name": "Potato Mature"
+		},
+		"potatoes": {
+			"block": 490,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				704,
+				640,
+				32,
+				32
+			],
+			"name": "Potatoes"
+		},
+		"potent_sulfur": {
+			"block": 44,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				608,
+				32,
+				32,
+				32
+			],
+			"name": "Potent Sulfur"
+		},
+		"potion_fire_resistance": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				352,
+				928,
+				32,
+				32
+			],
+			"name": "Potion Fire Resistance"
+		},
+		"potion_healing": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				224,
+				928,
+				32,
+				32
+			],
+			"name": "Potion Healing"
+		},
+		"potion_night_vision": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				448,
+				928,
+				32,
+				32
+			],
+			"name": "Potion Night Vision"
+		},
+		"potion_poison": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				416,
+				928,
+				32,
+				32
+			],
+			"name": "Potion Poison"
+		},
+		"potion_regeneration": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				256,
+				928,
+				32,
+				32
+			],
+			"name": "Potion Regeneration"
+		},
+		"potion_slow_falling": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				480,
+				928,
+				32,
+				32
+			],
+			"name": "Potion Slow Falling"
+		},
+		"potion_speed": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				320,
+				928,
+				32,
+				32
+			],
+			"name": "Potion Speed"
+		},
+		"potion_strength": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				288,
+				928,
+				32,
+				32
+			],
+			"name": "Potion Strength"
+		},
+		"potion_water_breathing": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				384,
+				928,
+				32,
+				32
+			],
+			"name": "Potion Water Breathing"
+		},
+		"powered_rail": {
+			"block": 484,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				544,
+				640,
+				32,
+				32
+			],
+			"name": "Powered Rail"
+		},
+		"prismarine": {
+			"block": 358,
+			"category": "Building Blocks",
+			"icon_rect": [
+				416,
+				480,
+				32,
+				32
+			],
+			"name": "Prismarine"
+		},
+		"prismarine_bricks": {
+			"block": 362,
+			"category": "Building Blocks",
+			"icon_rect": [
+				544,
+				480,
+				32,
+				32
+			],
+			"name": "Prismarine Bricks"
+		},
+		"prismarine_bricks_slab": {
+			"block": 363,
+			"category": "Building Blocks",
+			"icon_rect": [
+				576,
+				480,
+				32,
+				32
+			],
+			"name": "Prismarine Bricks Slab"
+		},
+		"prismarine_bricks_stairs": {
+			"block": 364,
+			"category": "Building Blocks",
+			"icon_rect": [
+				608,
+				480,
+				32,
+				32
+			],
+			"name": "Prismarine Bricks Stairs"
+		},
+		"prismarine_bricks_wall": {
+			"block": 365,
+			"category": "Building Blocks",
+			"icon_rect": [
+				640,
+				480,
+				32,
+				32
+			],
+			"name": "Prismarine Bricks Wall"
+		},
+		"prismarine_slab": {
+			"block": 359,
+			"category": "Building Blocks",
+			"icon_rect": [
+				448,
+				480,
+				32,
+				32
+			],
+			"name": "Prismarine Slab"
+		},
+		"prismarine_stairs": {
+			"block": 360,
+			"category": "Building Blocks",
+			"icon_rect": [
+				480,
+				480,
+				32,
+				32
+			],
+			"name": "Prismarine Stairs"
+		},
+		"prismarine_wall": {
+			"block": 361,
+			"category": "Building Blocks",
+			"icon_rect": [
+				512,
+				480,
+				32,
+				32
+			],
+			"name": "Prismarine Wall"
+		},
+		"pufferfish_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				256,
+				1024,
+				32,
+				32
+			],
+			"name": "Pufferfish Spawn Egg"
+		},
+		"pumpkin": {
+			"block": 493,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				32,
+				672,
+				32,
+				32
+			],
+			"name": "Pumpkin"
+		},
+		"pumpkin_pie": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				192,
+				928,
+				32,
+				32
+			],
+			"name": "Pumpkin Pie"
+		},
+		"pumpkin_seeds": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				160,
+				768,
+				32,
+				32
+			],
+			"name": "Pumpkin Seeds"
+		},
+		"purple_concrete": {
+			"block": 291,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				384,
+				384,
+				32,
+				32
+			],
+			"name": "Purple Concrete"
+		},
+		"purple_dye": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				480,
+				384,
+				32,
+				32
+			],
+			"name": "Purple Dye"
+		},
+		"purple_stained_glass": {
+			"block": 293,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				448,
+				384,
+				32,
+				32
+			],
+			"name": "Purple Stained Glass"
+		},
+		"purple_terracotta": {
+			"block": 292,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				416,
+				384,
+				32,
+				32
+			],
+			"name": "Purple Terracotta"
+		},
+		"purple_wool": {
+			"block": 290,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				352,
+				384,
+				32,
+				32
+			],
+			"name": "Purple Wool"
+		},
+		"purpur": {
+			"block": 42,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				544,
+				32,
+				32,
+				32
+			],
+			"name": "Purpur"
+		},
+		"purpur_pillar": {
+			"block": 390,
+			"category": "Building Blocks",
+			"icon_rect": [
+				672,
+				512,
+				32,
+				32
+			],
+			"name": "Purpur Pillar"
+		},
+		"purpur_pillar_slab": {
+			"block": 391,
+			"category": "Building Blocks",
+			"icon_rect": [
+				704,
+				512,
+				32,
+				32
+			],
+			"name": "Purpur Pillar Slab"
+		},
+		"purpur_pillar_stairs": {
+			"block": 392,
+			"category": "Building Blocks",
+			"icon_rect": [
+				736,
+				512,
+				32,
+				32
+			],
+			"name": "Purpur Pillar Stairs"
+		},
+		"purpur_pillar_wall": {
+			"block": 393,
+			"category": "Building Blocks",
+			"icon_rect": [
+				0,
+				544,
+				32,
+				32
+			],
+			"name": "Purpur Pillar Wall"
+		},
+		"quartz": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				32,
+				736,
+				32,
+				32
+			],
+			"name": "Quartz"
+		},
+		"quartz_block": {
+			"block": 354,
+			"category": "Building Blocks",
+			"icon_rect": [
+				288,
+				480,
+				32,
+				32
+			],
+			"name": "Quartz Block"
+		},
+		"quartz_block_slab": {
+			"block": 355,
+			"category": "Building Blocks",
+			"icon_rect": [
+				320,
+				480,
+				32,
+				32
+			],
+			"name": "Quartz Block Slab"
+		},
+		"quartz_block_stairs": {
+			"block": 356,
+			"category": "Building Blocks",
+			"icon_rect": [
+				352,
+				480,
+				32,
+				32
+			],
+			"name": "Quartz Block Stairs"
+		},
+		"quartz_block_wall": {
+			"block": 357,
+			"category": "Building Blocks",
+			"icon_rect": [
+				384,
+				480,
+				32,
+				32
+			],
+			"name": "Quartz Block Wall"
+		},
+		"rabbit_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				352,
+				992,
+				32,
+				32
+			],
+			"name": "Rabbit Spawn Egg"
+		},
+		"rail": {
+			"block": 483,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				512,
+				640,
+				32,
+				32
+			],
+			"name": "Rail"
+		},
+		"ravager_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				672,
+				992,
+				32,
+				32
+			],
+			"name": "Ravager Spawn Egg"
+		},
+		"raw_beef": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				384,
+				896,
+				32,
+				32
+			],
+			"name": "Raw Beef"
+		},
+		"raw_chicken": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				512,
+				896,
+				32,
+				32
+			],
+			"name": "Raw Chicken"
+		},
+		"raw_copper": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				416,
+				704,
+				32,
+				32
+			],
+			"name": "Raw Copper"
+		},
+		"raw_copper_block": {
+			"block": 57,
+			"category": "Building Blocks",
+			"icon_rect": [
+				256,
+				64,
+				32,
+				32
+			],
+			"name": "Raw Copper Block"
+		},
+		"raw_fish": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				640,
+				896,
+				32,
+				32
+			],
+			"name": "Raw Fish"
+		},
+		"raw_gold": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				480,
+				704,
+				32,
+				32
+			],
+			"name": "Raw Gold"
+		},
+		"raw_gold_block": {
+			"block": 65,
+			"category": "Building Blocks",
+			"icon_rect": [
+				512,
+				64,
+				32,
+				32
+			],
+			"name": "Raw Gold Block"
+		},
+		"raw_iron": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				448,
+				704,
+				32,
+				32
+			],
+			"name": "Raw Iron"
+		},
+		"raw_iron_block": {
+			"block": 61,
+			"category": "Building Blocks",
+			"icon_rect": [
+				384,
+				64,
+				32,
+				32
+			],
+			"name": "Raw Iron Block"
+		},
+		"raw_mutton": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				576,
+				896,
+				32,
+				32
+			],
+			"name": "Raw Mutton"
+		},
+		"raw_porkchop": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				448,
+				896,
+				32,
+				32
+			],
+			"name": "Raw Porkchop"
+		},
+		"red_concrete": {
+			"block": 307,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				256,
+				416,
+				32,
+				32
+			],
+			"name": "Red Concrete"
+		},
+		"red_dye": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				352,
+				416,
+				32,
+				32
+			],
+			"name": "Red Dye"
+		},
+		"red_mushroom": {
+			"block": 507,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				480,
+				672,
+				32,
+				32
+			],
+			"name": "Red Mushroom"
+		},
+		"red_nether_bricks": {
+			"block": 374,
+			"category": "Building Blocks",
+			"icon_rect": [
+				160,
+				512,
+				32,
+				32
+			],
+			"name": "Red Nether Bricks"
+		},
+		"red_nether_bricks_slab": {
+			"block": 375,
+			"category": "Building Blocks",
+			"icon_rect": [
+				192,
+				512,
+				32,
+				32
+			],
+			"name": "Red Nether Bricks Slab"
+		},
+		"red_nether_bricks_stairs": {
+			"block": 376,
+			"category": "Building Blocks",
+			"icon_rect": [
+				224,
+				512,
+				32,
+				32
+			],
+			"name": "Red Nether Bricks Stairs"
+		},
+		"red_nether_bricks_wall": {
+			"block": 377,
+			"category": "Building Blocks",
+			"icon_rect": [
+				256,
+				512,
+				32,
+				32
+			],
+			"name": "Red Nether Bricks Wall"
+		},
+		"red_sand": {
+			"block": 16,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				480,
+				0,
+				32,
+				32
+			],
+			"name": "Red Sand"
+		},
+		"red_sandstone": {
+			"block": 346,
+			"category": "Building Blocks",
+			"icon_rect": [
+				32,
+				480,
+				32,
+				32
+			],
+			"name": "Red Sandstone"
+		},
+		"red_sandstone_slab": {
+			"block": 347,
+			"category": "Building Blocks",
+			"icon_rect": [
+				64,
+				480,
+				32,
+				32
+			],
+			"name": "Red Sandstone Slab"
+		},
+		"red_sandstone_stairs": {
+			"block": 348,
+			"category": "Building Blocks",
+			"icon_rect": [
+				96,
+				480,
+				32,
+				32
+			],
+			"name": "Red Sandstone Stairs"
+		},
+		"red_sandstone_wall": {
+			"block": 349,
+			"category": "Building Blocks",
+			"icon_rect": [
+				128,
+				480,
+				32,
+				32
+			],
+			"name": "Red Sandstone Wall"
+		},
+		"red_stained_glass": {
+			"block": 309,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				320,
+				416,
+				32,
+				32
+			],
+			"name": "Red Stained Glass"
+		},
+		"red_terracotta": {
+			"block": 308,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				288,
+				416,
+				32,
+				32
+			],
+			"name": "Red Terracotta"
+		},
+		"red_wool": {
+			"block": 306,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				224,
+				416,
+				32,
+				32
+			],
+			"name": "Red Wool"
+		},
+		"redstone": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				736,
+				704,
+				32,
+				32
+			],
+			"name": "Redstone"
+		},
+		"redstone_block": {
+			"block": 68,
+			"category": "Building Blocks",
+			"icon_rect": [
+				608,
+				64,
+				32,
+				32
+			],
+			"name": "Redstone Block"
+		},
+		"redstone_dust": {
+			"block": 469,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				128,
+				640,
+				32,
+				32
+			],
+			"name": "Redstone Dust"
+		},
+		"redstone_lamp": {
+			"block": 472,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				192,
+				640,
+				32,
+				32
+			],
+			"name": "Redstone Lamp"
+		},
+		"redstone_ore": {
+			"block": 66,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				544,
+				64,
+				32,
+				32
+			],
+			"name": "Redstone Ore"
+		},
+		"redstone_torch": {
+			"block": 474,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				224,
+				640,
+				32,
+				32
+			],
+			"name": "Redstone Torch"
+		},
+		"repeater": {
+			"block": 475,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				256,
+				640,
+				32,
+				32
+			],
+			"name": "Repeater"
+		},
+		"resin_clump": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				416,
+				768,
+				32,
+				32
+			],
+			"name": "Resin Clump"
+		},
+		"respawn_anchor": {
+			"block": 466,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				32,
+				640,
+				32,
+				32
+			],
+			"name": "Respawn Anchor"
+		},
+		"rooted_dirt": {
+			"block": 28,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				96,
+				32,
+				32,
+				32
+			],
+			"name": "Rooted Dirt"
+		},
+		"rotten_flesh": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				224,
+				736,
+				32,
+				32
+			],
+			"name": "Rotten Flesh"
+		},
+		"saddle": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				224,
+				768,
+				32,
+				32
+			],
+			"name": "Saddle"
+		},
+		"salmon_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				192,
+				1024,
+				32,
+				32
+			],
+			"name": "Salmon Spawn Egg"
+		},
+		"sand": {
+			"block": 15,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				448,
+				0,
+				32,
+				32
+			],
+			"name": "Sand"
+		},
+		"sandstone": {
+			"block": 342,
+			"category": "Building Blocks",
+			"icon_rect": [
+				672,
+				448,
+				32,
+				32
+			],
+			"name": "Sandstone"
+		},
+		"sandstone_slab": {
+			"block": 343,
+			"category": "Building Blocks",
+			"icon_rect": [
+				704,
+				448,
+				32,
+				32
+			],
+			"name": "Sandstone Slab"
+		},
+		"sandstone_stairs": {
+			"block": 344,
+			"category": "Building Blocks",
+			"icon_rect": [
+				736,
+				448,
+				32,
+				32
+			],
+			"name": "Sandstone Stairs"
+		},
+		"sandstone_wall": {
+			"block": 345,
+			"category": "Building Blocks",
+			"icon_rect": [
+				0,
+				480,
+				32,
+				32
+			],
+			"name": "Sandstone Wall"
+		},
+		"scaffolding": {
+			"block": 459,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				576,
+				608,
+				32,
+				32
+			],
+			"name": "Scaffolding"
+		},
+		"sculk": {
+			"block": 46,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				672,
+				32,
+				32,
+				32
+			],
+			"name": "Sculk"
+		},
+		"sculk_catalyst": {
+			"block": 47,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				704,
+				32,
+				32,
+				32
+			],
+			"name": "Sculk Catalyst"
+		},
+		"seagrass": {
+			"block": 521,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				128,
+				704,
+				32,
+				32
+			],
+			"name": "Seagrass"
+		},
+		"shears": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				608,
+				864,
+				32,
+				32
+			],
+			"name": "Shears"
+		},
+		"sheep_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				640,
+				928,
+				32,
+				32
+			],
+			"name": "Sheep Spawn Egg"
+		},
+		"shield": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				512,
+				864,
+				32,
+				32
+			],
+			"name": "Shield"
+		},
+		"short_grass": {
+			"block": 501,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				288,
+				672,
+				32,
+				32
+			],
+			"name": "Short Grass"
+		},
+		"shroomlight": {
+			"block": 40,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				480,
+				32,
+				32,
+				32
+			],
+			"name": "Shroomlight"
+		},
+		"shulker_box": {
+			"block": 439,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				704,
+				576,
+				32,
+				32
+			],
+			"name": "Shulker Box"
+		},
+		"shulker_shell": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				640,
+				736,
+				32,
+				32
+			],
+			"name": "Shulker Shell"
+		},
+		"shulker_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				576,
+				960,
+				32,
+				32
+			],
+			"name": "Shulker Spawn Egg"
+		},
+		"skeleton_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				96,
+				960,
+				32,
+				32
+			],
+			"name": "Skeleton Spawn Egg"
+		},
+		"slime_ball": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				544,
+				736,
+				32,
+				32
+			],
+			"name": "Slime Ball"
+		},
+		"slime_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				224,
+				960,
+				32,
+				32
+			],
+			"name": "Slime Spawn Egg"
+		},
+		"smithing_table": {
+			"block": 443,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				64,
+				608,
+				32,
+				32
+			],
+			"name": "Smithing Table"
+		},
+		"smoker": {
+			"block": 433,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				512,
+				576,
+				32,
+				32
+			],
+			"name": "Smoker"
+		},
+		"smooth_stone": {
+			"block": 350,
+			"category": "Building Blocks",
+			"icon_rect": [
+				160,
+				480,
+				32,
+				32
+			],
+			"name": "Smooth Stone"
+		},
+		"smooth_stone_slab": {
+			"block": 351,
+			"category": "Building Blocks",
+			"icon_rect": [
+				192,
+				480,
+				32,
+				32
+			],
+			"name": "Smooth Stone Slab"
+		},
+		"smooth_stone_stairs": {
+			"block": 352,
+			"category": "Building Blocks",
+			"icon_rect": [
+				224,
+				480,
+				32,
+				32
+			],
+			"name": "Smooth Stone Stairs"
+		},
+		"smooth_stone_wall": {
+			"block": 353,
+			"category": "Building Blocks",
+			"icon_rect": [
+				256,
+				480,
+				32,
+				32
+			],
+			"name": "Smooth Stone Wall"
+		},
+		"sniffer_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				352,
+				1024,
+				32,
+				32
+			],
+			"name": "Sniffer Spawn Egg"
+		},
+		"snow": {
+			"block": 19,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				576,
+				0,
+				32,
+				32
+			],
+			"name": "Snow"
+		},
+		"snow_block": {
+			"block": 20,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				608,
+				0,
+				32,
+				32
+			],
+			"name": "Snow Block"
+		},
+		"snow_golem_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				512,
+				992,
+				32,
+				32
+			],
+			"name": "Snow Golem Spawn Egg"
+		},
+		"soul_sand": {
+			"block": 32,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				224,
+				32,
+				32,
+				32
+			],
+			"name": "Soul Sand"
+		},
+		"soul_soil": {
+			"block": 33,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				256,
+				32,
+				32,
+				32
+			],
+			"name": "Soul Soil"
+		},
+		"soul_torch": {
+			"block": 453,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				384,
+				608,
+				32,
+				32
+			],
+			"name": "Soul Torch"
+		},
+		"spawner": {
+			"block": 464,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				736,
+				608,
+				32,
+				32
+			],
+			"name": "Spawner"
+		},
+		"spider_eye": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				320,
+				736,
+				32,
+				32
+			],
+			"name": "Spider Eye"
+		},
+		"spider_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				160,
+				960,
+				32,
+				32
+			],
+			"name": "Spider Spawn Egg"
+		},
+		"sponge": {
+			"block": 30,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				160,
+				32,
+				32,
+				32
+			],
+			"name": "Sponge"
+		},
+		"spruce_button": {
+			"block": 107,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				320,
+				128,
+				32,
+				32
+			],
+			"name": "Spruce Button"
+		},
+		"spruce_door": {
+			"block": 105,
+			"category": "Building Blocks",
+			"icon_rect": [
+				256,
+				128,
+				32,
+				32
+			],
+			"name": "Spruce Door"
+		},
+		"spruce_fence": {
+			"block": 103,
+			"category": "Building Blocks",
+			"icon_rect": [
+				192,
+				128,
+				32,
+				32
+			],
+			"name": "Spruce Fence"
+		},
+		"spruce_fence_gate": {
+			"block": 104,
+			"category": "Building Blocks",
+			"icon_rect": [
+				224,
+				128,
+				32,
+				32
+			],
+			"name": "Spruce Fence Gate"
+		},
+		"spruce_leaves": {
+			"block": 99,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				64,
+				128,
+				32,
+				32
+			],
+			"name": "Spruce Leaves"
+		},
+		"spruce_log": {
+			"block": 96,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				736,
+				96,
+				32,
+				32
+			],
+			"name": "Spruce Log"
+		},
+		"spruce_planks": {
+			"block": 98,
+			"category": "Building Blocks",
+			"icon_rect": [
+				32,
+				128,
+				32,
+				32
+			],
+			"name": "Spruce Planks"
+		},
+		"spruce_pressure_plate": {
+			"block": 108,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				352,
+				128,
+				32,
+				32
+			],
+			"name": "Spruce Pressure Plate"
+		},
+		"spruce_sapling": {
+			"block": 100,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				96,
+				128,
+				32,
+				32
+			],
+			"name": "Spruce Sapling"
+		},
+		"spruce_shelf": {
+			"block": 109,
+			"category": "Building Blocks",
+			"icon_rect": [
+				384,
+				128,
+				32,
+				32
+			],
+			"name": "Spruce Shelf"
+		},
+		"spruce_slab": {
+			"block": 102,
+			"category": "Building Blocks",
+			"icon_rect": [
+				160,
+				128,
+				32,
+				32
+			],
+			"name": "Spruce Slab"
+		},
+		"spruce_stairs": {
+			"block": 101,
+			"category": "Building Blocks",
+			"icon_rect": [
+				128,
+				128,
+				32,
+				32
+			],
+			"name": "Spruce Stairs"
+		},
+		"spruce_trapdoor": {
+			"block": 106,
+			"category": "Building Blocks",
+			"icon_rect": [
+				288,
+				128,
+				32,
+				32
+			],
+			"name": "Spruce Trapdoor"
+		},
+		"spyglass": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				704,
+				864,
+				32,
+				32
+			],
+			"name": "Spyglass"
+		},
+		"squid_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				96,
+				1024,
+				32,
+				32
+			],
+			"name": "Squid Spawn Egg"
+		},
+		"stick": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				320,
+				704,
+				32,
+				32
+			],
+			"name": "Stick"
+		},
+		"sticky_piston": {
+			"block": 478,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				352,
+				640,
+				32,
+				32
+			],
+			"name": "Sticky Piston"
+		},
+		"stone": {
+			"block": 6,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				160,
+				0,
+				32,
+				32
+			],
+			"name": "Stone"
+		},
+		"stone_axe": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				704,
+				768,
+				32,
+				32
+			],
+			"name": "Stone Axe"
+		},
+		"stone_bricks": {
+			"block": 314,
+			"category": "Building Blocks",
+			"icon_rect": [
+				544,
+				416,
+				32,
+				32
+			],
+			"name": "Stone Bricks"
+		},
+		"stone_bricks_slab": {
+			"block": 315,
+			"category": "Building Blocks",
+			"icon_rect": [
+				576,
+				416,
+				32,
+				32
+			],
+			"name": "Stone Bricks Slab"
+		},
+		"stone_bricks_stairs": {
+			"block": 316,
+			"category": "Building Blocks",
+			"icon_rect": [
+				608,
+				416,
+				32,
+				32
+			],
+			"name": "Stone Bricks Stairs"
+		},
+		"stone_bricks_wall": {
+			"block": 317,
+			"category": "Building Blocks",
+			"icon_rect": [
+				640,
+				416,
+				32,
+				32
+			],
+			"name": "Stone Bricks Wall"
+		},
+		"stone_hoe": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				0,
+				800,
+				32,
+				32
+			],
+			"name": "Stone Hoe"
+		},
+		"stone_pickaxe": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				672,
+				768,
+				32,
+				32
+			],
+			"name": "Stone Pickaxe"
+		},
+		"stone_shovel": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				736,
+				768,
+				32,
+				32
+			],
+			"name": "Stone Shovel"
+		},
+		"stone_spear": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				64,
+				800,
+				32,
+				32
+			],
+			"name": "Stone Spear"
+		},
+		"stone_sword": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				32,
+				800,
+				32,
+				32
+			],
+			"name": "Stone Sword"
+		},
+		"stonecutter": {
+			"block": 444,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				96,
+				608,
+				32,
+				32
+			],
+			"name": "Stonecutter"
+		},
+		"strider_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				544,
+				960,
+				32,
+				32
+			],
+			"name": "Strider Spawn Egg"
+		},
+		"string": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				288,
+				736,
+				32,
+				32
+			],
+			"name": "String"
+		},
+		"stripped_acacia_log": {
+			"block": 139,
+			"category": "Building Blocks",
+			"icon_rect": [
+				576,
+				160,
+				32,
+				32
+			],
+			"name": "Stripped Acacia Log"
+		},
+		"stripped_bamboo_log": {
+			"block": 209,
+			"category": "Building Blocks",
+			"icon_rect": [
+				512,
+				256,
+				32,
+				32
+			],
+			"name": "Stripped Bamboo Log"
+		},
+		"stripped_birch_log": {
+			"block": 111,
+			"category": "Building Blocks",
+			"icon_rect": [
+				448,
+				128,
+				32,
+				32
+			],
+			"name": "Stripped Birch Log"
+		},
+		"stripped_cherry_log": {
+			"block": 181,
+			"category": "Building Blocks",
+			"icon_rect": [
+				384,
+				224,
+				32,
+				32
+			],
+			"name": "Stripped Cherry Log"
+		},
+		"stripped_crimson_log": {
+			"block": 223,
+			"category": "Building Blocks",
+			"icon_rect": [
+				192,
+				288,
+				32,
+				32
+			],
+			"name": "Stripped Crimson Log"
+		},
+		"stripped_dark_oak_log": {
+			"block": 153,
+			"category": "Building Blocks",
+			"icon_rect": [
+				256,
+				192,
+				32,
+				32
+			],
+			"name": "Stripped Dark Oak Log"
+		},
+		"stripped_jungle_log": {
+			"block": 125,
+			"category": "Building Blocks",
+			"icon_rect": [
+				128,
+				160,
+				32,
+				32
+			],
+			"name": "Stripped Jungle Log"
+		},
+		"stripped_mangrove_log": {
+			"block": 167,
+			"category": "Building Blocks",
+			"icon_rect": [
+				704,
+				192,
+				32,
+				32
+			],
+			"name": "Stripped Mangrove Log"
+		},
+		"stripped_oak_log": {
+			"block": 83,
+			"category": "Building Blocks",
+			"icon_rect": [
+				320,
+				96,
+				32,
+				32
+			],
+			"name": "Stripped Oak Log"
+		},
+		"stripped_pale_oak_log": {
+			"block": 195,
+			"category": "Building Blocks",
+			"icon_rect": [
+				64,
+				256,
+				32,
+				32
+			],
+			"name": "Stripped Pale Oak Log"
+		},
+		"stripped_spruce_log": {
+			"block": 97,
+			"category": "Building Blocks",
+			"icon_rect": [
+				0,
+				128,
+				32,
+				32
+			],
+			"name": "Stripped Spruce Log"
+		},
+		"stripped_warped_log": {
+			"block": 237,
+			"category": "Building Blocks",
+			"icon_rect": [
+				640,
+				288,
+				32,
+				32
+			],
+			"name": "Stripped Warped Log"
+		},
+		"sugar": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				0,
+				768,
+				32,
+				32
+			],
+			"name": "Sugar"
+		},
+		"sugar_cane": {
+			"block": 491,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				736,
+				640,
+				32,
+				32
+			],
+			"name": "Sugar Cane"
+		},
+		"sulfur": {
+			"block": 43,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				576,
+				32,
+				32,
+				32
+			],
+			"name": "Sulfur"
+		},
+		"sulfur_bricks": {
+			"block": 394,
+			"category": "Building Blocks",
+			"icon_rect": [
+				32,
+				544,
+				32,
+				32
+			],
+			"name": "Sulfur Bricks"
+		},
+		"sulfur_bricks_slab": {
+			"block": 395,
+			"category": "Building Blocks",
+			"icon_rect": [
+				64,
+				544,
+				32,
+				32
+			],
+			"name": "Sulfur Bricks Slab"
+		},
+		"sulfur_bricks_stairs": {
+			"block": 396,
+			"category": "Building Blocks",
+			"icon_rect": [
+				96,
+				544,
+				32,
+				32
+			],
+			"name": "Sulfur Bricks Stairs"
+		},
+		"sulfur_bricks_wall": {
+			"block": 397,
+			"category": "Building Blocks",
+			"icon_rect": [
+				128,
+				544,
+				32,
+				32
+			],
+			"name": "Sulfur Bricks Wall"
+		},
+		"sulfur_cube_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				704,
+				960,
+				32,
+				32
+			],
+			"name": "Sulfur Cube Spawn Egg"
+		},
+		"sulfur_dust": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				288,
+				768,
+				32,
+				32
+			],
+			"name": "Sulfur Dust"
+		},
+		"sulfur_spike": {
+			"block": 509,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				544,
+				672,
+				32,
+				32
+			],
+			"name": "Sulfur Spike"
+		},
+		"sweet_berries": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				96,
+				928,
+				32,
+				32
+			],
+			"name": "Sweet Berries"
+		},
+		"sweet_berry_bush": {
+			"block": 505,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				416,
+				672,
+				32,
+				32
+			],
+			"name": "Sweet Berry Bush"
+		},
+		"target": {
+			"block": 485,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				576,
+				640,
+				32,
+				32
+			],
+			"name": "Target"
+		},
+		"terracotta": {
+			"block": 520,
+			"category": "Building Blocks",
+			"icon_rect": [
+				96,
+				704,
+				32,
+				32
+			],
+			"name": "Terracotta"
+		},
+		"tnt": {
+			"block": 462,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				672,
+				608,
+				32,
+				32
+			],
+			"name": "Tnt"
+		},
+		"torch": {
+			"block": 452,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				352,
+				608,
+				32,
+				32
+			],
+			"name": "Torch"
+		},
+		"totem_of_undying": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				224,
+				896,
+				32,
+				32
+			],
+			"name": "Totem Of Undying"
+		},
+		"trapped_chest": {
+			"block": 435,
+			"category": "Functional Blocks",
+			"icon_rect": [
+				576,
+				576,
+				32,
+				32
+			],
+			"name": "Trapped Chest"
+		},
+		"trident": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				544,
+				864,
+				32,
+				32
+			],
+			"name": "Trident"
+		},
+		"tropical_fish_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				224,
+				1024,
+				32,
+				32
+			],
+			"name": "Tropical Fish Spawn Egg"
+		},
+		"tuff": {
+			"block": 13,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				384,
+				0,
+				32,
+				32
+			],
+			"name": "Tuff"
+		},
+		"turtle_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				224,
+				992,
+				32,
+				32
+			],
+			"name": "Turtle Spawn Egg"
+		},
+		"villager_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				704,
+				928,
+				32,
+				32
+			],
+			"name": "Villager Spawn Egg"
+		},
+		"vindicator_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				608,
+				992,
+				32,
+				32
+			],
+			"name": "Vindicator Spawn Egg"
+		},
+		"warden_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				736,
+				960,
+				32,
+				32
+			],
+			"name": "Warden Spawn Egg"
+		},
+		"warped_button": {
+			"block": 247,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				192,
+				320,
+				32,
+				32
+			],
+			"name": "Warped Button"
+		},
+		"warped_door": {
+			"block": 245,
+			"category": "Building Blocks",
+			"icon_rect": [
+				128,
+				320,
+				32,
+				32
+			],
+			"name": "Warped Door"
+		},
+		"warped_fence": {
+			"block": 243,
+			"category": "Building Blocks",
+			"icon_rect": [
+				64,
+				320,
+				32,
+				32
+			],
+			"name": "Warped Fence"
+		},
+		"warped_fence_gate": {
+			"block": 244,
+			"category": "Building Blocks",
+			"icon_rect": [
+				96,
+				320,
+				32,
+				32
+			],
+			"name": "Warped Fence Gate"
+		},
+		"warped_leaves": {
+			"block": 239,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				704,
+				288,
+				32,
+				32
+			],
+			"name": "Warped Leaves"
+		},
+		"warped_log": {
+			"block": 236,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				608,
+				288,
+				32,
+				32
+			],
+			"name": "Warped Log"
+		},
+		"warped_nylium": {
+			"block": 39,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				448,
+				32,
+				32,
+				32
+			],
+			"name": "Warped Nylium"
+		},
+		"warped_planks": {
+			"block": 238,
+			"category": "Building Blocks",
+			"icon_rect": [
+				672,
+				288,
+				32,
+				32
+			],
+			"name": "Warped Planks"
+		},
+		"warped_pressure_plate": {
+			"block": 248,
+			"category": "Redstone Blocks",
+			"icon_rect": [
+				224,
+				320,
+				32,
+				32
+			],
+			"name": "Warped Pressure Plate"
+		},
+		"warped_sapling": {
+			"block": 240,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				736,
+				288,
+				32,
+				32
+			],
+			"name": "Warped Sapling"
+		},
+		"warped_shelf": {
+			"block": 249,
+			"category": "Building Blocks",
+			"icon_rect": [
+				256,
+				320,
+				32,
+				32
+			],
+			"name": "Warped Shelf"
+		},
+		"warped_slab": {
+			"block": 242,
+			"category": "Building Blocks",
+			"icon_rect": [
+				32,
+				320,
+				32,
+				32
+			],
+			"name": "Warped Slab"
+		},
+		"warped_stairs": {
+			"block": 241,
+			"category": "Building Blocks",
+			"icon_rect": [
+				0,
+				320,
+				32,
+				32
+			],
+			"name": "Warped Stairs"
+		},
+		"warped_trapdoor": {
+			"block": 246,
+			"category": "Building Blocks",
+			"icon_rect": [
+				160,
+				320,
+				32,
+				32
+			],
+			"name": "Warped Trapdoor"
+		},
+		"warped_wart_block": {
+			"block": 519,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				64,
+				704,
+				32,
+				32
+			],
+			"name": "Warped Wart Block"
+		},
+		"water": {
+			"block": 49,
+			"category": "Natural Blocks",
+			"icon_rect": [
+				0,
+				64,
+				32,
+				32
+			],
+			"name": "Water"
+		},
+		"water_bottle": {
+			"block": -1,
+			"category": "Food & Drinks",
+			"icon_rect": [
+				512,
+				928,
+				32,
+				32
+			],
+			"name": "Water Bottle"
+		},
+		"water_bucket": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				352,
+				864,
+				32,
+				32
+			],
+			"name": "Water Bucket"
+		},
+		"weathered_copper_bars": {
+			"block": 421,
+			"category": "Building Blocks",
+			"icon_rect": [
+				128,
+				576,
+				32,
+				32
+			],
+			"name": "Weathered Copper Bars"
+		},
+		"weathered_copper_bulb": {
+			"block": 420,
+			"category": "Building Blocks",
+			"icon_rect": [
+				96,
+				576,
+				32,
+				32
+			],
+			"name": "Weathered Copper Bulb"
+		},
+		"weathered_copper_chain": {
+			"block": 422,
+			"category": "Building Blocks",
+			"icon_rect": [
+				160,
+				576,
+				32,
+				32
+			],
+			"name": "Weathered Copper Chain"
+		},
+		"weathered_copper_cut": {
+			"block": 416,
+			"category": "Building Blocks",
+			"icon_rect": [
+				736,
+				544,
+				32,
+				32
+			],
+			"name": "Weathered Copper Cut"
+		},
+		"weathered_copper_door": {
+			"block": 418,
+			"category": "Building Blocks",
+			"icon_rect": [
+				32,
+				576,
+				32,
+				32
+			],
+			"name": "Weathered Copper Door"
+		},
+		"weathered_copper_grate": {
+			"block": 417,
+			"category": "Building Blocks",
+			"icon_rect": [
+				0,
+				576,
+				32,
+				32
+			],
+			"name": "Weathered Copper Grate"
+		},
+		"weathered_copper_trapdoor": {
+			"block": 419,
+			"category": "Building Blocks",
+			"icon_rect": [
+				64,
+				576,
+				32,
+				32
+			],
+			"name": "Weathered Copper Trapdoor"
+		},
+		"wheat": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				640,
+				640,
+				32,
+				32
+			],
+			"name": "Wheat"
+		},
+		"wheat_item": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				96,
+				768,
+				32,
+				32
+			],
+			"name": "Wheat Item"
+		},
+		"wheat_seeds": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				128,
+				768,
+				32,
+				32
+			],
+			"name": "Wheat Seeds"
+		},
+		"white_concrete": {
+			"block": 251,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				320,
+				320,
+				32,
+				32
+			],
+			"name": "White Concrete"
+		},
+		"white_dye": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				416,
+				320,
+				32,
+				32
+			],
+			"name": "White Dye"
+		},
+		"white_stained_glass": {
+			"block": 253,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				384,
+				320,
+				32,
+				32
+			],
+			"name": "White Stained Glass"
+		},
+		"white_terracotta": {
+			"block": 252,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				352,
+				320,
+				32,
+				32
+			],
+			"name": "White Terracotta"
+		},
+		"white_wool": {
+			"block": 250,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				288,
+				320,
+				32,
+				32
+			],
+			"name": "White Wool"
+		},
+		"witch_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				256,
+				960,
+				32,
+				32
+			],
+			"name": "Witch Spawn Egg"
+		},
+		"wither_skeleton_skull": {
+			"block": 522,
+			"category": "Ingredients",
+			"icon_rect": [
+				160,
+				704,
+				32,
+				32
+			],
+			"name": "Wither Skeleton Skull"
+		},
+		"wither_skeleton_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				512,
+				960,
+				32,
+				32
+			],
+			"name": "Wither Skeleton Spawn Egg"
+		},
+		"wither_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				640,
+				960,
+				32,
+				32
+			],
+			"name": "Wither Spawn Egg"
+		},
+		"wolf_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				0,
+				960,
+				32,
+				32
+			],
+			"name": "Wolf Spawn Egg"
+		},
+		"wooden_axe": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				512,
+				768,
+				32,
+				32
+			],
+			"name": "Wooden Axe"
+		},
+		"wooden_hoe": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				576,
+				768,
+				32,
+				32
+			],
+			"name": "Wooden Hoe"
+		},
+		"wooden_pickaxe": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				480,
+				768,
+				32,
+				32
+			],
+			"name": "Wooden Pickaxe"
+		},
+		"wooden_shovel": {
+			"block": -1,
+			"category": "Tools & Utilities",
+			"icon_rect": [
+				544,
+				768,
+				32,
+				32
+			],
+			"name": "Wooden Shovel"
+		},
+		"wooden_spear": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				640,
+				768,
+				32,
+				32
+			],
+			"name": "Wooden Spear"
+		},
+		"wooden_sword": {
+			"block": -1,
+			"category": "Combat",
+			"icon_rect": [
+				608,
+				768,
+				32,
+				32
+			],
+			"name": "Wooden Sword"
+		},
+		"wool": {
+			"block": 250,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				448,
+				768,
+				32,
+				32
+			],
+			"name": "Wool"
+		},
+		"yellow_concrete": {
+			"block": 267,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				192,
+				352,
+				32,
+				32
+			],
+			"name": "Yellow Concrete"
+		},
+		"yellow_dye": {
+			"block": -1,
+			"category": "Ingredients",
+			"icon_rect": [
+				288,
+				352,
+				32,
+				32
+			],
+			"name": "Yellow Dye"
+		},
+		"yellow_stained_glass": {
+			"block": 269,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				256,
+				352,
+				32,
+				32
+			],
+			"name": "Yellow Stained Glass"
+		},
+		"yellow_terracotta": {
+			"block": 268,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				224,
+				352,
+				32,
+				32
+			],
+			"name": "Yellow Terracotta"
+		},
+		"yellow_wool": {
+			"block": 266,
+			"category": "Colored Blocks",
+			"icon_rect": [
+				160,
+				352,
+				32,
+				32
+			],
+			"name": "Yellow Wool"
+		},
+		"zombie_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				64,
+				960,
+				32,
+				32
+			],
+			"name": "Zombie Spawn Egg"
+		},
+		"zombified_piglin_spawn_egg": {
+			"block": -1,
+			"category": "Spawn Eggs / Mobs",
+			"icon_rect": [
+				416,
+				960,
+				32,
+				32
+			],
+			"name": "Zombified Piglin Spawn Egg"
+		}
+	},
+	"items": 780,
+	"mobs": 66,
+	"recipes": 474
+}
